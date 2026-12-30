@@ -1,0 +1,55 @@
+{
+  "step": "P0-1(a) scPB-HepG2 数据源审计（子代理 #5，2026-11-25）",
+  "verdict": "FAIL-as-specified：scPerturBench v1 官方数据发布中不存在 HepG2 数据集 → P0-1 回落 (b) 纯披露口径（工单防死条款），步1 跳过",
+  "checks": [
+    {
+      "check": "scPerturBench-main 仓库内 HepG2 单细胞矩阵（h5ad/feather/npz）",
+      "result": "仅代码 + Results CSV + bioLord-emCell/sciplex3_dataset.h5ad.gz（sciplex3 非 HepG2）；Cellular_context_generalization/ 与 Perturbation_generalization/ 内无任何 HepG2 矩阵",
+      "evidence": "find D:/CaliPert/baselines/scperturbbench/scPerturBench-main -type f（本台账前）；grep -ri 'hepg2' 全仓 0 命中"
+    },
+    {
+      "check": "scPB 官方数据源 1：Figshare-Cellular (doi 10.6084/m9.figshare.28143422, article 28143422)",
+      "result": "10 文件：Afriat / crossSpecies / TCDD / crossPatient / KaggleCrossCell / sciplex3 / kangCrossCell / Haber / McFarland / kangCrossPatient（.h5ad.gz）——无 HepG2",
+      "evidence": "https://api.figshare.com/v2/articles/28143422/files（2026-11-25 枚举）"
+    },
+    {
+      "check": "scPB 官方数据源 2：Figshare-Perturbation (doi 10.6084/m9.figshare.28147883, article 28147883)",
+      "result": "10 文件：Frangieh / Adamson / TianInhibition / Replogle_exp7 / Replogle_exp8 / TianActivation / Papalexi / Replogle_RPE1essential / Replogle_K562essential / sciplex3_A549（.h5ad.gz）——无 HepG2",
+      "evidence": "https://api.figshare.com/v2/articles/28147883/files（2026-11-25 枚举）"
+    },
+    {
+      "check": "scPB 官方数据源 3：Zenodo-Cellular (record 14607156)",
+      "result": "12 文件：同 Figshare-Cellular 10 文件 + KaggleCrossPatient + Parekh——无 HepG2",
+      "evidence": "https://zenodo.org/api/records/14607156 files（2026-11-25 枚举）"
+    },
+    {
+      "check": "scPB 官方数据源 4：Zenodo-Perturbation (record 14638780)",
+      "result": "17 文件：Norman / TianInhibition / Adamson / Frangieh / Schmidt / Replogle_exp6 / Replogle_exp7 / Replogle_exp8 / sciplex3_comb / sciplex3_K562 / Wessels / Replogle_K562essential / Papalexi / TianActivation / sciplex3_MCF7 / sciplex3_A549 / Replogle_RPE1essential——无 HepG2",
+      "evidence": "https://zenodo.org/api/records/14638780 files（2026-11-25 枚举）"
+    },
+    {
+      "check": "scPB GitHub release（工单指定 'GitHub release'）",
+      "result": "bm2-lab/scPerturBench 仅 2 个 release（v1.0.1-baseline-direction-fix / v1.0-paper-release），均 0 assets（无数据文件）",
+      "evidence": "https://api.github.com/repos/bm2-lab/scPerturBench/releases（2026-11-25 枚举）"
+    },
+    {
+      "check": "md5 核对工具 scperturbench_v1_md5sum.xlsx（工单指定核对件）",
+      "result": "12 行全部为 podman 镜像（split_scperturbench_v1.tar.gz00-09 + scperturbench_v1.tar.gz）——无任何 HepG2 数据集条目，md5 核对不适用",
+      "evidence": "51b_aar/step0_md5_table.txt（openpyxl 全量导出，12 行）"
+    },
+    {
+      "check": "scPB 全生态 HepG2 字样",
+      "result": "scPerturBench-main 全仓 grep -ri 'hepg2' 0 命中（含 Results/ CSV、两任务目录、README、reproducibility 仓库 docs/12 数据集文档）；scPB 复现站 0 命中",
+      "evidence": "本地 grep + https://bm2-lab.github.io/scPerturBench-reproducibility/（2026-11-25）"
+    },
+    {
+      "check": "我方开发台账 HepG2/HEK 接触史",
+      "result": "_exec_progress.jsonl grep -i 'hepg2|gse264667|hek' = 0 命中（交卷时 555+ 行全量）→ 'HepG2/HEK 零开发接触' 复核 PASS（与 AAR 一致）",
+      "evidence": "本项目 _exec_progress.jsonl（2026-11-25）"
+    }
+  ],
+  "note": "scPB 29 个数据集（12 cellular + 17 perturbation）中无独立 HepG2 文件。HepG2 或作为 cell-line context 内嵌于某 multi-context 数据集（如 kangCrossCell/crossSpecies），但 scPB 官方发布不提供独立 HepG2 数据集，且工单指定下载件（'HepG2 单细胞矩阵'）在任何官方源均不存在 → 按工单防死条款（下载彻底失败→台账 fail+证据→P0-1 回落 (b)）执行。",
+  "future_option_for_leader": "GSE264667_hepg2_raw_singlecell_01.h5ad 本地已在 el-perturb/PRESAGE 仓库（D:/CaliPert/baselines/el-perturb/PRESAGE/src/prep_dataset_utils/，非我方开发产物，台账 0 接触）；若领导批准以 GSE264667-HepG2 替代 scPB-HepG2，可另派工单出数（本工单不擅自换数据集出数）。",
+  "cpu_exception": null,
+  "generated": "2026-11-25"
+}

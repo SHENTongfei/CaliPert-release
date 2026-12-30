@@ -1,0 +1,24 @@
+{
+ "arm": "C2",
+ "group": "C",
+ "config_diff": "读出降为 rank-1 标量头 mu=prog·exp(w)+bias（复刻 v1 秘密头）",
+ "role": "true low-rank 的证据（复现 v1 秘密 rank-1 教训，03_train forward_pair mu=行标量×全局尺度+基因偏置同构）：rank-128 路由读出→rank-1；预期崩到 ~0.25。",
+ "expect": "flat 崩 ~0.25",
+ "expect_type": "collapse",
+ "metric_ref": "flat",
+ "metrics": {
+  "flat": 0.4013,
+  "sig500": 0.646,
+  "topk": 0.2963,
+  "det": 0.7606,
+  "flat_cens": 0.275,
+  "flat_uncens": 0.4278
+ },
+ "seed": 11,
+ "batch": 1024,
+ "alpha": 0.75,
+ "epochs_run": 12,
+ "n_in": 4879,
+ "wall_s": 7.1,
+ "protocol": "in-domain fold0 (19/43 exact caliber)"
+}

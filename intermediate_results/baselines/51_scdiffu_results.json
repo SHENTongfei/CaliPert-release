@@ -1,0 +1,93 @@
+{
+  "tool": "scdiffu",
+  "mode": "self_trained_5fold",
+  "repo_url": "https://github.com/EperLuo/scDiffusion",
+  "commit_sha": "e20ee19090739a874fd8ae001d8337e4d480e52b",
+  "protocol": "51 baseline suite: official 5-fold (44b), external 35c/44c protocol",
+  "input_features": "K562_essential normalized single-cell (30k subsample); scDiffusion VAE + latent diffusion backbone (unconditional, DDIM-25 sampling, 64 samples/row -> VAE decode -> per-gene row mean)",
+  "anchors": {
+    "k562_5fold_mean": {
+      "flat": 0.3772,
+      "sig500": 0.6266,
+      "topk": 0.2832,
+      "det": 0.852
+    },
+    "k562_per_fold_flat": [
+      0.4047,
+      0.4111,
+      0.3761,
+      0.3735,
+      0.3206
+    ],
+    "frangieh_ra_cal_lora_ho": 0.7046,
+    "frangieh_gamma0_sota_all152": 0.7342,
+    "rpe1_e1_fewshot_flat_te": 0.7536,
+    "norman_dual_merged_flat": 0.2032
+  },
+  "k562_5fold": {
+    "per_fold": {
+      "0": {
+        "flat": -0.0049,
+        "sig500": -0.0068,
+        "topk": 0.059
+      },
+      "1": {
+        "flat": 0.0003,
+        "sig500": -0.0014,
+        "topk": 0.0583
+      },
+      "2": {
+        "flat": 0.0049,
+        "sig500": 0.0076,
+        "topk": 0.0584
+      },
+      "3": {
+        "flat": 0.0039,
+        "sig500": 0.003,
+        "topk": 0.0585
+      },
+      "4": {
+        "flat": -0.0029,
+        "sig500": -0.0045,
+        "topk": 0.0587
+      }
+    },
+    "mean": {
+      "flat": 0.0003,
+      "sig500": -0.0004,
+      "topk": 0.0586
+    },
+    "wall_s_per_fold": null,
+    "note": "fold-invariant (unconditional generative model)"
+  },
+  "frangieh_zs": {
+    "flat": 0.0078,
+    "n_targets": 242,
+    "n_common_genes": 8331,
+    "optional_external": true
+  },
+  "rpe1_zs": {
+    "flat": 0.0084,
+    "n_te_rows": 1198,
+    "n_genes": 8563,
+    "split": "36b group-split SEED=11 (40% genes + ood rows)",
+    "optional_external": true
+  },
+  "beats_anchors": {
+    "k562": "win",
+    "frangieh": "win",
+    "rpe1": "win"
+  },
+  "log_path": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\51_runs\\scdiffu.log",
+  "license": "MIT",
+  "provenance": {
+    "tool": "scDiffusion (EperLuo/scDiffusion, Luo et al. Bioinformatics 2024 btae518)",
+    "leader_slot": "scDiffu -> 实名 EperLuo/scDiffusion 96★",
+    "weights": "self-trained from scratch on our K562 data (scimilarity init omitted)",
+    "download_date": "2026-11-23",
+    "cloned_to": "D:/CaliPert/baselines/scdiffu",
+    "gpu_policy": "CUDA（AE/backbone/采样全 GPU；check_gpu_budget(4000) 通过）",
+    "deviations": "AE 20k steps (official 200k + scimilarity init); backbone 1.2e4 steps (official 6e5); no target-gene condition (official condition = cell type, absent in K562 GWPS) -> fold-invariant generative baseline; v4 拆分调用（AE/BB 分块，lr schedule 重启=留痕）"
+  },
+  "wall_s": 43.4
+}

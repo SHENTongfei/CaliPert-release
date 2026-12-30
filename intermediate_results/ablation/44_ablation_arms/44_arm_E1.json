@@ -1,0 +1,21 @@
+{
+ "arm": "E1",
+ "group": "E",
+ "config_diff": "RA 双层库 → 单层 K562 库（27 zero-shot 同式 T4/γ0.5）",
+ "role": "目标域信息注入的贡献（RA 主张）：去掉 Frangieh 已测行库层，只剩 K562 源域库；预期崩到 ~0.05（27 zero all152=0.0468）。transductive 口径如实标注：这是检索库信息贡献，非 zero-shot 泛化。",
+ "expect": "崩到 ~0.05",
+ "expect_type": "collapse",
+ "metrics": {
+  "flat": 0.0468,
+  "sig500": 0.151,
+  "topk": 0.1303
+ },
+ "delta": {
+  "flat": -0.6666,
+  "sig500": -0.5304,
+  "topk": -0.4659
+ },
+ "delta_vs": "E0",
+ "protocol": "27/29 RA pipeline, all-152 transductive, frozen K562 5-fold base (29 C_zero_RA_calibrated caliber)",
+ "wall_s": 226.6
+}

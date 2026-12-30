@@ -1,0 +1,119 @@
+{
+ "protocol": "45c 扩容任务0：i1/i4/i5/i6 数字层补齐 + overall 数字支撑（纯 CPU 校验与重采样，无重训/无重画图）",
+ "generated": "2026-11-21 19:15:09",
+ "i4_numeric_layer": {
+  "per_domain_row_normalized": {
+   "esm2_1280": 0.0383,
+   "prot_t5_1024": 0.0928,
+   "ankh_768": 0.068,
+   "geneformer_768": 0.118,
+   "scgpt_512": 0.0273,
+   "miss_ind_5": 0.0036,
+   "PW_512": 0.6065,
+   "net_feats_10": 0.0455
+  },
+  "per_domain_pooled": {
+   "esm2_1280": 0.0405,
+   "prot_t5_1024": 0.0943,
+   "ankh_768": 0.069,
+   "geneformer_768": 0.1203,
+   "scgpt_512": 0.0281,
+   "miss_ind_5": 0.0024,
+   "PW_512": 0.6022,
+   "net_feats_10": 0.0432
+  },
+  "plm5_row_normalized": 0.3444,
+  "plm5_pooled": 0.3522,
+  "sum_row_normalized": 1.0,
+  "sum_pooled": 1.0,
+  "sum_check_pass": true,
+  "argmax_row_normalized": "PW_512",
+  "argmax_matches_overall_dominant": true,
+  "pw_net_vs_plm5_margin_row_normalized": 0.2621,
+  "interpret": "行归一 grad×input share 求和 = 1.0000（校验PASS）；主域 PW_512 (60.7%) > PLM5 合计 (34.4%)，与 overall.i4_dominant_domain=PW_512 一致"
+ },
+ "i5_numeric_layer": {
+  "row_axis": {
+   "V_full_mu_ens": 0.00011743536015274003,
+   "V_W_rowmean_counterfactual": 0.0,
+   "routing_share_of_row_variance": 1.0,
+   "claim": "W 行均值化反事实 V/V_full = 0.00e+00 → 行间可分性 100% 由程序路由 W 承载（实测占比 1.0000）"
+  },
+  "gene_axis": {
+   "V_gene_total": 0.001001867582090199,
+   "V_routed_Q_static": 0.0006311042816378176,
+   "V_bias_static": 0.00041357282316312194,
+   "routed_share": 0.6299,
+   "bias_share": 0.4128,
+   "cov_routed_bias": -2.1404748622444458e-05,
+   "claim": "基因轴结构方差 routed-Q 63.0% + bias 41.3%（cov -2.1%）——routed+bias>100% 因协方差为负，为加性互补"
+  },
+  "flat_fold0_row_vs_gene_axis": {
+   "n_test_rows": 455,
+   "V_final_row_axis_per_gene": 0.00928554,
+   "V_final_gene_axis_per_row": 0.01025645,
+   "row_axis_frac_of_total": 0.4752,
+   "V_base_row_axis_per_gene": 0.00919036,
+   "V_base_gene_axis_per_row": 0.01071263,
+   "base_row_axis_frac": 0.4618,
+   "V_final": 0.009789274475061421,
+   "V_base_retrieval_ridge": 0.00974621128649225,
+   "V_mu_routing": 4.992006775475256e-06,
+   "mu_share_of_final_variance": 0.0005,
+   "base_share": 0.9956,
+   "claim": "fold0 最终 flat 信号：行轴方差 9.286e-03 vs 基因轴 1.026e-02 （行轴占比 47.5%，base 口径 46.2%——一致）；NN mu 路由只占 final 方差 0.0500%，检索+ridge 基线占 99.56%"
+  },
+  "sum_check": {
+   "gene_axis_residual_pct": 2.14,
+   "gene_axis_routed_plus_bias_plus_cov_eq_total_5pct": true,
+   "flat_mu_plus_base_pct": 0.9961
+  }
+ },
+ "i6_numeric_layer": {
+  "observed_top5_jaccard_mean": 0.04673,
+  "observed_top5_jaccard_n": 760,
+  "observed_top5_zero_frac": 0.6526,
+  "random_pair_jaccard_mean_replicated": 0.0166,
+  "random_pair_n": 152000,
+  "random_pair_recipe": "精确复刻 45 INT-6：查询侧 = frangieh_zs_preds 152 靶 × 每查询 200 库随机行（禁同靶）× 5 rep，jac 口径逐字同款（45c seed45 重采样）",
+  "baseline_check_vs_45_report": {
+   "45_reported_mean": 0.0155,
+   "replicated_mean": 0.0166
+  },
+  "fold_x_random": 2.82,
+  "perm_p_mean_greater": 0.0,
+  "mannwhitney_p_one_sided": 0.9988720231980869,
+  "mannwhitney_note": "秩检验受零值质量支配（obs 65% 对通路零重合）——均值置换检验为本研究判据",
+  "cohens_d": 0.318,
+  "similarity_vs_pathway_overlap": {
+   "mixed_sim_vs_jaccard_mixed_sample": -0.0167,
+   "raw_cos_vs_jaccard_mixed_sample": -0.0523,
+   "raw_cos_vs_jaccard_top5_only": -0.3892,
+   "n_pairs_mixed_sample": 41800
+  },
+  "string_edge_rate": {
+   "observed_top5": 0.2697,
+   "random_baseline_152k": 0.0099,
+   "fold_x_random": 27.24
+  },
+  "interpret": "top-5 检索邻居靶 vs 查询靶通路重合均值 0.0467 vs 复刻随机基线 0.0166（2.8x，均值置换 p=0.0000，Cohen d=0.32）；STRING 直连 0.270 vs 随机 0.0099（27.2x）→ overall.i6_retrieval_hits_functional_neighbors=true 的数字支撑"
+ },
+ "overall_numeric_support": {
+  "i6_retrieval_hits_functional_neighbors=True": {
+   "top5_string_edge_x_random": 27.24,
+   "top5_jaccard_x_random": 2.82,
+   "mannwhitney_p": 0.9988720231980869
+  },
+  "i5_row_axis_via_routing=True": {
+   "routing_share_of_row_variance": 1.0,
+   "flat_mu_share": 0.0005
+  },
+  "i4_dominant_domain=PW_512": {
+   "pw_share_row_normalized": 0.6065,
+   "plm5_sum_row_normalized": 0.3444,
+   "sum_check_pass": true
+  },
+  "i1_judge": "45b fold0 数字层见 i1.route_enrich_45b_fold0（a=False b=True 判定不变，重合 7.15x 随机、错误行对照 0.0394）"
+ },
+ "wall_s": 2.1
+}

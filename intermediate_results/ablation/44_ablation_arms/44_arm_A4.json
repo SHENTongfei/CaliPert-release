@@ -1,0 +1,24 @@
+{
+ "arm": "A4",
+ "group": "A",
+ "config_diff": "塔集收缩为 esm2 单塔（+其缺失指示位）；PW/net_feats 保留",
+ "role": "\"不只 ESM2\"主张的直接证据（多塔 vs 单塔）：保守实现=仅替换塔集（esm2×1+其缺指），PW/net_feats 保留以隔离塔边际，与 A5/full 构成塔数梯度；若按\"仅 esm2 全裸特征\"口径需另跑（未采）。",
+ "expect": "flat 显著掉",
+ "expect_type": "drop",
+ "metric_ref": "flat",
+ "metrics": {
+  "flat": 0.4063,
+  "sig500": 0.6513,
+  "topk": 0.2987,
+  "det": 0.8067,
+  "flat_cens": 0.2775,
+  "flat_uncens": 0.4338
+ },
+ "seed": 11,
+ "batch": 1024,
+ "alpha": 0.75,
+ "epochs_run": 14,
+ "n_in": 1803,
+ "wall_s": 10.8,
+ "protocol": "in-domain fold0 (19/43 exact caliber)"
+}

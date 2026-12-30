@@ -1,0 +1,4 @@
+dataset,perturbation,n_test_rows,effect_size_ratio,CaliPert_sig500,ridge_a10,kNN10,KRR,CaliPert_flat
+extA,CRISPRa,9161,16.39,0.9106,0.906,0.8861,0.8818,0.2373
+TR,CRISPRi,2542,3.61,0.8469,0.8273,0.7787,0.8105,0.4741
+extB_RPE1,CRISPRi,1008,3.6,0.6529,0.6321,0.6165,0.6313,0.3694

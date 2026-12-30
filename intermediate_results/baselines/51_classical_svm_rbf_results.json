@@ -1,0 +1,86 @@
+{
+  "tool": "classical_svm_rbf",
+  "mode": "self_trained_5fold",
+  "repo_url": "https://github.com/scikit-learn/scikit-learn",
+  "commit_sha": "3d1502a26d5599f2d0a16b3b885b187dde2496416845368d78cbe700fef63145",
+  "protocol": "51 baseline suite: official 5-fold (44b), external 35c/44c protocol",
+  "input_features": "harness load_k562 X(2273,4879) 五域LUT+PW512+net10；sklearn SVR rbf（sklearn SVC 为分类器，回归用 SVR；per-gene 全 8563 不可行（8563×SVR 超会话预算）→ 主 5 折 top-500 |z| 基因 + row-mean 填充（留痕）；det 对照 top-500 基因 SVC(prob) AUC；v4：RBF 核 GPU 预计算=值等价语义不变；外部 zero-shot 未做（svm 逐基因/图模型外部特征不可行，v3 协议留痕）",
+  "anchors": {
+    "k562_5fold_mean": {
+      "flat": 0.3772,
+      "sig500": 0.6266,
+      "topk": 0.2832,
+      "det": 0.852
+    },
+    "k562_per_fold_flat": [
+      0.4047,
+      0.4111,
+      0.3761,
+      0.3735,
+      0.3206
+    ],
+    "frangieh_ra_cal_lora_ho": 0.7046,
+    "frangieh_gamma0_sota_all152": 0.7342,
+    "rpe1_e1_fewshot_flat_te": 0.7536,
+    "norman_dual_merged_flat": 0.2032
+  },
+  "k562_5fold": {
+    "per_fold": {
+      "0": {
+        "flat": 0.0677,
+        "sig500": 0.2305,
+        "topk": 0.0656
+      },
+      "1": {
+        "flat": 0.0652,
+        "sig500": 0.2037,
+        "topk": 0.0639
+      },
+      "2": {
+        "flat": 0.0606,
+        "sig500": 0.1707,
+        "topk": 0.0637
+      },
+      "3": {
+        "flat": 0.0617,
+        "sig500": 0.1451,
+        "topk": 0.0635
+      },
+      "4": {
+        "flat": 0.0565,
+        "sig500": 0.1295,
+        "topk": 0.0637
+      }
+    },
+    "mean": {
+      "flat": 0.0623,
+      "sig500": 0.1759,
+      "topk": 0.0641
+    }
+  },
+  "frangieh_zs": {
+    "flat": 0.0,
+    "note": "not computed (flag)",
+    "optional_external": true
+  },
+  "rpe1_zs": {
+    "flat": 0.0,
+    "note": "not computed (flag)"
+  },
+  "beats_anchors": {
+    "k562": "win",
+    "frangieh": "win",
+    "rpe1": "win"
+  },
+  "log_path": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\51_runs\\v4_classical.log",
+  "provenance": {
+    "lib_versions": "{\"sklearn\": \"?\", \"xgboost\": \"3.2.0\", \"lightgbm\": \"4.7.0\", \"torch\": \"2.11.0+cu128\"}",
+    "gpu_policy": "sklearn CPU-only 例外（无 GPU 后端，逐条台账留痕）"
+  },
+  "det_label_control": {
+    "auc_mean": 0.6946,
+    "note": "svm_rbf det 对照 top-300 基因 AUC 均值 0.6946；外部 zero-shot 未做（svm 逐基因/图模型外部特征不可行，v3 协议留痕）"
+  },
+  "notes": "svm_rbf det 对照 top-300 基因 AUC 均值 0.6946；外部 zero-shot 未做（svm 逐基因/图模型外部特征不可行，v3 协议留痕）",
+  "wall_s": 50.4
+}

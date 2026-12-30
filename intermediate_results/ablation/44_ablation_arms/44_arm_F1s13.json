@@ -1,0 +1,24 @@
+{
+ "arm": "F1s13",
+ "group": "F",
+ "config_diff": "seed 13（split+init 同换）",
+ "role": "seed 稳健性（臂 3/3）：三 seed mean±std 汇总用。",
+ "expect": "与 full 差异小（汇总报 std）",
+ "expect_type": "seed",
+ "metric_ref": null,
+ "metrics": {
+  "flat": 0.4041,
+  "sig500": 0.6491,
+  "topk": 0.2967,
+  "det": 0.808,
+  "flat_cens": 0.2773,
+  "flat_uncens": 0.4313
+ },
+ "seed": 13,
+ "batch": 1024,
+ "alpha": 0.75,
+ "epochs_run": 16,
+ "n_in": 4879,
+ "wall_s": 9.6,
+ "protocol": "in-domain fold0 (19/43 exact caliber)"
+}

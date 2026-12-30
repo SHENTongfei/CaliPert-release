@@ -1,0 +1,40 @@
+{
+  "n_perturbations": 2273,
+  "n_genes": 8563,
+  "n_control": 97,
+  "n_censored": 261,
+  "nan_rows_dropped": 0,
+  "nan_cols_dropped": 0,
+  "nan_row_examples": [],
+  "nan_col_examples": [],
+  "nc_nan_rows_dropped": 12,
+  "nc_nan_examples": [
+    "10782_non-targeting_non-targeting_non-targeting",
+    "10835_non-targeting_non-targeting_non-targeting",
+    "10854_non-targeting_non-targeting_non-targeting",
+    "10902_non-targeting_non-targeting_non-targeting",
+    "10922_non-targeting_non-targeting_non-targeting",
+    "10973_non-targeting_non-targeting_non-targeting",
+    "10992_non-targeting_non-targeting_non-targeting",
+    "11004_non-targeting_non-targeting_non-targeting"
+  ],
+  "nc_nan_note": "non-targeting \u4e8c\u7c7b\u5bf9\u7167\u672a\u5b8c\u6210\u8d28\u63a7\u7684\u805a\u5408\u884c\uff08num_cells_filtered \u7f3a\u5931\uff09\uff0c\u5254\u9664",
+  "cov_nan_per_col": {
+    "num_cells_filtered": 0,
+    "cnv_score_z": 14,
+    "mitopercent": 0,
+    "TE_ratio": 0,
+    "z_gemgroup_UMI": 0,
+    "mean_leverage_score": 0
+  },
+  "cov_nan_policy": "\u6309\u5217\u4e2d\u4f4d\u6570\u586b\u5145\u5e76\u767b\u8bb0\uff08\u534f\u53d8\u91cf\u7f3a\u5931\u975e\u6837\u672c\u65e0\u6548\uff0c\u586b\u5145\u5206\u7ec4\u5747\u503c\u4e0d\u7834\u574f\u6837\u672c\u91cf\uff09",
+  "g_embedding_coverage": {
+    "esm2_650M": 2068,
+    "prot_t5_xl": 2068,
+    "ankh_base": 2068
+  },
+  "split": "perturbation-gene-level 5-fold",
+  "split_ratio_max_min": 1.0,
+  "width_model": "1.96*ctrl_std/sqrt(n_cells), x3 if censored",
+  "h5ad": "D:/CaliPert/data/replogle/K562_essential_normalized_bulk_01.h5ad"
+}

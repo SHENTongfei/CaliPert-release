@@ -1,0 +1,608 @@
+{
+ "protocol": "49a M2-2a in silico essentiality：joint g 侧 8333 已测行 （43c 43b-armA 输入配方）→ fold0 v7 trunk → 43c_stage1 det 头（K562 fold0 训练，未见过 gwps 行 = zero-shot）→ 行级 det 分数（面板 8563 列平均概率）",
+ "generated": "2026-11-21 22:59:19",
+ "n_rows_total_library": 11258,
+ "n_rows_usable_features": 8333,
+ "unusable_note": "2341 坏行 + 55 缺 nc + 529 ctrl 表达 NaN 不可特征化（34_joint_meta）；外推覆盖全部可特征化行",
+ "anchor_rows": 301,
+ "gpu_used": [
+  "G5+PW 特征矩阵 fold0 v7 trunk forward 全 GPU（8333 行）",
+  "det 头 5007→512→512→8563 forward 全 GPU（zero-shot）",
+  "行级 det 分数 = GPU 输出列均值回传"
+ ],
+ "anchor_fam_rows": {
+  "ribosome": 87,
+  "proteasome": 50,
+  "spliceosome": 164
+ },
+ "a1_anchor_auroc": {
+  "essential_union": 0.6946,
+  "fam_ribosome": 0.7836,
+  "fam_proteasome": 0.588,
+  "fam_spliceosome": 0.6722,
+  "obs_energy_topQ": 0.5412
+ },
+ "a1_mannwhitney_p": {
+  "fam_ribosome": 0.0,
+  "fam_proteasome": 0.03161863,
+  "fam_spliceosome": 0.0
+ },
+ "a2_observed_validation": {
+  "spearman_detscore_vs_rowenergy": 0.1347,
+  "auroc_top_quartile_energy": 0.5412
+ },
+ "top50_high_impact": [
+  {
+   "rank": 1,
+   "gene": "MED30",
+   "det_score": 0.54692,
+   "family": "other",
+   "n_cells": 114.0,
+   "censored": false
+  },
+  {
+   "rank": 2,
+   "gene": "SUPT6H",
+   "det_score": 0.53404,
+   "family": "other",
+   "n_cells": 105.0,
+   "censored": false
+  },
+  {
+   "rank": 3,
+   "gene": "DNAJC17",
+   "det_score": 0.53288,
+   "family": "spliceosome",
+   "n_cells": 13.0,
+   "censored": false
+  },
+  {
+   "rank": 4,
+   "gene": "PARK7",
+   "det_score": 0.5328,
+   "family": "other",
+   "n_cells": 8.0,
+   "censored": false
+  },
+  {
+   "rank": 5,
+   "gene": "GATA1",
+   "det_score": 0.53015,
+   "family": "other",
+   "n_cells": 46.0,
+   "censored": false
+  },
+  {
+   "rank": 6,
+   "gene": "RPL27A",
+   "det_score": 0.52885,
+   "family": "ribosome",
+   "n_cells": 40.0,
+   "censored": false
+  },
+  {
+   "rank": 7,
+   "gene": "LDB1",
+   "det_score": 0.5234,
+   "family": "other",
+   "n_cells": 77.0,
+   "censored": false
+  },
+  {
+   "rank": 8,
+   "gene": "MED9",
+   "det_score": 0.52229,
+   "family": "other",
+   "n_cells": 39.0,
+   "censored": false
+  },
+  {
+   "rank": 9,
+   "gene": "DROSHA",
+   "det_score": 0.51228,
+   "family": "other",
+   "n_cells": 35.0,
+   "censored": false
+  },
+  {
+   "rank": 10,
+   "gene": "SARS",
+   "det_score": 0.50673,
+   "family": "other",
+   "n_cells": 20.0,
+   "censored": false
+  },
+  {
+   "rank": 11,
+   "gene": "RPS16",
+   "det_score": 0.50317,
+   "family": "ribosome",
+   "n_cells": 20.0,
+   "censored": false
+  },
+  {
+   "rank": 12,
+   "gene": "HSPE1",
+   "det_score": 0.50238,
+   "family": "other",
+   "n_cells": 39.0,
+   "censored": false
+  },
+  {
+   "rank": 13,
+   "gene": "RPS6",
+   "det_score": 0.50022,
+   "family": "ribosome",
+   "n_cells": 58.0,
+   "censored": false
+  },
+  {
+   "rank": 14,
+   "gene": "EXOSC6",
+   "det_score": 0.50014,
+   "family": "other",
+   "n_cells": 51.0,
+   "censored": false
+  },
+  {
+   "rank": 15,
+   "gene": "DIS3",
+   "det_score": 0.49813,
+   "family": "other",
+   "n_cells": 46.0,
+   "censored": false
+  },
+  {
+   "rank": 16,
+   "gene": "RPS15",
+   "det_score": 0.49774,
+   "family": "ribosome",
+   "n_cells": 19.0,
+   "censored": false
+  },
+  {
+   "rank": 17,
+   "gene": "TWISTNB",
+   "det_score": 0.49525,
+   "family": "other",
+   "n_cells": 62.0,
+   "censored": false
+  },
+  {
+   "rank": 18,
+   "gene": "INTS2",
+   "det_score": 0.49481,
+   "family": "other",
+   "n_cells": 59.0,
+   "censored": false
+  },
+  {
+   "rank": 19,
+   "gene": "TAF12",
+   "det_score": 0.48894,
+   "family": "other",
+   "n_cells": 58.0,
+   "censored": false
+  },
+  {
+   "rank": 20,
+   "gene": "AARS",
+   "det_score": 0.48785,
+   "family": "other",
+   "n_cells": 46.0,
+   "censored": false
+  },
+  {
+   "rank": 21,
+   "gene": "RPS13",
+   "det_score": 0.48728,
+   "family": "ribosome",
+   "n_cells": 32.0,
+   "censored": false
+  },
+  {
+   "rank": 22,
+   "gene": "RPS27A",
+   "det_score": 0.48711,
+   "family": "ribosome",
+   "n_cells": 26.0,
+   "censored": false
+  },
+  {
+   "rank": 23,
+   "gene": "TAF10",
+   "det_score": 0.4847,
+   "family": "other",
+   "n_cells": 52.0,
+   "censored": false
+  },
+  {
+   "rank": 24,
+   "gene": "POLR2K",
+   "det_score": 0.48053,
+   "family": "other",
+   "n_cells": 20.0,
+   "censored": false
+  },
+  {
+   "rank": 25,
+   "gene": "RPL17",
+   "det_score": 0.47926,
+   "family": "ribosome",
+   "n_cells": 32.0,
+   "censored": false
+  },
+  {
+   "rank": 26,
+   "gene": "POLR3A",
+   "det_score": 0.47674,
+   "family": "other",
+   "n_cells": 13.0,
+   "censored": false
+  },
+  {
+   "rank": 27,
+   "gene": "MED21",
+   "det_score": 0.47642,
+   "family": "other",
+   "n_cells": 29.0,
+   "censored": false
+  },
+  {
+   "rank": 28,
+   "gene": "PSMD2",
+   "det_score": 0.47625,
+   "family": "proteasome",
+   "n_cells": 29.0,
+   "censored": false
+  },
+  {
+   "rank": 29,
+   "gene": "RPS18",
+   "det_score": 0.47474,
+   "family": "ribosome",
+   "n_cells": 41.0,
+   "censored": false
+  },
+  {
+   "rank": 30,
+   "gene": "EXOSC3",
+   "det_score": 0.47444,
+   "family": "other",
+   "n_cells": 60.0,
+   "censored": false
+  },
+  {
+   "rank": 31,
+   "gene": "FBL",
+   "det_score": 0.47417,
+   "family": "other",
+   "n_cells": 48.0,
+   "censored": false
+  },
+  {
+   "rank": 32,
+   "gene": "SMC3",
+   "det_score": 0.47404,
+   "family": "other",
+   "n_cells": 31.0,
+   "censored": false
+  },
+  {
+   "rank": 33,
+   "gene": "UTP3",
+   "det_score": 0.47321,
+   "family": "other",
+   "n_cells": 19.0,
+   "censored": false
+  },
+  {
+   "rank": 34,
+   "gene": "NAT10",
+   "det_score": 0.47237,
+   "family": "other",
+   "n_cells": 22.0,
+   "censored": false
+  },
+  {
+   "rank": 35,
+   "gene": "CARS",
+   "det_score": 0.47161,
+   "family": "other",
+   "n_cells": 28.0,
+   "censored": false
+  },
+  {
+   "rank": 36,
+   "gene": "EXOSC2",
+   "det_score": 0.46944,
+   "family": "other",
+   "n_cells": 161.0,
+   "censored": false
+  },
+  {
+   "rank": 37,
+   "gene": "RPAP3",
+   "det_score": 0.46851,
+   "family": "other",
+   "n_cells": 34.0,
+   "censored": false
+  },
+  {
+   "rank": 38,
+   "gene": "NEPRO",
+   "det_score": 0.46515,
+   "family": "other",
+   "n_cells": 24.0,
+   "censored": false
+  },
+  {
+   "rank": 39,
+   "gene": "PPAT",
+   "det_score": 0.46496,
+   "family": "other",
+   "n_cells": 12.0,
+   "censored": false
+  },
+  {
+   "rank": 40,
+   "gene": "C1orf131",
+   "det_score": 0.46448,
+   "family": "other",
+   "n_cells": 51.0,
+   "censored": false
+  },
+  {
+   "rank": 41,
+   "gene": "EXOSC5",
+   "det_score": 0.46334,
+   "family": "other",
+   "n_cells": 45.0,
+   "censored": false
+  },
+  {
+   "rank": 42,
+   "gene": "USP39",
+   "det_score": 0.46141,
+   "family": "spliceosome",
+   "n_cells": 28.0,
+   "censored": false
+  },
+  {
+   "rank": 43,
+   "gene": "RBM28",
+   "det_score": 0.46129,
+   "family": "spliceosome",
+   "n_cells": 42.0,
+   "censored": false
+  },
+  {
+   "rank": 44,
+   "gene": "ZBTB14",
+   "det_score": 0.46099,
+   "family": "other",
+   "n_cells": 34.0,
+   "censored": false
+  },
+  {
+   "rank": 45,
+   "gene": "POLR1D",
+   "det_score": 0.46081,
+   "family": "other",
+   "n_cells": 36.0,
+   "censored": false
+  },
+  {
+   "rank": 46,
+   "gene": "EMG1",
+   "det_score": 0.45994,
+   "family": "other",
+   "n_cells": 30.0,
+   "censored": false
+  },
+  {
+   "rank": 47,
+   "gene": "RPS4X",
+   "det_score": 0.45854,
+   "family": "ribosome",
+   "n_cells": 63.0,
+   "censored": false
+  },
+  {
+   "rank": 48,
+   "gene": "ARL2",
+   "det_score": 0.45836,
+   "family": "other",
+   "n_cells": 26.0,
+   "censored": false
+  },
+  {
+   "rank": 49,
+   "gene": "PDCD11",
+   "det_score": 0.45787,
+   "family": "other",
+   "n_cells": 26.0,
+   "censored": false
+  },
+  {
+   "rank": 50,
+   "gene": "SEM1",
+   "det_score": 0.4555,
+   "family": "other",
+   "n_cells": 21.0,
+   "censored": false
+  }
+ ],
+ "top50_novel_count": 37,
+ "top20_novel": [
+  {
+   "rank": 1,
+   "gene": "MED30",
+   "det_score": 0.54692,
+   "family": "other",
+   "n_cells": 114.0,
+   "censored": false
+  },
+  {
+   "rank": 2,
+   "gene": "SUPT6H",
+   "det_score": 0.53404,
+   "family": "other",
+   "n_cells": 105.0,
+   "censored": false
+  },
+  {
+   "rank": 4,
+   "gene": "PARK7",
+   "det_score": 0.5328,
+   "family": "other",
+   "n_cells": 8.0,
+   "censored": false
+  },
+  {
+   "rank": 5,
+   "gene": "GATA1",
+   "det_score": 0.53015,
+   "family": "other",
+   "n_cells": 46.0,
+   "censored": false
+  },
+  {
+   "rank": 7,
+   "gene": "LDB1",
+   "det_score": 0.5234,
+   "family": "other",
+   "n_cells": 77.0,
+   "censored": false
+  },
+  {
+   "rank": 8,
+   "gene": "MED9",
+   "det_score": 0.52229,
+   "family": "other",
+   "n_cells": 39.0,
+   "censored": false
+  },
+  {
+   "rank": 9,
+   "gene": "DROSHA",
+   "det_score": 0.51228,
+   "family": "other",
+   "n_cells": 35.0,
+   "censored": false
+  },
+  {
+   "rank": 10,
+   "gene": "SARS",
+   "det_score": 0.50673,
+   "family": "other",
+   "n_cells": 20.0,
+   "censored": false
+  },
+  {
+   "rank": 12,
+   "gene": "HSPE1",
+   "det_score": 0.50238,
+   "family": "other",
+   "n_cells": 39.0,
+   "censored": false
+  },
+  {
+   "rank": 14,
+   "gene": "EXOSC6",
+   "det_score": 0.50014,
+   "family": "other",
+   "n_cells": 51.0,
+   "censored": false
+  },
+  {
+   "rank": 15,
+   "gene": "DIS3",
+   "det_score": 0.49813,
+   "family": "other",
+   "n_cells": 46.0,
+   "censored": false
+  },
+  {
+   "rank": 17,
+   "gene": "TWISTNB",
+   "det_score": 0.49525,
+   "family": "other",
+   "n_cells": 62.0,
+   "censored": false
+  },
+  {
+   "rank": 18,
+   "gene": "INTS2",
+   "det_score": 0.49481,
+   "family": "other",
+   "n_cells": 59.0,
+   "censored": false
+  },
+  {
+   "rank": 19,
+   "gene": "TAF12",
+   "det_score": 0.48894,
+   "family": "other",
+   "n_cells": 58.0,
+   "censored": false
+  },
+  {
+   "rank": 20,
+   "gene": "AARS",
+   "det_score": 0.48785,
+   "family": "other",
+   "n_cells": 46.0,
+   "censored": false
+  },
+  {
+   "rank": 23,
+   "gene": "TAF10",
+   "det_score": 0.4847,
+   "family": "other",
+   "n_cells": 52.0,
+   "censored": false
+  },
+  {
+   "rank": 24,
+   "gene": "POLR2K",
+   "det_score": 0.48053,
+   "family": "other",
+   "n_cells": 20.0,
+   "censored": false
+  },
+  {
+   "rank": 26,
+   "gene": "POLR3A",
+   "det_score": 0.47674,
+   "family": "other",
+   "n_cells": 13.0,
+   "censored": false
+  },
+  {
+   "rank": 27,
+   "gene": "MED21",
+   "det_score": 0.47642,
+   "family": "other",
+   "n_cells": 29.0,
+   "censored": false
+  },
+  {
+   "rank": 30,
+   "gene": "EXOSC3",
+   "det_score": 0.47444,
+   "family": "other",
+   "n_cells": 60.0,
+   "censored": false
+  }
+ ],
+ "label": "HALF-SUP",
+ "label_rule": "FULL-SUP=A1 union>=0.70 且 A2 spearman>=0.30；HALF-SUP=任一主锚（union 或 任一家族 AUROC>=0.70 或 A2）通过；FAIL=全不过",
+ "pass": {
+  "a1_union_ge070": false,
+  "a1_any_family_ge070": true,
+  "a2_spearman_ge030_pos": false
+ },
+ "verdict": "A1 必需集 AUROC 0.6946（核糖体0.7836/蛋白酶体0.588/剪接体0.6722）；A2 观测能量 spearman 0.135、topQ AUROC 0.5412；标签 HALF-SUP；外推 top-50 新高影响靶中 novel 37/50",
+ "wall_s": 37.1
+}

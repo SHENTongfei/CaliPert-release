@@ -1,0 +1,24 @@
+{
+ "arm": "FULL",
+ "group": "REF",
+ "config_diff": "（无消融）full 配置锚复现",
+ "role": "框架自证臂：44 框架对 19/43 精确口径的逐位复现检查，兼作全表 Δ 的参照（必须=0.4047/0.6493/0.2968/0.8747）。",
+ "expect": "逐位复现锚",
+ "expect_type": "anchor",
+ "metric_ref": null,
+ "metrics": {
+  "flat": 0.4047,
+  "sig500": 0.6493,
+  "topk": 0.2968,
+  "det": 0.8747,
+  "flat_cens": 0.2776,
+  "flat_uncens": 0.4319
+ },
+ "seed": 11,
+ "batch": 1024,
+ "alpha": 0.75,
+ "epochs_run": 38,
+ "n_in": 4879,
+ "wall_s": 6.0,
+ "protocol": "in-domain fold0 (19/43 exact caliber)"
+}

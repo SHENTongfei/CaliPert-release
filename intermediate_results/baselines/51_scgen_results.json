@@ -1,0 +1,109 @@
+{
+  "tool": "scgen",
+  "mode": "self_trained_5fold",
+  "repo_url": "https://github.com/theislab/scgen",
+  "commit_sha": "d79e1f04233c30f9a4eb5b8d57718127909807d7",
+  "protocol": "51 baseline suite: official 5-fold (44b), external 35c/44c protocol",
+  "input_features": "K562_essential normalized single-cell (310,385 x 8563, Replogle GWPS, per-condition cells, plate batch key); scGen VAE n_hidden=800 n_latent=100 n_layers=2 dropout=0.2, leak-free base trained on fold!=f cells (12k stratified subsample, 20 epochs, GPU lightning accelerator=gpu); zero-shot prediction = 512 prior samples (z~N(0,100)) -> Poisson-mean per-gene expression, row-specific seeds",
+  "anchors": {
+    "k562_5fold_mean": {
+      "flat": 0.3772,
+      "sig500": 0.6266,
+      "topk": 0.2832,
+      "det": 0.852
+    },
+    "k562_per_fold_flat": [
+      0.4047,
+      0.4111,
+      0.3761,
+      0.3735,
+      0.3206
+    ],
+    "frangieh_ra_cal_lora_ho": 0.7046,
+    "frangieh_gamma0_sota_all152": 0.7342,
+    "rpe1_e1_fewshot_flat_te": 0.7536,
+    "norman_dual_merged_flat": 0.2032
+  },
+  "k562_5fold": {
+    "per_fold": {
+      "0": {
+        "flat": -0.0003,
+        "sig500": -0.0008,
+        "topk": 0.058
+      },
+      "1": {
+        "flat": -0.0002,
+        "sig500": -0.0,
+        "topk": 0.0587
+      },
+      "2": {
+        "flat": 0.0035,
+        "sig500": 0.0019,
+        "topk": 0.0585
+      },
+      "3": {
+        "flat": 0.0003,
+        "sig500": -0.0015,
+        "topk": 0.0578
+      },
+      "4": {
+        "flat": 0.0009,
+        "sig500": -0.0003,
+        "topk": 0.0586
+      }
+    },
+    "mean": {
+      "flat": 0.0008,
+      "sig500": -0.0001,
+      "topk": 0.0583
+    },
+    "wall_s_per_fold": {
+      "0": 13.4,
+      "1": 33.0,
+      "2": 6.2,
+      "3": 12.2,
+      "4": 10.4
+    }
+  },
+  "frangieh_zs": {
+    "flat": -0.005,
+    "all152_flat": -0.005,
+    "heldout50pct_flat": -0.0056,
+    "n_targets": 242,
+    "n_common_genes": 8331,
+    "optional_external": true
+  },
+  "rpe1_zs": {
+    "flat": 0.0139,
+    "n_te_rows": 1198,
+    "n_te_genes": 875,
+    "n_genes": 8563,
+    "split": "36b group-split SEED=11 (40% genes + ood rows)",
+    "optional_external": true
+  },
+  "beats_anchors": {
+    "k562": "win",
+    "frangieh": "win",
+    "rpe1": "win"
+  },
+  "log_path": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\51_runs\\scgen.log",
+  "license": "                    GNU GENERAL PUBLIC LICENSE",
+  "provenance": {
+    "tool": "scGen (theislab/scgen, Boomsma et al. PLOS Comp Biol 2022)",
+    "leader_slot": "scGen（GAN 自训）-> 实名 theislab/scgen 364★",
+    "weights": "none public; self-trained on our K562 single-cell data",
+    "download_date": "2026-11-23",
+    "cloned_to": "D:\\CaliPert\\baselines\\scgen",
+    "scvi_tools": "1.4.2 (pip --target D:/CaliPert/baselines/_libs, no-deps)",
+    "note": "scGen official inference = per-target fine-tuning on observed cells of that target; under 44b yardstick that is same-target leakage, so k562_5fold main number is the leak-free base-only protocol; official selfft probe reported separately (leak-flagged, diagnostic only)"
+  },
+  "official_selfft_probe": {
+    "flat": 0.4892,
+    "sig500": 0.6284,
+    "topk": 0.2093,
+    "n_targets": 20,
+    "n_base_fallback": 0,
+    "leak_flag": "same-target fine-tune (scGen official), diagnostic only, not in k562_5fold"
+  },
+  "wall_s": 1829.8
+}

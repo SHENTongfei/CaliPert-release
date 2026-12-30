@@ -1,0 +1,78 @@
+{
+  "version": "v2-gpu",
+  "task": "F3 BH-FDR detection-label whitelist (W3a task 3)",
+  "fix_over_v1": {
+    "v1_failure": "p0=0.02 arbitrary constant mismatched with hit definition -> run2-4 all-pass 8563/8563, MW=nan (and run1 near-empty 10/8563, version churn)",
+    "v2": "analytic null p0 = 2*Phi(-thr) = 0.1341 at thr=1.5 (ctrl_std = between-pseudobulk-row SD of 97 NTC rows, verified in 01_preprocess.py L231; pure-noise row gives |dY|/ctrl_std ~ |N(0,1)|)"
+  },
+  "preregistered": {
+    "r_threshold": 1.5,
+    "p0": 0.13361,
+    "fdr_alpha": 0.05,
+    "n_rows": 2273,
+    "n_genes": 8563
+  },
+  "observed": {
+    "global_hit_rate": 0.2345,
+    "p_g_quantiles": {
+      "0.05": 0.1469,
+      "0.25": 0.1865,
+      "0.5": 0.2226,
+      "0.75": 0.2701,
+      "0.95": 0.3647
+    }
+  },
+  "kept_genes": 8157,
+  "dropped_genes": 406,
+  "acceptance": {
+    "metric": "mean |dY|/ctrl_std per gene",
+    "mannwhitney_normal_approx_p": 6.165035661943993e-252,
+    "U": 3304052.0,
+    "note": "kept median r 1.0422 vs dropped 0.8059 (normal-approx MW)",
+    "method": "GPU rank implementation, normal approximation with average-rank ties"
+  },
+  "posthoc_sensitivity": {
+    "1.5": {
+      "p0": 0.13361,
+      "kept": 8157,
+      "global_hit_rate": 0.2345,
+      "mw_p": 6.165035661943993e-252
+    },
+    "2.0": {
+      "p0": 0.0455,
+      "kept": 8506,
+      "global_hit_rate": 0.1393,
+      "mw_p": 2.850887758534524e-38
+    },
+    "2.5": {
+      "p0": 0.01242,
+      "kept": 8558,
+      "global_hit_rate": 0.0863,
+      "mw_p": 0.00010835266106317264
+    },
+    "3.0": {
+      "p0": 0.0027,
+      "kept": 8563,
+      "global_hit_rate": 0.0559
+    }
+  },
+  "gpu": {
+    "device": "NVIDIA GeForce RTX 5080 Laptop GPU",
+    "samples": [
+      {
+        "tag": "before",
+        "raw": "3 %, 3050 MiB"
+      },
+      {
+        "tag": "after_compute",
+        "raw": "12 %, 3819 MiB"
+      }
+    ],
+    "batcher_trajectory": {
+      "initial": 1024,
+      "max": 0,
+      "final": 0
+    }
+  },
+  "wall_s": 170.7
+}

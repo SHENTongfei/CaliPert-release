@@ -1,0 +1,276 @@
+{
+ "data_files": {
+  "D:/CaliPert/embed/prepared/frangieh_pseudobulk_xsec.npz": {
+   "exists": true,
+   "size_mb": 20.2,
+   "files": {
+    "genes": "(22097,)",
+    "group_syms": "(242,)",
+    "dY": "(242, 22097)",
+    "counts": "(242,)",
+    "ctrl": "(22097,)",
+    "meta": "()"
+   }
+  },
+  "D:/CaliPert/embed/prepared/joint_tensors.npz": {
+   "exists": true,
+   "size_mb": 745.4,
+   "files": {
+    "M": "(4602, 8563)",
+    "pw_basis": "(4602, 512)",
+    "pw_colmean": "(4602,)",
+    "q_pw": "(4602,)",
+    "pw_k562_512": "(2273, 512)",
+    "k562_var": "(8563,)",
+    "gene_of_g": "(8333,)",
+    "ensg_of_g": "(8333,)",
+    "dY_g": "(8333, 8563)",
+    "cens_g": "(8333,)",
+    "n_cells_g": "(8333,)",
+    "cov_g": "(8333, 6)",
+    "G5_g": "(8333, 4357)",
+    "PW_g": "(8333, 512)",
+    "miss_all_g": "(8333,)",
+    "ood_g": "(1667,)",
+    "inter_g_kidx": "(8131,)",
+    "gene_of_r": "(2306,)",
+    "ensg_of_r": "(2306,)",
+    "dY_r": "(2306, 8563)",
+    "cens_r": "(2306,)",
+    "n_cells_r": "(2306,)",
+    "cov_r": "(2306, 6)",
+    "G5_r": "(2306, 4357)",
+    "PW_r": "(2306, 512)",
+    "miss_all_r": "(2306,)",
+    "ood_r": "(462,)",
+    "inter_r_kidx": "(7226,)"
+   }
+  },
+  "D:/CaliPert/embed/prepared/norman_pairs.npz": {
+   "exists": true,
+   "size_mb": 1.9,
+   "files": {
+    "dY_n": "(77, 2000)",
+    "pair_feat": "(52, 4354)",
+    "gene_A": "(52,)",
+    "gene_B": "(52,)",
+    "is_single": "(77,)",
+    "group_names": "(77,)",
+    "gene_names": "(2000,)",
+    "n_cells_group": "(77,)",
+    "genes_all": "(46,)",
+    "G_five_domain": "(46, 4352)",
+    "meta": "()"
+   }
+  },
+  "D:/CaliPert/workspace_bigfiles/38_fold_preds.npz": {
+   "exists": true,
+   "size_mb": 155.7,
+   "files": {
+    "te_idx_0": "(455,)",
+    "pred_0": "(455, 8563)",
+    "base_0": "(455, 8563)",
+    "te_idx_1": "(455,)",
+    "pred_1": "(455, 8563)",
+    "base_1": "(455, 8563)",
+    "te_idx_2": "(455,)",
+    "pred_2": "(455, 8563)",
+    "base_2": "(455, 8563)",
+    "te_idx_3": "(454,)",
+    "pred_3": "(454, 8563)",
+    "base_3": "(454, 8563)",
+    "te_idx_4": "(454,)",
+    "pred_4": "(454, 8563)",
+    "base_4": "(454, 8563)"
+   }
+  }
+ },
+ "provenance": {
+  "51_classical_elasticnet_results.json": {
+   "repo_url": "https://github.com/scikit-learn/scikit-learn",
+   "commit_sha": "3d1502a26d5599f2d0a16b3b885b187dde2496416845368d78cbe700fef63145",
+   "has_meta": false,
+   "recipe": false
+  },
+  "51_classical_gcn_results.json": {
+   "repo_url": "https://github.com/pyg-team/pytorch_geometric",
+   "commit_sha": "815836222eae0e2a6bbbcbc81cd514081d2b200860674c1f0aee8875db0d8c02",
+   "has_meta": false,
+   "recipe": false
+  },
+  "51_classical_knn_results.json": {
+   "repo_url": "https://github.com/scikit-learn/scikit-learn",
+   "commit_sha": "3d1502a26d5599f2d0a16b3b885b187dde2496416845368d78cbe700fef63145",
+   "has_meta": false,
+   "recipe": false
+  },
+  "51_classical_lightgbm_results.json": {
+   "repo_url": "https://github.com/microsoft/LightGBM",
+   "commit_sha": "3e906e7af7df6cce5a58aac5e74412ca80abf5b768eb2f3083de11a9827b00da",
+   "has_meta": false,
+   "recipe": false
+  },
+  "51_classical_lr_results.json": {
+   "repo_url": "https://github.com/scikit-learn/scikit-learn",
+   "commit_sha": "3d1502a26d5599f2d0a16b3b885b187dde2496416845368d78cbe700fef63145",
+   "has_meta": false,
+   "recipe": false
+  },
+  "51_classical_mlp_results.json": {
+   "repo_url": "https://github.com/pytorch/pytorch",
+   "commit_sha": "815836222eae0e2a6bbbcbc81cd514081d2b200860674c1f0aee8875db0d8c02",
+   "has_meta": false,
+   "recipe": false
+  },
+  "51_classical_rf_results.json": {
+   "repo_url": "https://github.com/scikit-learn/scikit-learn",
+   "commit_sha": "3d1502a26d5599f2d0a16b3b885b187dde2496416845368d78cbe700fef63145",
+   "has_meta": false,
+   "recipe": false
+  },
+  "51_classical_ridge_results.json": {
+   "repo_url": "https://github.com/scikit-learn/scikit-learn",
+   "commit_sha": "3d1502a26d5599f2d0a16b3b885b187dde2496416845368d78cbe700fef63145",
+   "has_meta": false,
+   "recipe": false
+  },
+  "51_classical_svm_rbf_results.json": {
+   "repo_url": "https://github.com/scikit-learn/scikit-learn",
+   "commit_sha": "3d1502a26d5599f2d0a16b3b885b187dde2496416845368d78cbe700fef63145",
+   "has_meta": false,
+   "recipe": false
+  },
+  "51_classical_xgboost_results.json": {
+   "repo_url": "https://github.com/dmlc/xgboost",
+   "commit_sha": "305fddc7ecfdd8dbc45e52772e0aa91728e00d12b538af8adeb8cfa451536138",
+   "has_meta": false,
+   "recipe": false
+  },
+  "51_geneformer_results.json": {
+   "repo_url": "https://github.com/yehosef19/geneformer",
+   "commit_sha": "34241c46c3fa9fcda0827d92944d432a8f8b5be8572cea7c7f8a32f9ae667eb8",
+   "has_meta": false,
+   "recipe": false
+  },
+  "51_scdiffu_results.json": {
+   "repo_url": "https://github.com/EperLuo/scDiffusion",
+   "commit_sha": "e20ee19090739a874fd8ae001d8337e4d480e52b",
+   "has_meta": false,
+   "recipe": false
+  },
+  "51_scgen_results.json": {
+   "repo_url": "https://github.com/theislab/scgen",
+   "commit_sha": "d79e1f04233c30f9a4eb5b8d57718127909807d7",
+   "has_meta": false,
+   "recipe": false
+  },
+  "51b_classical_detaxis_results.json": {
+   "repo_url": null,
+   "commit_sha": null,
+   "has_meta": false,
+   "recipe": false
+  },
+  "51b_classical_elasticnet_results.json": {
+   "repo_url": null,
+   "commit_sha": null,
+   "has_meta": true,
+   "recipe": true
+  },
+  "51b_classical_gcn_results.json": {
+   "repo_url": null,
+   "commit_sha": null,
+   "has_meta": true,
+   "recipe": true
+  },
+  "51b_classical_knn_results.json": {
+   "repo_url": null,
+   "commit_sha": null,
+   "has_meta": true,
+   "recipe": true
+  },
+  "51b_classical_lightgbm_results.json": {
+   "repo_url": null,
+   "commit_sha": null,
+   "has_meta": true,
+   "recipe": true
+  },
+  "51b_classical_lr_results.json": {
+   "repo_url": null,
+   "commit_sha": null,
+   "has_meta": true,
+   "recipe": true
+  },
+  "51b_classical_mlp_results.json": {
+   "repo_url": null,
+   "commit_sha": null,
+   "has_meta": true,
+   "recipe": true
+  },
+  "51b_classical_ours_results.json": {
+   "repo_url": null,
+   "commit_sha": null,
+   "has_meta": true,
+   "recipe": true
+  },
+  "51b_classical_rf_results.json": {
+   "repo_url": null,
+   "commit_sha": null,
+   "has_meta": true,
+   "recipe": true
+  },
+  "51b_classical_ridge_results.json": {
+   "repo_url": null,
+   "commit_sha": null,
+   "has_meta": true,
+   "recipe": true
+  },
+  "51b_classical_svm_rbf_results.json": {
+   "repo_url": null,
+   "commit_sha": null,
+   "has_meta": true,
+   "recipe": true
+  },
+  "51b_classical_xgboost_results.json": {
+   "repo_url": null,
+   "commit_sha": null,
+   "has_meta": true,
+   "recipe": true
+  },
+  "51b_el_perturb_results.json": {
+   "repo_url": null,
+   "commit_sha": null,
+   "has_meta": true,
+   "recipe": true
+  },
+  "51b_forest_results.json": {
+   "repo_url": null,
+   "commit_sha": null,
+   "has_meta": false,
+   "recipe": false
+  },
+  "51b_reference_knr05_results.json": {
+   "repo_url": null,
+   "commit_sha": null,
+   "has_meta": true,
+   "recipe": false
+  },
+  "51b_scdiffu_results.json": {
+   "repo_url": null,
+   "commit_sha": null,
+   "has_meta": true,
+   "recipe": true
+  },
+  "51b_scgen_results.json": {
+   "repo_url": null,
+   "commit_sha": null,
+   "has_meta": true,
+   "recipe": true
+  },
+  "51b_scgenept_results.json": {
+   "repo_url": null,
+   "commit_sha": null,
+   "has_meta": true,
+   "recipe": true
+  }
+ }
+}

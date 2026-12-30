@@ -1,0 +1,24 @@
+{
+ "arm": "D2",
+ "group": "D",
+ "config_diff": "CENS_W=1（去信息性删失加权）",
+ "role": "信息性删失加权（C2 主张）贡献：删失行权重 2.0→1.0；预期删失子集 flat_cens 掉。",
+ "expect": "flat_cens 掉",
+ "expect_type": "drop",
+ "metric_ref": "flat_cens",
+ "metrics": {
+  "flat": 0.4048,
+  "sig500": 0.6496,
+  "topk": 0.2972,
+  "det": 0.8114,
+  "flat_cens": 0.278,
+  "flat_uncens": 0.4319
+ },
+ "seed": 11,
+ "batch": 1024,
+ "alpha": 0.75,
+ "epochs_run": 16,
+ "n_in": 4879,
+ "wall_s": 12.3,
+ "protocol": "in-domain fold0 (19/43 exact caliber)"
+}

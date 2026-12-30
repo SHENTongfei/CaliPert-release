@@ -1,0 +1,239 @@
+{
+  "n_rows": 2273,
+  "n_panel_genes": 8563,
+  "label": "det = (|dY|/ctrl_std > 3.0)，与 14_v5_combo.py:86 同一构造",
+  "protocol_note": "所有 null 统计量只用训练折；det 主数字同一测试折",
+  "per_fold": {
+    "0": {
+      "gene_variance": {
+        "pooled": 0.6713,
+        "macro_gene": 0.5,
+        "n_genes_used": 8563,
+        "n_genes_skipped_degenerate": 0
+      },
+      "gene_mean_abs": {
+        "pooled": 0.675,
+        "macro_gene": 0.5,
+        "n_genes_used": 8563,
+        "n_genes_skipped_degenerate": 0
+      },
+      "gene_freq": {
+        "pooled": 0.6887,
+        "macro_gene": 0.5,
+        "n_genes_used": 8563,
+        "n_genes_skipped_degenerate": 0
+      },
+      "gene_ctrl_std": {
+        "pooled": 0.4729,
+        "macro_gene": 0.5,
+        "n_genes_used": 8563,
+        "n_genes_skipped_degenerate": 0
+      }
+    },
+    "1": {
+      "gene_variance": {
+        "pooled": 0.68,
+        "macro_gene": 0.5,
+        "n_genes_used": 8561,
+        "n_genes_skipped_degenerate": 2
+      },
+      "gene_mean_abs": {
+        "pooled": 0.6825,
+        "macro_gene": 0.5,
+        "n_genes_used": 8561,
+        "n_genes_skipped_degenerate": 2
+      },
+      "gene_freq": {
+        "pooled": 0.6974,
+        "macro_gene": 0.5,
+        "n_genes_used": 8561,
+        "n_genes_skipped_degenerate": 2
+      },
+      "gene_ctrl_std": {
+        "pooled": 0.4722,
+        "macro_gene": 0.5,
+        "n_genes_used": 8561,
+        "n_genes_skipped_degenerate": 2
+      }
+    },
+    "2": {
+      "gene_variance": {
+        "pooled": 0.6749,
+        "macro_gene": 0.5,
+        "n_genes_used": 8562,
+        "n_genes_skipped_degenerate": 1
+      },
+      "gene_mean_abs": {
+        "pooled": 0.6783,
+        "macro_gene": 0.5,
+        "n_genes_used": 8562,
+        "n_genes_skipped_degenerate": 1
+      },
+      "gene_freq": {
+        "pooled": 0.6922,
+        "macro_gene": 0.5,
+        "n_genes_used": 8562,
+        "n_genes_skipped_degenerate": 1
+      },
+      "gene_ctrl_std": {
+        "pooled": 0.472,
+        "macro_gene": 0.5,
+        "n_genes_used": 8562,
+        "n_genes_skipped_degenerate": 1
+      }
+    },
+    "3": {
+      "gene_variance": {
+        "pooled": 0.6829,
+        "macro_gene": 0.5,
+        "n_genes_used": 8561,
+        "n_genes_skipped_degenerate": 2
+      },
+      "gene_mean_abs": {
+        "pooled": 0.6857,
+        "macro_gene": 0.5,
+        "n_genes_used": 8561,
+        "n_genes_skipped_degenerate": 2
+      },
+      "gene_freq": {
+        "pooled": 0.6983,
+        "macro_gene": 0.5,
+        "n_genes_used": 8561,
+        "n_genes_skipped_degenerate": 2
+      },
+      "gene_ctrl_std": {
+        "pooled": 0.4745,
+        "macro_gene": 0.5,
+        "n_genes_used": 8561,
+        "n_genes_skipped_degenerate": 2
+      }
+    },
+    "4": {
+      "gene_variance": {
+        "pooled": 0.6734,
+        "macro_gene": 0.5,
+        "n_genes_used": 8562,
+        "n_genes_skipped_degenerate": 1
+      },
+      "gene_mean_abs": {
+        "pooled": 0.6767,
+        "macro_gene": 0.5,
+        "n_genes_used": 8562,
+        "n_genes_skipped_degenerate": 1
+      },
+      "gene_freq": {
+        "pooled": 0.6878,
+        "macro_gene": 0.5,
+        "n_genes_used": 8562,
+        "n_genes_skipped_degenerate": 1
+      },
+      "gene_ctrl_std": {
+        "pooled": 0.4755,
+        "macro_gene": 0.5,
+        "n_genes_used": 8562,
+        "n_genes_skipped_degenerate": 1
+      }
+    }
+  },
+  "mean": {
+    "gene_variance": {
+      "pooled": 0.6765,
+      "macro_gene": 0.5
+    },
+    "gene_mean_abs": {
+      "pooled": 0.6796,
+      "macro_gene": 0.5
+    },
+    "gene_freq": {
+      "pooled": 0.6929,
+      "macro_gene": 0.5
+    },
+    "gene_ctrl_std": {
+      "pooled": 0.4734,
+      "macro_gene": 0.5
+    }
+  },
+  "cell_level_macro_check": {
+    "0": {
+      "ours_abs_pred": {
+        "macro_gene": 0.7118,
+        "n_genes_used": 8563,
+        "n_genes_skipped": 0
+      }
+    },
+    "1": {
+      "ours_abs_pred": {
+        "macro_gene": 0.7099,
+        "n_genes_used": 8561,
+        "n_genes_skipped": 2
+      }
+    },
+    "2": {
+      "ours_abs_pred": {
+        "macro_gene": 0.7133,
+        "n_genes_used": 8562,
+        "n_genes_skipped": 1
+      }
+    },
+    "3": {
+      "ours_abs_pred": {
+        "macro_gene": 0.714,
+        "n_genes_used": 8561,
+        "n_genes_skipped": 2
+      }
+    },
+    "4": {
+      "ours_abs_pred": {
+        "macro_gene": 0.6926,
+        "n_genes_used": 8562,
+        "n_genes_skipped": 1
+      }
+    }
+  },
+  "verdict": {
+    "best_null": "gene_freq",
+    "best_null_pooled": 0.6929,
+    "ours_det": 0.852,
+    "delta_vs_best_null": 0.1591,
+    "rule_S1_delta_ge_0.03": true,
+    "macro_granularity": "所有 gene-only null 的 macro-per-gene AUROC 恒为 0.500（基因内全 tie）"
+  },
+  "train_mean_baseline": {
+    "per_fold": {
+      "0": {
+        "flat": 0.2058,
+        "sig500": 0.34,
+        "topk": 0.167
+      },
+      "1": {
+        "flat": 0.2085,
+        "sig500": 0.3374,
+        "topk": 0.1664
+      },
+      "2": {
+        "flat": 0.202,
+        "sig500": 0.3374,
+        "topk": 0.1627
+      },
+      "3": {
+        "flat": 0.201,
+        "sig500": 0.3317,
+        "topk": 0.1654
+      },
+      "4": {
+        "flat": 0.1591,
+        "sig500": 0.26,
+        "topk": 0.1416
+      }
+    },
+    "mean": {
+      "flat": 0.1953,
+      "sig500": 0.3213,
+      "topk": 0.1606
+    },
+    "note": "训练折逐基因 dY 均值当预测（所有行同值）→ 44b 官方三口径；这是 lit-reviewer 要求的 '训练集平均 Δ' 负对照",
+    "vs_ours": {
+      "flat": 0.1819
+    }
+  }
+}

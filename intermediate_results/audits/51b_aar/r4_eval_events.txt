@@ -1,0 +1,95 @@
+1|2026-11-19 04:19|S0|done|nm|poll: replogle x3 + norman complete (.aria2 control files gone, singlecell size stable 106
+2|2026-11-19 04:19|S1|done|nm|2102 dedup target genes: replogle bulk 2057 (obs_names), replogle singlecell 2057 (obs.gen
+25|2026-11-19 18:30|W-GPU-DIRECTIVE|acknowledged|nm|coordinator override received: all matrix ops to GPU via torch+cuda with nt AdaptiveBatche
+26|2026-11-19 18:32|W3a-pair|running|nm|norman h5ad backed introspect + group means + pair feats
+27|2026-11-19 18:32|W3a-pair|done|nm|norman_pairs.npz dY_n (77, 2000) pair_feat (52, 4354) (single 25/double 52); energy MW p=8
+37|2026-11-19 18:41|W3a-2-verify|done|nm|norman_pairs.npz audited (concurrent writer 18:31-18:32): dY_n (77,2000)=25 singles+52 dou
+52|2026-11-19 19:41|W2-3|running|fr|D3/D1 external auth: best arm from 03f_results.json = ablation_noHygiene (0.2899); product
+55|2026-11-19 19:46|W2-3|running|fr|D3/D1 external auth: best arm from 03f_results.json = ablation_noHygiene (0.2899); product
+56|2026-11-19 20:07|W2-3|running|fr|D3/D1 external auth: best arm from 03f_results.json = ablation_noHygiene (0.2899); product
+57|2026-11-19 20:34|W-PARALLEL-GPU|acknowledged|fr|parallel directive received; status: ALL queued GPU items already DONE with artifacts (A1 
+60|2026-11-19 20:40|W2-3|done|fr+rpe|decay L3 frangieh global rho 0.0253 (per-pert median 0.0201, n=23 perts x 8331 genes, 272 
+61|2026-11-19 20:46|W-FINAL|done|fr+rpe+nm|merged-agent session complete: W2-1 F1 width_bayes.npz (unit test eb 0.9463>=perrow 0.9344
+62|2026-11-19 23:02|XSEC-1|running|fr|Frangieh target repair: guide-prefix decode (sgRNA col) + exact/pattern/alias/fuzzy ladder
+83|2026-11-20 01:13|RX-1|running|fr|retrieval-augmented cross-domain inference: two-layer library (K562 train rows + Frangieh 
+84|2026-11-20 01:16|RX-1|done|fr|RA (transductive, self-excluded 2-layer library) all152 global rho 0.6878 vs same-run zero
+85|2026-11-20 01:16|RX-2|done|fr|scaling grid 6 combos: status quo 0.0468, K562-stats 0.0305, Frangieh-stats 0.012, best no
+89|2026-11-20 01:22|RX-2b|done|fr|addendum clarifying RX-2 auto-verdict: spread 0.0348 is driven by EVERY re-centering/re-z 
+92|2026-11-20 01:56|RX-1|running|fr|retrieval-augmented cross-domain inference: two-layer library (K562 train rows + Frangieh 
+93|2026-11-20 01:58|RX-1b|running|fr|protein 3-tower expansion closed-loop retest: merge frangieh_new esm2_650M/prot_t5_xl/ankh
+94|2026-11-20 01:59|RX-1|running|fr|retrieval-augmented cross-domain inference: two-layer library (K562 train rows + Frangieh 
+97|2026-11-20 02:01|RX-1b|running|fr|protein 3-tower expansion closed-loop retest: merge frangieh_new esm2_650M/prot_t5_xl/ankh
+114|2026-11-20 02:24|RX-5|done|fr|activity flat -0.4163 vs gene flat 0.0468 (ratio -8.9x); per-pert act median -0.4286; stab
+116|2026-11-20 02:32|RX-5b|done|fr|independent scipy verification from frangieh_zs_preds.npz: gene flat 0.0468 (=27 frozen), 
+119|2026-11-20 05:16|EXP-34-PREP|done|rpe|joint_tensors.npz: gwps aux 6678 (+ood 1670, -nc_missing 55), rpe1 aux 1848 (+ood 463), in
+122|2026-11-20 07:15|EXP-34-PREP|done|rpe|joint_tensors.npz: gwps aux 6666 (+ood 1667, -nc_missing 55), rpe1 aux 1844 (+ood 462), in
+128|2026-11-20 08:42|EXP-34-FINAL|done|rpe|3-arm + loww verdict: A flat 0.3772 | B(0.3) 0.3769 C(0.3/0.2) 0.3767 | B(0.2) 0.3763 C(0.
+138|2026-11-20 13:14|AST2-1-targets|done|fr|union(g,r)=8268 (g=8333 rows uniq=7813 dup=520, r=2306 rows uniq=2188 dup=118, shared=1733
+146|2026-11-20 14:47|AST2-5-lut-v2|done|fr+rpe|M=9933 genes; gwps8333 five-domain=20.12% (goal>=95); per-domain={"esm2": 20.57, "prot_t5"
+148|2026-11-20 18:03|AST2-5-lut-v2|done|fr+rpe|M=9933 genes; gwps8333 five-domain=98.56% (goal>=95); per-domain={"esm2": 99.95, "prot_t5"
+149|2026-11-20 18:07|AST3-2-lut-v2-rebuild|done|fr+rpe|LUT v2 rebuilt with complete five towers (ankh AST3-1 PASS merged in): M=9933 genes; gwps 
+151|2026-11-20 18:15|EXP-34-PREP|done|rpe|joint_tensors.npz: gwps aux 6666 (+ood 1667, -nc_missing 55), rpe1 aux 1844 (+ood 462), in
+187|2026-11-20 20:40|DBG-4-FULLRUN|done|rpe|36b 修复版全量 100ep 完成（_36b_run4.log，exit 0，finetuned 100ep=677s）：36B DONE 数字 = rpe1_fewshot_f
+189|2026-11-20 21:20|DBG-6-WDIAG|done|rpe|W/h 行方差诊断（36b_wdiag.py，trained fold0 net）：K562_te h_rowstd=0.602 h_rowcos=0.881 W_rowstd=3
+190|2026-11-20 21:30|36C-1-START|done|rpe|36c LoRA 旁路路线启动（决策已定）：36c_lora_rpe1.py = 36b 修复版（K562 fold0 + 组切分 + 评测协议）+ 29 FS-1 LoRA 注入
+202|2026-11-20 21:50|36D-3-VERDICT|done|rpe|36d 遗忘载体判定完成（36d_lora_split.py，三臂 1950s，exit 0）：判定 FALSIFIED——三臂均未双赢。臂 a LoRA-only（113K，lr
+203|2026-11-20 23:43|OMEGA-1-START|done|rpe|OMEGA-1 36e 通路隔离启动（40_isolated_fewshot.py）：v7 + LoRA rank16 trunk 旁路 + RPE1 专用读出 Q_r/bias_
+204|2026-11-20 23:44|OMEGA-1-START|done|rpe|OMEGA-1 36e 通路隔离启动（40_isolated_fewshot.py）：v7 + LoRA rank16 trunk 旁路 + RPE1 专用读出 Q_r/bias_
+205|2026-11-20 23:46|OMEGA-1-START|done|rpe|OMEGA-1 36e 通路隔离启动（40_isolated_fewshot.py）：v7 + LoRA rank16 trunk 旁路 + RPE1 专用读出 Q_r/bias_
+206|2026-11-20 23:48|OMEGA-1-START|done|rpe|OMEGA-1 36e 通路隔离启动（40_isolated_fewshot.py）：v7 + LoRA rank16 trunk 旁路 + RPE1 专用读出 Q_r/bias_
+213|2026-11-21 00:21|OMEGA-1-6-DECOMP-NOTE|done|rpe|OMEGA-1 漂移源分解口径注记（评估包用）：k562 探针 4 路径中 3 路已报——blend(LoRA+学习g)=Δtotal 0.0621；g0(LoRA+g强制0)=L
+214|2026-11-21 00:21|OMEGA-2-START|done|nm|OMEGA-2 Norman strict 公平对比启动（41_norman_strict_ra.py）：口径与 23 锚完全对齐（strict 35 双基因对 valid、esm
+215|2026-11-21 00:22|OMEGA-2-START|done|nm|OMEGA-2 Norman strict 公平对比启动（41_norman_strict_ra.py）：口径与 23 锚完全对齐（strict 35 双基因对 valid、esm
+217|2026-11-21 00:34|OMEGA-2-3-ARM-B|done|nm|臂 b RA 双层库（K562 2273 + Norman 47 ft 行，35c 组切，23 口径 kNN-5 纯均值 raw 值）：self-exclusion 主判 n=35
+218|2026-11-21 00:39|OMEGA-2-4-ARM-C|done|nm|臂 c RA+Q_r mu 融合（0.5 R_lt + 0.5 mu；mu=40_36e_state.pt (E1-main)）：n=35 spearman=0.6221；Norm
+219|2026-11-21 00:39|OMEGA-2-5-VERDICT|done|nm|OMEGA-2 verdict: PASS: Norman few-shot 正向作用成立 — 臂 b(self-excl) 0.6588 > 0.294；臂 c 0.6221 未
+220|2026-11-21 00:41|OMEGA-2-START|done|nm|OMEGA-2 Norman strict 公平对比启动（41_norman_strict_ra.py）：口径与 23 锚完全对齐（strict 35 双基因对 valid、esm
+229|2026-11-21 00:53|OMEGA-2-3-ARM-B|done|nm|臂 b RA 双层库（K562 2273 + Norman 47 ft 行，35c 组切，23 口径 kNN-5 纯均值 raw 值）：self-exclusion 主判 n=30
+230|2026-11-21 00:59|OMEGA-2-4-ARM-C|done|nm|臂 c RA+Q_r mu 融合（0.5 R_lt + 0.5 mu；mu=40_36e_state.pt (E1-main)）：n=30 spearman=0.5973；Norm
+231|2026-11-21 00:59|OMEGA-2-5-VERDICT|done|nm|OMEGA-2 verdict: PASS: Norman few-shot 正向作用成立 — 臂 b(self-excl) 0.6304 > 0.294；臂 c 0.5973 未
+254|2026-11-21 01:35|OMEGA-1-PKG-READY|done|rpe|OMEGA-1 评估包就绪（领导评估[未跑]为过时信息——本断点前已完成并落盘，本包按已验证产物如实交付，未重跑）：40_isolated_fewshot.py AST OK 23
+255|2026-11-21 01:35|OMEGA-2-PKG-READY|done|nm|OMEGA-2 评估包就绪（领导评估[未跑]为过时信息——本断点前已完成两轮并落盘，本包按已验证产物如实交付，未重跑）：41_norman_strict_ra.py AST OK 
+257|2026-11-21 01:54|OMEGA-2-ARCHIVED|done|nm|OMEGA-2 领导第二轮验收通过归档（P1 解决）：Norman strict 公平对比 PASS——臂 a 锚复现 0.284 vs 0.2840（Δ=0 满分，n=30，±0
+258|2026-11-21 01:54|OMEGA-1C-START|done|rpe|OMEGA-1 第三版启动（40c_domain_cond_branch.py，领导打回设计）：域条件增量分支 Δh=MLP_delta(x_pad,s)（2 层 256，输入含域
+267|2026-11-21 02:13|OMEGA-1C-PKG-READY|done|rpe|OMEGA-1 第三版（40c_domain_cond_branch.py，领导打回设计）评估包就绪（805s，exit 0）：域条件增量分支 Δh=MLP_delta([x,do
+274|2026-11-21 02:39|OMEGA-1D-PKG-READY|done|rpe|OMEGA-1 第四版（40d_zeroinit_branch.py，领导指定 E1 生长方式 × 40c 域隔离最终合体）评估包就绪（562s，exit 0）：40c 架构全保留
+275|2026-11-21 02:45|OMEGA-1E-START|done|rpe|OMEGA-1 最后一发启动（40e_varreg.py，领导第四轮设计）：40d 架构全保留（零 init 低秩 Δh 分支 + 域门控 + K562 冻结 + 阶段1 自证 ≤
+422|2026-11-21 22:59|MG-49b|start|nm|2b Norman GI 启动（46 基因 × 模型非加性分解）
+423|2026-11-21 23:00|MG-49b|start|nm|2b Norman GI 启动（46 基因 × 模型非加性分解）
+424|2026-11-21 23:00|MG-49b|start|nm|2b Norman GI 启动（46 基因 × 模型非加性分解）
+425|2026-11-21 23:01|MG-49b|start|nm|2b Norman GI 启动（46 基因 × 模型非加性分解）
+426|2026-11-21 23:01|MG-49b|start|nm|2b Norman GI 启动（46 基因 × 模型非加性分解）
+427|2026-11-21 23:02|MG-49b|done|nm|2b 完成 12.7s：锚 10 对 spearman 均值 -0.306、pooled -0.255 → NOVEL；top-20 候选 + 热图 D:\CaliPert\min
+430|2026-11-21 23:02|MG-49d|start|rpe|2d 细胞脆弱性 K562 vs RPE1 启动
+432|2026-11-21 23:04|MG-49e|start|fr|2e 免疫 biomarker（Frangieh det × IFN/AP）
+434|2026-11-21 23:08|MG-49d|start|rpe|2d 细胞脆弱性 K562 vs RPE1 启动
+447|2026-11-22 00:41|CFCC-G|done|nm|发现G(emergent非加性方向性)=HALF-SUP：基线口径确为观测GI复现(GEARS Nat Biotech 2024 PMID37592036; Norman Scie
+455|2026-11-23 09:26|51-scgen|done|fr+rpe|scGen 5 折 base-only {'flat': 0.0008, 'sig500': -0.0001, 'topk': 0.0583} + selfft_probe {'f
+456|2026-11-23 09:33|51-classical|start|fr+rpe|B 组 10 模型批量启动：xgb(CUDA)/lgbm(诊断后按例外 CPU 留痕)/rf/knn/mlp(CUDA)/gcn(CUDA 可选)/lr/ridge/elastic
+457|2026-11-23 09:51|51-classical-lr|done|fr+rpe|5 折 {'flat': 0.1309, 'sig500': 0.113, 'topk': 0.0935}；Frangieh zs 0.0039；RPE1 zs 0.0266；10
+458|2026-11-23 10:47|51-classical|start|fr+rpe|B 组 10 模型批量启动：xgb(CUDA)/lgbm(诊断后按例外 CPU 留痕)/rf/knn/mlp(CUDA)/gcn(CUDA 可选)/lr/ridge/elastic
+459|2026-11-23 10:55|51-scotm|fail|rpe|scOTM(WangyuchenCS/scOTM, 3★, 无 license) 判 fail：协议=药物扰动转录组响应（unpaired drug data + ESM2 分子嵌
+460|2026-11-23 14:28|51-classical|start|fr+rpe|B 组 10 模型批量启动：xgb(CUDA)/lgbm(诊断后按例外 CPU 留痕)/rf/knn/mlp(CUDA)/gcn(CUDA 可选)/lr/ridge/elastic
+462|2026-11-24 03:18|51-classical|start|fr+rpe|B 组 10 模型批量启动：xgb(CUDA)/lgbm(诊断后按例外 CPU 留痕)/rf/knn/mlp(CUDA)/gcn(CUDA 可选)/lr/ridge/elastic
+464|2026-11-24 03:33|51-classical|start|fr+rpe|B 组 10 模型批量启动：xgb(CUDA, XGB3.2 新API tree_method=hist+device=cuda, top-300 |z| 基因+行均值填充)/lg
+465|2026-11-24 03:36|51-classical|start|fr+rpe|B 组 10 模型批量启动：xgb(CUDA, XGB3.2 新API tree_method=hist+device=cuda, top-300 |z| 基因+行均值填充)/lg
+466|2026-11-24 03:36|51-classical|start|fr+rpe|B 组 10 模型批量启动：xgb(CUDA, XGB3.2 新API tree_method=hist+device=cuda, top-300 |z| 基因+行均值填充)/lg
+476|2026-11-24 03:56|51-geneformer|done|fr+rpe|Geneformer-LUT 探针 5 折 {'flat': 0.2018, 'sig500': 0.1941, 'topk': 0.0914}；Frangieh zs 0.016
+477|2026-11-24 04:27|51-classical-xgboost|done|fr+rpe|5 折 {'flat': 0.043, 'sig500': 0.1293, 'topk': 0.0616}；Frangieh zs 0.0007；RPE1 zs -0.0099；3
+478|2026-11-24 04:46|51-classical|start|fr+rpe|B 组 10 模型批量启动：xgb(CUDA, XGB3.2 新API tree_method=hist+device=cuda, top-300 |z| 基因+行均值填充)/lg
+479|2026-11-24 04:49|51-classical|start|fr+rpe|B 组 10 模型批量启动：xgb(CUDA, XGB3.2 新API tree_method=hist+device=cuda, top-300 |z| 基因+行均值填充)/lg
+480|2026-11-24 04:55|51-classical-xgb-resume|info|fr+rpe|run5b 后台任务被平台回收（killed）于 04:35 前后：xgboost 已跑完并落盘（51_classical_xgboost_results.json，top-300
+483|2026-11-24 08:50|51-classical-rf|done|fr+rpe|v4 按折/按块前台重跑：5 折 {'flat': 0.2206, 'sig500': 0.2133, 'topk': 0.1083}；Frangieh zs 0.0126；RPE
+484|2026-11-24 10:14|51-classical-lightgbm|done|fr+rpe|v4 按折/按块前台重跑：5 折 {'flat': 0.0546, 'sig500': 0.1564, 'topk': 0.0641}；Frangieh zs 0.0017；RPE
+485|2026-11-24 10:16|51-classical-knn|done|fr+rpe|v4 按折/按块前台重跑：5 折 {'flat': 0.3109, 'sig500': 0.3005, 'topk': 0.1509}；Frangieh zs 0.0121；RPE
+487|2026-11-24 11:06|51-scdiffu|done-v4|fr+rpe|scDiffusion 自训（AE20k+BB1.2e4, 无条件生成，CUDA）：5 折 {'flat': 0.0003, 'sig500': -0.0004, 'topk': 
+488|2026-11-24 11:12|51-classical-ridge|done|fr+rpe|v4 按折/按块前台重跑：5 折 {'flat': 0.2983, 'sig500': 0.2798, 'topk': 0.1598}；Frangieh zs -0.0073；RP
+489|2026-11-24 11:23|51-classical-elasticnet|done|fr+rpe|v4 按折/按块前台重跑：5 折 {'flat': 0.1404, 'sig500': 0.1536, 'topk': 0.0686}；Frangieh zs -0.0078；RP
+490|2026-11-24 11:26|51-classical-svm_rbf|done|fr+rpe|v4 按折/按块前台重跑：5 折 {'flat': 0.0623, 'sig500': 0.1759, 'topk': 0.0641}；Frangieh zs None；RPE1 
+491|2026-11-24 11:27|51-classical-mlp|done|fr+rpe|v4 按折/按块前台重跑：5 折 {'flat': 0.3375, 'sig500': 0.323, 'topk': 0.1505}；Frangieh zs 0.0048；RPE1
+492|2026-11-24 11:32|51-classical-gcn|done|fr+rpe|v4 按折/按块前台重跑：5 折 {'flat': 0.0748, 'sig500': 0.0732, 'topk': 0.0619}；Frangieh zs None；RPE1 
+495|2026-11-24 18:35|51-scgenept|start|nm|v5 接管收尾：v4 GEARS 图数据集 latent bug（预测 batch.x 为 [B,n_genes]，pred_perturb 期望 [B,2,n_genes] ->
+496|2026-11-24 18:35|51-STATE|info|rpe|v5 STATE #1：B 组 10/10 + A 组 scgen/scdiffu 已有 json（不动）；v5 开跑 A 组补 2 个：scgenept（v5_sgpred.py
+511|2026-11-25 05:21|51b-scdiffu|done|fr+rpe|A 组 scdiffu 统一尺子完成 mean={'flat': 0.1067, 'sig500': 0.2219, 'topk': 0.0904} {'frangieh_zs':
+516|2026-11-25 05:52|51b-scgen|done|fr|A 组 scgen 统一尺子完成 mean={'flat': 0.0916, 'sig500': 0.2367, 'topk': 0.1059} {'frangieh_zs': {
+529|2026-11-25 08:25|51b-scgenept|done|fr+rpe|A 组 scgenept 统一尺子完成 mean={'flat': 0.0014, 'sig500': -0.0626, 'topk': 0.1271} {'frangieh_zs

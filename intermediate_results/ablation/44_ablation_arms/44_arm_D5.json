@@ -1,0 +1,24 @@
+{
+ "arm": "D5",
+ "group": "D",
+ "config_diff": "去 σ 头：σ 恒为 1（去 s_a/s_b）",
+ "role": "异方差不确定性贡献：amp 头移除后区间似然与残差缩放失去逐行 σ；预期 flat 掉。",
+ "expect": "flat 掉",
+ "expect_type": "drop",
+ "metric_ref": "flat",
+ "metrics": {
+  "flat": 0.4047,
+  "sig500": 0.6494,
+  "topk": 0.2976,
+  "det": 0.7671,
+  "flat_cens": 0.2784,
+  "flat_uncens": 0.4317
+ },
+ "seed": 11,
+ "batch": 1024,
+ "alpha": 0.75,
+ "epochs_run": 10,
+ "n_in": 4879,
+ "wall_s": 8.9,
+ "protocol": "in-domain fold0 (19/43 exact caliber)"
+}

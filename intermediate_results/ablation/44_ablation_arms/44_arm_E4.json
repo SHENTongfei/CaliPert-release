@@ -1,0 +1,21 @@
+{
+ "arm": "E4",
+ "group": "E",
+ "config_diff": "无 STRING 混合（γ=0 纯余弦，T=T*=8.0）",
+ "role": "网络先验检索贡献：检索相似度去掉 STRING 邻接项，纯嵌入余弦；预期低于 E0。",
+ "expect": "低于 E0",
+ "expect_type": "drop",
+ "metrics": {
+  "flat": 0.7323,
+  "sig500": 0.7019,
+  "topk": 0.6105
+ },
+ "delta": {
+  "flat": 0.0189,
+  "sig500": 0.0205,
+  "topk": 0.0143
+ },
+ "delta_vs": "E0",
+ "protocol": "27/29 RA pipeline, all-152 transductive, frozen K562 5-fold base (29 C_zero_RA_calibrated caliber)",
+ "wall_s": 226.6
+}

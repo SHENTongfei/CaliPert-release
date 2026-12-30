@@ -1,0 +1,505 @@
+{
+ "round": "82_calipert_v9",
+ "model": "CaliPert-v9",
+ "naming": {
+  "whole_model": "CaliPert",
+  "version": "v9",
+  "reference_line": "stack_ref-v9",
+  "note": "per 81_naming_standard.md; CaliBridge disabled"
+ },
+ "prereg": "82_prereg_v9_winctl.md (frozen)",
+ "k562_internal_axis": {
+  "official": [
+   0.3878,
+   0.6399,
+   0.288
+  ],
+  "note": "cited unchanged (j_step1), not re-scored"
+ },
+ "E2_rpe1": {
+  "F_arm_v9": {
+   "flat_z": 0.8268,
+   "flat_raw": 0.8387,
+   "point_win": "10/10",
+   "holm_sig_win": "9/10",
+   "all_win": false
+  },
+  "F_arm_stack_ref_v9": {
+   "flat_z": 0.7882,
+   "flat_raw": 0.7853,
+   "point_win": "10/10",
+   "holm_sig_win": "9/10"
+  },
+  "T_arm_v9": {
+   "flat_z": 0.8213,
+   "flat_raw": 0.8379,
+   "point_win": "2/3",
+   "holm_sig_win": "2/3",
+   "all_win": false
+  },
+  "per_method_F": {
+   "ridge": {
+    "baseline_flat_z": 0.6402,
+    "v9_flat_z": 0.8268,
+    "point_win": true,
+    "p_boot_raw": 0.0005,
+    "p_holm": 0.005
+   },
+   "svm_rbf": {
+    "baseline_flat_z": 0.5006,
+    "v9_flat_z": 0.8268,
+    "point_win": true,
+    "p_boot_raw": 0.0005,
+    "p_holm": 0.005
+   },
+   "knn": {
+    "baseline_flat_z": 0.761,
+    "v9_flat_z": 0.8268,
+    "point_win": true,
+    "p_boot_raw": 0.0005,
+    "p_holm": 0.005
+   },
+   "lr": {
+    "baseline_flat_z": 0.4371,
+    "v9_flat_z": 0.8268,
+    "point_win": true,
+    "p_boot_raw": 0.0005,
+    "p_holm": 0.005
+   },
+   "elasticnet": {
+    "baseline_flat_z": 0.5308,
+    "v9_flat_z": 0.8268,
+    "point_win": true,
+    "p_boot_raw": 0.269,
+    "p_holm": 0.269
+   },
+   "rf": {
+    "baseline_flat_z": 0.7548,
+    "v9_flat_z": 0.8268,
+    "point_win": true,
+    "p_boot_raw": 0.008,
+    "p_holm": 0.016
+   },
+   "xgboost": {
+    "baseline_flat_z": -0.0208,
+    "v9_flat_z": 0.8268,
+    "point_win": true,
+    "p_boot_raw": 0.0005,
+    "p_holm": 0.005
+   },
+   "lightgbm": {
+    "baseline_flat_z": -0.0212,
+    "v9_flat_z": 0.8268,
+    "point_win": true,
+    "p_boot_raw": 0.0005,
+    "p_holm": 0.005
+   },
+   "mlp": {
+    "baseline_flat_z": 0.69,
+    "v9_flat_z": 0.8268,
+    "point_win": true,
+    "p_boot_raw": 0.0005,
+    "p_holm": 0.005
+   },
+   "gcn": {
+    "baseline_flat_z": 0.3721,
+    "v9_flat_z": 0.8268,
+    "point_win": true,
+    "p_boot_raw": 0.0005,
+    "p_holm": 0.005
+   }
+  },
+  "per_method_T": {
+   "ridge": {
+    "baseline_flat_z": 0.6347,
+    "v9_T_flat_z": 0.8213,
+    "point_win": true,
+    "p_holm": 0.0015
+   },
+   "svm_rbf": {
+    "baseline_flat_z": 0.528,
+    "v9_T_flat_z": 0.8213,
+    "point_win": true,
+    "p_holm": 0.0015
+   },
+   "knn": {
+    "baseline_flat_z": 0.9016,
+    "v9_T_flat_z": 0.8213,
+    "point_win": false,
+    "p_holm": 0.0015
+   }
+  },
+  "ablations": {
+   "no_router_uniform": {
+    "flat_z": 0.8541,
+    "flat_raw": 0.8402
+   },
+   "beta0": {
+    "attn_config": [
+     0.0,
+     16.0,
+     5
+    ],
+    "router_inner_flat_z": 0.345629,
+    "flat_z": 0.6836,
+    "flat_raw": 0.734
+   },
+   "single_partition_stackref": {
+    "seed11_only": {
+     "flat_z": 0.7872,
+     "flat_raw": 0.7853
+    },
+    "seed12_only_79partition": {
+     "flat_z": 0.7884,
+     "flat_raw": 0.7853
+    }
+   },
+   "frozen_gates": {
+    "k_frozen_80_cited_all_pass": true,
+    "l_gate_rox_v9": true
+   }
+  },
+  "relative": {
+   "v9_vs_stackref_v9": {
+    "v9": 0.8268,
+    "stack_ref": 0.7882,
+    "pass": true
+   },
+   "v9_vs_strongest_frozen_special_case": {
+    "strongest": "knn",
+    "its_flat_z": 0.761,
+    "v9": 0.8268,
+    "pass": true
+   },
+   "frozen_special_cases_flat_z_cited": {
+    "knn": 0.761,
+    "svm_rbf": 0.5006,
+    "ridge": 0.6402
+   }
+  }
+ },
+ "E1_frangieh": {
+  "F_arm_v9": {
+   "flat_z": 0.0228,
+   "flat_raw": 0.6243,
+   "point_win": "5/10",
+   "holm_sig_win": "1/10",
+   "all_win": false
+  },
+  "F_arm_stack_ref_v9": {
+   "flat_z": 0.0999,
+   "flat_raw": 0.7476,
+   "point_win": "8/10",
+   "holm_sig_win": "7/10"
+  },
+  "T_arm_v9": {
+   "flat_z": 0.0208,
+   "flat_raw": 0.6227,
+   "point_win": "1/3",
+   "holm_sig_win": "0/3",
+   "all_win": false
+  },
+  "per_method_F": {
+   "ridge": {
+    "baseline_flat_z": 0.1028,
+    "v9_flat_z": 0.0228,
+    "point_win": false,
+    "p_boot_raw": 0.0005,
+    "p_holm": 0.005
+   },
+   "svm_rbf": {
+    "baseline_flat_z": 0.0141,
+    "v9_flat_z": 0.0228,
+    "point_win": true,
+    "p_boot_raw": 0.003,
+    "p_holm": 0.015
+   },
+   "knn": {
+    "baseline_flat_z": 0.0616,
+    "v9_flat_z": 0.0228,
+    "point_win": false,
+    "p_boot_raw": 0.0005,
+    "p_holm": 0.005
+   },
+   "lr": {
+    "baseline_flat_z": 0.0999,
+    "v9_flat_z": 0.0228,
+    "point_win": false,
+    "p_boot_raw": 0.0005,
+    "p_holm": 0.005
+   },
+   "elasticnet": {
+    "baseline_flat_z": 0.0133,
+    "v9_flat_z": 0.0228,
+    "point_win": true,
+    "p_boot_raw": 0.09,
+    "p_holm": 0.36
+   },
+   "rf": {
+    "baseline_flat_z": 0.0418,
+    "v9_flat_z": 0.0228,
+    "point_win": false,
+    "p_boot_raw": 0.0005,
+    "p_holm": 0.005
+   },
+   "xgboost": {
+    "baseline_flat_z": -0.0017,
+    "v9_flat_z": 0.0228,
+    "point_win": true,
+    "p_boot_raw": 0.455,
+    "p_holm": 0.981
+   },
+   "lightgbm": {
+    "baseline_flat_z": -0.0019,
+    "v9_flat_z": 0.0228,
+    "point_win": true,
+    "p_boot_raw": 0.394,
+    "p_holm": 0.981
+   },
+   "mlp": {
+    "baseline_flat_z": 0.0906,
+    "v9_flat_z": 0.0228,
+    "point_win": false,
+    "p_boot_raw": 0.0005,
+    "p_holm": 0.005
+   },
+   "gcn": {
+    "baseline_flat_z": -0.0022,
+    "v9_flat_z": 0.0228,
+    "point_win": true,
+    "p_boot_raw": 0.327,
+    "p_holm": 0.981
+   }
+  },
+  "per_method_T": {
+   "ridge": {
+    "baseline_flat_z": 0.1086,
+    "v9_T_flat_z": 0.0208,
+    "point_win": false,
+    "p_holm": 0.0015
+   },
+   "svm_rbf": {
+    "baseline_flat_z": 0.0074,
+    "v9_T_flat_z": 0.0208,
+    "point_win": true,
+    "p_holm": 0.221
+   },
+   "knn": {
+    "baseline_flat_z": 0.0556,
+    "v9_T_flat_z": 0.0208,
+    "point_win": false,
+    "p_holm": 0.0015
+   }
+  },
+  "ablations": {
+   "no_router_uniform": {
+    "flat_z": 0.0937,
+    "flat_raw": 0.778
+   },
+   "beta0": {
+    "attn_config": [
+     0.0,
+     16.0,
+     20
+    ],
+    "router_inner_flat_z": 0.004762,
+    "flat_z": 0.0256,
+    "flat_raw": 0.636
+   },
+   "single_partition_stackref": {
+    "seed11_only": {
+     "flat_z": 0.0999,
+     "flat_raw": 0.7476
+    },
+    "seed12_only_79partition": {
+     "flat_z": 0.0999,
+     "flat_raw": 0.7476
+    }
+   },
+   "frozen_gates": {
+    "k_frozen_80_cited_all_pass": true,
+    "l_gate_rox_v9": true
+   }
+  },
+  "relative": {
+   "v9_vs_stackref_v9": {
+    "v9": 0.0228,
+    "stack_ref": 0.0999,
+    "pass": false
+   },
+   "v9_vs_strongest_frozen_special_case": {
+    "strongest": "ridge",
+    "its_flat_z": 0.1028,
+    "v9": 0.0228,
+    "pass": false
+   },
+   "frozen_special_cases_flat_z_cited": {
+    "knn": 0.0616,
+    "svm_rbf": 0.0141,
+    "ridge": 0.1028
+   }
+  }
+ },
+ "criteria": {
+  "E2_win": false,
+  "E1_win": false,
+  "definition": "E2 win = F arm 10/10 (point + Holm) AND T arm 3/3 (point + Holm) AND v9 >= stack_ref-v9 AND v9 >= strongest frozen special case; E1 win = F arm 10/10 + the two relative criteria; cross-arm comparison forbidden (71 rule); titles carry arm labels"
+ },
+ "diagnostics": {
+  "E2_ridge_flip": {
+   "ridge_family_weight_v9": 0.04,
+   "CaliCore_weight_v9": 0.0,
+   "ridge_weight_79": 0.02,
+   "flipped_toward_ridge": true,
+   "note": "diagnostic step of prereg section 3 item 6; if flipped but the test row still loses -> reliability drift, reported as-is, weights NOT retuned"
+  },
+  "E1_ridge_flip": {
+   "ridge_family_weight_v9": 0.0,
+   "CaliCore_weight_v9": 0.0,
+   "ridge_weight_79": 0.0,
+   "flipped_toward_ridge": false,
+   "note": "diagnostic step of prereg section 3 item 6; if flipped but the test row still loses -> reliability drift, reported as-is, weights NOT retuned"
+  }
+ },
+ "weights_stackref_v9": {
+  "E2_rpe1": {
+   "CaliCore": 0.0,
+   "CaliKernel": 0.22,
+   "CaliRidge": 0.04,
+   "CaliMemory": 0.64,
+   "CaliForest": 0.1,
+   "CaliLinear": 0.0,
+   "CaliElastic": 0.0,
+   "ridge_a1": 0.0,
+   "ridge_a3": 0.0,
+   "ridge_a30": 0.0
+  },
+  "E1_frangieh": {
+   "CaliCore": 0.0,
+   "CaliKernel": 0.0,
+   "CaliRidge": 0.0,
+   "CaliMemory": 0.0,
+   "CaliForest": 0.0,
+   "CaliLinear": 1.0,
+   "CaliElastic": 0.0,
+   "ridge_a1": 0.0,
+   "ridge_a3": 0.0,
+   "ridge_a30": 0.0
+  }
+ },
+ "modules_v9": {
+  "E2": {
+   "attn": {
+    "config": [
+     0.75,
+     16.0,
+     5
+    ],
+    "key": "attn|0.75|16|5",
+    "merged_oof_flat_z": 0.292124,
+    "s_intrain_mean": 37.617656
+   },
+   "kern": {
+    "config": [
+     4.0,
+     10.0
+    ],
+    "key": "kern|4|10",
+    "merged_oof_flat_z": 0.289208,
+    "s_intrain_mean": 3.238954
+   },
+   "ro": {
+    "config": 100.0,
+    "key": "ro|100",
+    "merged_oof_flat_z": 0.313434,
+    "s_intrain_mean": 35.280487
+   },
+   "rox": {
+    "config": 100.0,
+    "key": "rox|100",
+    "merged_oof_flat_z": 0.296553,
+    "s_intrain_mean": 35.273863
+   },
+   "res": {
+    "config": "fixed",
+    "key": "res|-",
+    "merged_oof_flat_z": 0.172449,
+    "s_intrain_mean": 0.389185
+   }
+  },
+  "E1": {
+   "attn": {
+    "config": [
+     1.0,
+     16.0,
+     20
+    ],
+    "key": "attn|1|16|20",
+    "merged_oof_flat_z": 0.00884,
+    "s_intrain_mean": 1.25742
+   },
+   "kern": {
+    "config": [
+     4.0,
+     0.1
+    ],
+    "key": "kern|4|0.1",
+    "merged_oof_flat_z": 0.005055,
+    "s_intrain_mean": 1.535258
+   },
+   "ro": {
+    "config": 1.0,
+    "key": "ro|1",
+    "merged_oof_flat_z": -0.000822,
+    "s_intrain_mean": 1.501568
+   },
+   "rox": {
+    "config": 1.0,
+    "key": "rox|1",
+    "merged_oof_flat_z": 0.004461,
+    "s_intrain_mean": 1.63069
+   },
+   "res": {
+    "config": "fixed",
+    "key": "res|-",
+    "merged_oof_flat_z": -0.005809,
+    "s_intrain_mean": 0.079224
+   }
+  }
+ },
+ "routers_v9": {
+  "E2": {
+   "lconst": 0.01,
+   "ent": 0.0,
+   "n_epochs": 27,
+   "best_flat_z": 0.347509
+  },
+  "E1": {
+   "lconst": 0.01,
+   "ent": 0.0,
+   "n_epochs": 16,
+   "best_flat_z": 0.006533
+  }
+ },
+ "evolution": {
+  "CaliPert_v7": {
+   "def": "fixed-weight 0.5/0.5 CaliCore+CaliKernel; K562 official 0.3878/0.6399/0.2880; 5/5 folds beat 14 baselines (locked)",
+   "E2_F_flat_z": 0.5549,
+   "E1_F_flat_z": 0.0072,
+   "role": "K562 internal axis + first external attempt"
+  },
+  "CaliPert_v8": {
+   "def": "CaliMemory+CaliReadout+CaliResidual+CaliRouter in-h forward fusion; single-partition inner OOF",
+   "E2_F_flat_z": 0.8595,
+   "E1_F_flat_z": 0.037,
+   "role": "12/13 F-arm E2 (knn_Tarm cell was a cross-arm violation); E1 lost to ridge (weight-selection noise)"
+  },
+  "CaliPert_v9": {
+   "def": "v8 + U1 repeated inner CV (R=5) + U2 ridge-alpha pool + U3 standardized mixing + CaliReadout-X + T-arm entry",
+   "E2_F_flat_z": 0.8268,
+   "E1_F_flat_z": 0.0228,
+   "role": "this round"
+  }
+ },
+ "wall_s": 0.0
+}

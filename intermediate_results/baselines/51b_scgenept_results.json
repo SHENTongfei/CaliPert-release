@@ -1,0 +1,64 @@
+{
+  "tool": "scgenept",
+  "group": "A_named_software",
+  "protocol": "44b RAW 官方尺子（51b_unified，黄金 PASS）；外部=35c/44c z 协议",
+  "k562_5fold": {
+    "per_fold": {
+      "0": {
+        "flat": 0.0067,
+        "sig500": -0.0629,
+        "topk": 0.13
+      },
+      "1": {
+        "flat": -0.0004,
+        "sig500": -0.053,
+        "topk": 0.1316
+      },
+      "2": {
+        "flat": -0.005,
+        "sig500": -0.0705,
+        "topk": 0.1273
+      },
+      "3": {
+        "flat": -0.0073,
+        "sig500": -0.0735,
+        "topk": 0.1304
+      },
+      "4": {
+        "flat": 0.0131,
+        "sig500": -0.0529,
+        "topk": 0.116
+      }
+    },
+    "mean": {
+      "flat": 0.0014,
+      "sig500": -0.0626,
+      "topk": 0.1271
+    }
+  },
+  "anchors_cited": {
+    "flat": 0.3772,
+    "sig500": 0.6266,
+    "topk": 0.2832,
+    "det": 0.852
+  },
+  "external": {
+    "frangieh_zs": {
+      "flat": 0.0041,
+      "optional_external": true
+    },
+    "rpe1_zs": {
+      "flat": 0.0172,
+      "optional_external": true
+    }
+  },
+  "meta": {
+    "recipe": "scGenePT(czi-ai) norman 预训练 zero-shot（官方 pred_perturb_from_ctrl 语义，v5_sgpred chunks 聚合；K562 32-cell ctrl 子样本+0 填充，miss 留痕）",
+    "device": "cuda（前向 AMP）",
+    "path": "v5_sgpred_chunks",
+    "miss_counts_total": 3136,
+    "n_targets_total": 3441,
+    "miss_note": "norman5045 外靶=ctrl 回退 0（3136/3441，诚实 zero-shot 留痕）"
+  },
+  "generated": "2026-11-25 08:25:17"
+}

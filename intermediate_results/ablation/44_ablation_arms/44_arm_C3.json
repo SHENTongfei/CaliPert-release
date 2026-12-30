@@ -1,0 +1,24 @@
+{
+ "arm": "C3",
+ "group": "C",
+ "config_diff": "去 gate：中性 context p_enc(s[:1]) 恒注入（权重 1）",
+ "role": "上下文门控贡献：full 中 gate 标量（init 0）学习中性锚注入量；去掉后中性 context 无门控恒注入。",
+ "expect": "flat 掉",
+ "expect_type": "drop",
+ "metric_ref": "flat",
+ "metrics": {
+  "flat": 0.4049,
+  "sig500": 0.6495,
+  "topk": 0.2971,
+  "det": 0.8231,
+  "flat_cens": 0.2778,
+  "flat_uncens": 0.432
+ },
+ "seed": 11,
+ "batch": 1024,
+ "alpha": 0.75,
+ "epochs_run": 34,
+ "n_in": 4879,
+ "wall_s": 13.7,
+ "protocol": "in-domain fold0 (19/43 exact caliber)"
+}

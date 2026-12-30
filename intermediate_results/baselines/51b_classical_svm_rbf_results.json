@@ -1,0 +1,65 @@
+{
+  "tool": "classical_svm_rbf",
+  "mode": "51b_unified_rescore",
+  "protocol": "44b RAW 官方尺子（51b_unified.official_metrics，黄金测试 PASS）",
+  "k562_5fold": {
+    "per_fold": {
+      "0": {
+        "flat": 0.4085,
+        "sig500": 0.653,
+        "topk": 0.2995
+      },
+      "1": {
+        "flat": 0.4158,
+        "sig500": 0.6769,
+        "topk": 0.3096
+      },
+      "2": {
+        "flat": 0.378,
+        "sig500": 0.6319,
+        "topk": 0.2786
+      },
+      "3": {
+        "flat": 0.3799,
+        "sig500": 0.6367,
+        "topk": 0.2852
+      },
+      "4": {
+        "flat": 0.3265,
+        "sig500": 0.5695,
+        "topk": 0.2491
+      }
+    },
+    "mean": {
+      "flat": 0.3817,
+      "sig500": 0.6336,
+      "topk": 0.2844
+    }
+  },
+  "anchors_cited": {
+    "flat": 0.3772,
+    "sig500": 0.6266,
+    "topk": 0.2832,
+    "det": 0.852
+  },
+  "external": {
+    "frangieh_zs": {
+      "flat": null,
+      "note": "n/a（not computed, flag）"
+    },
+    "rpe1_zs": {
+      "flat": null,
+      "note": "n/a（not computed, flag）"
+    },
+    "note": "旧 35c/44c z 对齐协议数字（内部数字已弃用，替换为 51b RAW 官方尺子）"
+  },
+  "meta": {
+    "recipe": "KernelRidge-RBF 全面板 γ=1.0（SVR C=1.0 双等价，v4 K 矩阵）",
+    "device": "cuda",
+    "reference": "v4 旧行 top-300+row-mean（zmetric 0.0606）降为 reference",
+    "wall_s": 2.5
+  },
+  "cpu_exception": null,
+  "subset_flag": null,
+  "generated": "2026-11-25 02:40:38"
+}

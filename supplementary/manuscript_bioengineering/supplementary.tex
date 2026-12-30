@@ -1,0 +1,399 @@
+\documentclass[10pt]{article}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{amsmath}
+\usepackage{caption}
+\captionsetup[table]{belowskip=4pt, aboveskip=6pt}
+\setlength{\LTpre}{4pt}
+\setlength{\LTpost}{4pt}
+\usepackage{xeCJK}
+\setCJKmainfont{SimSun}
+\usepackage[hidelinks]{hyperref}
+\begin{document}
+
+\title{\textbf{Supplementary Material S1 --- Abbreviation and Data-Key Glossary for the CaliPert Manuscript}}
+\maketitle
+
+\section*{Scope}
+This document collects every short label used in the main text and in the supplementary material. Main-text abbreviations are listed with their full forms (Table S4a). The data keys of the six result figures F1--F6 are listed with their panel letter and a one-line description (Table S4b). Gate labels are listed with their check semantics (Table S4c). Tables S5--S10 disclose the bulk intermediate results and the negative/unsuccessful rounds in full: the external fair-win baseline grid (S5), the complete ablation grid (S6), components that did not pass their preregistered gates (S7), mining and literature-tiering verdicts (S8), interpretability lens verdicts and threshold/tie disclosures (S9), and the dataset-expansion exclusion log (S10). Gene symbols are not listed: for example \textsc{EXT1} and \textsc{EXT2} are HUGO gene names for extensin 1 and 2, not data keys. Machine-readable originals of every table (and the large per-target/per-gene vectors behind them) are available at https://github.com/SHENTongfei/CaliPert-release.
+
+\begin{center}
+\captionof{table}{S4a. Abbreviations and codes used in the main text.}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{longtable}{@{}p{4.2cm} p{10.4cm}@{}}
+\toprule
+\textbf{Label} & \textbf{Full form / meaning} \\
+\midrule
+\endfirsthead
+\multicolumn{2}{@{}l@{}}{\textit{Table S4a (continued)}}
+\endhead
+CP & CaliPert, the method name of this work \\
+FT & fine-tuned neural branch \\
+KRR & kernel ridge regression \\
+Ridge & ridge regression (penalty $\alpha = 10$ in the main recipe) \\
+kNN & $k$-nearest-neighbour regression (inverse-distance weights) \\
+LoRA & low-rank adaptation (low-rank fine-tuning of the neural trunk) \\
+ESM-2 & Evolutionary Scale Modeling, 650M parameters (protein language model) \\
+ProtT5 & Protein Transformer 5, XL (ProtTrans family, protein language model) \\
+Ankh & protein language model optimised for structure--function (ProtTrans family) \\
+scGPT & single-cell generative pre-trained transformer \\
+Geneformer & single-cell foundation model pre-trained on more than 33 million cells \\
+NMF & non-negative matrix factorisation \\
+TF & transcription factor \\
+MSigDB & Molecular Signatures Database (C5 GO and hallmark pathway collections) \\
+CRISPRi & CRISPR interference (repressor-mediated gene silencing) \\
+CITE-seq & cytoplasmic indexing of transcriptomes and epitopes by sequencing \\
+UMAP & Uniform Manifold Approximation and Projection \\
+KDE & kernel density estimate \\
+ECDF & empirical cumulative distribution function \\
+OOF & out-of-fold (cross-validation fold) \\
+NTC & non-targeting control \\
+sig500 & Spearman correlation restricted to the 500 genes with the largest absolute predictions \\
+det500 & top-500 signal genes by the detection head \\
+det & detection head (CaliTrust gate component) \\
+$w$ & neural-branch fusion weight (share of the fine-tuned branch; main recipe $w = 0.2$) \\
+K & evaluation-metric K used by the metric-robustness panel \\
+$\rho$ & Spearman rank correlation \\
+dY & perturbation response vector ($\Delta$Y, observed change) \\
+TR, TR2/TR3/TR4 & row-protocol variants (training-set row definitions; TR4 training asset is RPE1, guide-level) \\
+K562 & chronic myeloid leukaemia cell line \\
+RPE1 & retinal pigment epithelium cell line (main training asset) \\
+Jurkat & T-cell leukaemia cell line (independent external line, GSE249595) \\
+A549 & lung adenocarcinoma cell line (GSE337804) \\
+HAP1 & near-haploid cell line (GSE286226-KRAB) \\
+GSE249595 & Jurkat Perturb-seq screen (GEO accession) \\
+GSE337804 & A549 CRISPRi screen (GEO accession; 202 named targets) \\
+GSE286226 & HAP1 CRISPRi (KRAB) screen (GEO accession) \\
+\bottomrule
+\end{longtable}
+\end{center}
+
+\begin{center}
+\captionof{table}{S4b. Figure data keys of the six result figures F1--F6 (key, panel letter, one-line description).}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{longtable}{@{}p{3.6cm} p{1.2cm} p{9.6cm}@{}}
+\toprule
+\textbf{Key} & \textbf{Panel} & \textbf{Description} \\
+\midrule
+\endfirsthead
+\multicolumn{3}{@{}l@{}}{\textit{Table S4b (continued)}} \\
+\endhead
+\multicolumn{3}{@{}l@{}}{\textbf{F1 --- training-set accuracy dissection and robustness (RPE1, guide-level TR4)}} \\
+\midrule
+T1 & A & representative-target 7-plex scatter (main cluster, magnitude gradient) + direction-$\rho$ raincloud \\
+T2 & B & pooled predicted-vs-observed joint distribution (hexbin + dual marginals, N4) \\
+T3 & C & quantile--quantile alignment (quantile gradient colouring) \\
+T4 & D & residual distribution (log counts, split $Y$ axis: peak and tail each centred) \\
+T5 & E & effect-strength decile $\rightarrow$ pooled accuracy (gradient lollipop) \\
+T6 & F & magnitude-compression ratio $\times$ gene effect size (raw cloud + octile bootstrap bands) \\
+T14 & G & LoRA-FT residual $\times$ KRR residual N4 joint hexbin \\
+T7 & H & full-pool $\rho$ bootstrap distribution (gradient histogram + 95\% band) \\
+T8 & I & component-error correlation triangle network (edges = error correlations, nodes = single-component $\rho$) \\
+T10 & J & per-fold sig500: CaliPert vs LoRA-FT / Ridge / kNN / KRR \\
+T11 & K & per-gene $\rho$ gradient histogram + KDE + median \\
+T13 & L & detection-head confidence decile $\rightarrow$ sig500 (confidence gradient lollipop) \\
+T12 & M & response-direction asymmetry (up/down targets, $|$error$|$ and bias rainclouds) \\
+T6g & N & gene-mean magnitude $|$Pred$|$ vs $|$dY$|$ (8563 genes, log--log N4) \\
+T9 & O & fusion-weight scan: 5-fold thin lines + mean band + selection point ($w$ = FT share) \\
+T16 & P & per-fold detection-metric vs formal-metric: paired slope chart \\
+T15 & Q & detection-signal gene appearance spectrum across folds (split-$X$ gradient bars) \\
+\midrule
+\multicolumn{3}{@{}l@{}}{\textbf{F2 --- cross-lineage validation (RPE1 re-evaluation + independent Jurkat)}} \\
+\midrule
+EXT-EMB & A & external target-response ring UMAP ($\rho$ gradient + lineage arc bands + ECDF / $\rho$-stratified composition) \\
+E10 & B & zero-shot vs adapted per-target $\rho$ (RPE1) joint hexbin N4 \\
+E16 & C & two-lineage shared-target response-strength dumbbell (top 30) \\
+E1/E15/E4 & D & composite: two-set four-method sig500 dot plot + per-target paired $\Delta\rho$ forest + adaptation scale (split $Y$) \\
+E13 & E & predicted/true magnitude distribution 3D peak-ridge wall \\
+E2 & F & Jurkat $\times$ RPE1 gene-level response strength (log--log hexbin) \\
+E5/E6 & G & two-set per-target $\rho$ peak-ridge \\
+E11 & H & evaluation-metric K robustness (two sets, split $Y$) \\
+E3/E8 & I & composite: two-set det500 signal-gene Venn + effect-size structure bubble array \\
+E13r & J & predicted/true magnitude density ratio (per-bin division of E13 histograms) \\
+E12 & K & gene-level residual $\times$ strength (log--log hexbin + binned medians + bootstrap bands) \\
+E9 & L & strength-stratified $\times$ method $\times$ lineage within-layer accuracy spectrum \\
+E14 & M & gene-level direction-agreement across sets (log$_2$ observed/expected residual hexbin) \\
+E7 & N & two-set per-target direction-agreement rate (rainclouds) \\
+\midrule
+\multicolumn{3}{@{}l@{}}{\textbf{F3 --- ablations (feature sources, predictors, training, robustness)}} \\
+\midrule
+AB-RING & A & hyperparameter $\times$ fold stability ring heatmap (24 settings $\times$ 5 folds; diamond mean track + final-version star, N3) \\
+AB-FEAT3D & B & feature source $\times$ predictor $\times$ fold (3D thin bars + fold-mean bubbles + per-fold white points) \\
+ring-Ridge & C & Ridge $\alpha$ sensitivity (8 settings $\times$ 5 folds) \\
+ring-KRR$\gamma$ & D & KRR $\gamma$ sensitivity (8 settings $\times$ 5 folds) \\
+ring-KRR$\lambda$ & E & KRR $\lambda$ sensitivity (8 settings $\times$ 5 folds) \\
+dim03 & F & predictor solo vs fusion (lollipop + per-fold points) \\
+dim07/08/09/11 & G & FT-solo recipe four small multiples (learning rate / epochs / LoRA rank / loss, shared broken axis) \\
+dim12 & H & training-data learning curve $\times$ 5 folds (thin lines + range bands + mean) \\
+dim08b & I & training-dynamics phase plane (loss--accuracy, epoch gradient) \\
+dim14 & J & seed robustness (3 seeds, single axis) \\
+dim10 & K & trunk-adaptation mode (zero-anchor lollipop) \\
+dim13-TR & L & metric-K sensitivity (TR, gradient line chart) \\
+dim15 & M & row protocols TR2 / TR3 / TR4 (single-axis lollipop) \\
+AB-ENS & N & KRR multi-kernel ensemble vs single kernel (single axis + ensemble reference line) \\
+AB-NOISE & O & feature-noise injection (signed $\Delta$ relative to $\sigma = 0.01$) \\
+AB-SEMB & P & $s$ embedding: zero $=$ noise (null-effect check, dumbbell, single axis) \\
+\midrule
+\multicolumn{3}{@{}l@{}}{\textbf{F4 --- interpretability (adapter attribution, feature importance, programme reproduction, blind spots)}} \\
+\midrule
+I-EMB & A & predicted response-spectrum ring UMAP (true-programme colouring + arc bands + programme composition) \\
+I-NMFRING & B & NMF programme $\times$ top-gene ring heatmap (radial lollipop = reproduction correlation, N3) \\
+I-LORA/H-SVD/ADAPT & C & composite: LoRA-update singular spectrum (3 concentric layers) / trunk-embedding SVD / adapter-parameter shift \\
+I-PWBASIS & D & pathway basis $\times$ shared-gene matrix (bubble size/colour = within-basis rank) \\
+I-FEATIMP & E & feature-importance ECDF (G5-dim vs PW-dim) + top-32 PW tick marks \\
+I-PTC & F & per-target $\rho$ $\times$ response breadth (log-$x$ hexbin + quantile medians + bootstrap bands) \\
+I-KNN & G & kNN retrieval consistency (RPE1: predicted vs true nearest feature neighbours) slope chart \\
+I-PWACC & H & pathway-group accuracy top 32 (bubble size = gene count) \\
+I-RANK & I & highest/lowest per-target $\rho$ genes (6 each) \\
+I-RESID & J & per-gene residual spectrum (log-$x$ gradient histogram + top-6 tick marks) \\
+I-DIRACC & K & per-gene direction-agreement distribution (split $X$: acc = 0 band / main-peak band) \\
+I-DET & L & composite: detection-head cumulative-gain curve + reliability (deciles) \\
+I-XRESID & M & cross-lineage residual (RPE1 training $\times$ Jurkat, log--log hexbin) \\
+I-PC1CONF & N & trunk PC1 $\times$ detection-head confidence (log $x$; rank-one collapse axis) \\
+I-CONF & O & composite: true $\times$ predicted programme confusion matrix + per-programme recovery \\
+\midrule
+\multicolumn{3}{@{}l@{}}{\textbf{F5 --- prescribed mining across three lineages (response clusters, co-activation, enrichment, cross-lineage)}} \\
+\midrule
+A5-EMB & A & RPE1 (TR) response-spectrum ring UMAP (8 clusters + arc bands; point colour = response strength) \\
+A6-CHORD & B & strong-response target co-activation chord (top-20 hubs, $r > 0.6$) \\
+A13 & C & response cluster $\times$ dominant pathway bubble matrix 8$\times$8 \\
+A7 & D & cross-target response hub genes top 30 ($|$dY$|$ variance gradient; top-10 background band) \\
+A9-CAT & E & top-50 target dominant-pathway cross-lineage attribution (attribution dot matrix + pattern-count bars) \\
+A2 & F & three-lineage top response-gene pathway enrichment (three columns, independent broken axes) \\
+A10 & G & same-target multi-guide response concordance (grouped scatter + overlaid ECDFs) \\
+A12 & H & response magnitude $\times$ pathway-annotation count (three-row small multiples, split $X$ isolating end bins) \\
+A11 & I & pathway--pathway co-activation matrix (top 100, clustered, 3 blocks) \\
+A8 & J & RPE1 (TR) vs Jurkat: all-gene hexbin + top-20 direction-flip gene dumbbell \\
+A4 & K & TR guide-level top targets retain strong response at target-level re-evaluation (top 20, split-$Y$ lollipop) \\
+A3 & L & pathway-level response direction vs Jurkat hexbin $\times$2 (shared colour axis) \\
+\midrule
+\multicolumn{3}{@{}l@{}}{\textbf{F6 --- AI-driven discovery (blind-spot localisation, clue attribution, wet-lab priority)}} \\
+\midrule
+B1 & A & residual $\times$ pathway-annotation-count joint hexbin (log--log; top-100 clue genes gold + threshold band) + top-12 clue-gene lollipops \\
+B3 & B & pathway blind spots bottom 32 (horizontal bubble lollipops, worst on top) \\
+B12 & C & blind-spot pathway $\times$ NMF programme transposed heatmap (rows aligned to B) \\
+B4 & D & pathway-level adaptation weights: top-14 ranking (log $x$) + full-4602 ECDF \\
+B5 & E & feature-blind-spot targets: top-16 reverse ranking + full-2542 ECDF \\
+B6-RING & F & NMF programme $\times$ three-lineage activity polar stacked rings + within-lineage 100\% bars \\
+B7-3D & G & lineage-specific dependence candidates: top-10 targets $\times$ three lineages 3D bars + bubbles \\
+B2 & H & confidence $\times$ effect blind spots: hexbin + blind-spot ECDFs + top-12 effect bars + same-target detection-confidence bars \\
+B8 & I & wet-lab priority: 3D bubbles (effect $\times$ residual; size/colour = priority score) + top-20 ranking \\
+B13 & J & clue-gene technical-variant parallel coordinates (6 variables $\times$ top 12, priority gradient) \\
+B10 & K & repair profile: ROC (AUC with 95\% CI) + zero-shot/adapter rainclouds \\
+B11 & L & pathway-adaptation weight $\times$ accuracy four-quadrant plot (dashed = median; black ring = maximum) \\
+B9 & M & clue-residual attribution: dominant-programme load $\times$ residual (programme colour + shape + bootstrap bands) \\
+\bottomrule
+\end{longtable}
+\end{center}
+
+\begin{center}
+\captionof{table}{S4c. Gate labels (external-B build gate, build-phase records).}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{longtable}{@{}p{3.2cm} p{10.4cm}@{}}
+\toprule
+\textbf{Label} & \textbf{Full form / meaning} \\
+\midrule
+\endfirsthead
+\multicolumn{2}{@{}l@{}}{\textit{Table S4c (continued)}} \\
+\endhead
+M1 & modality match: human, CRISPRi $=$ CRISPRi (both repressor-mediated); cross-cell-line (A549 $+$ HAP1) merge composition disclosed \\
+M2 & independence: separate studies, zero sample/donor/batch overlap \\
+M3 & panel coverage: GSE337804 18480-panel $\rightarrow$ K562 intersection 6957 (18.8\% missing $<$ 20\% threshold); per-source NTC check \\
+M5 & sample size: target union $\geq$ 300, cells $\geq$ 100k, per-target $\geq$ 30 cells (documented lower bounds where noted) \\
+S1 (union) & external-B dataset union feeding the S1 evaluation \\
+N3 / N4 & $L_3$ / $L_4$ normalisation schemes used by the panels marked N3 / N4 \\
+\bottomrule
+\end{longtable}
+\end{center}
+
+\begin{center}
+\captionof{table}{S5. External fair-win rounds (preregistered): flat-$z$ by method and panel, with per-target mean $z$ on E2-T. E1 = melanoma Perturb-CITE-seq panel (early external round; ho76 = held-out 76 rows, all152 = all 152 rows), E2 = RPE1 target-level re-evaluation; F = full panel, T = target-level rows. Source: 71\_external\_results.json; full per-target vectors and per-cell win/loss tables are in the GitHub repository.}
+\footnotesize
+\setlength{\tabcolsep}{2.5pt}
+\begin{longtable}{@{}p{2.6cm} p{1.35cm} p{1.35cm} p{1.55cm} p{1.55cm} p{1.75cm} p{1.75cm} p{1.55cm}@{}}
+\toprule
+\textbf{Method} & \textbf{E1ho-F} & \textbf{E1ho-T} & \textbf{E1all-F} & \textbf{E1all-T} & \textbf{E2-F} & \textbf{E2-T} & \textbf{E2-T mean} \\
+\midrule
+\endfirsthead
+\multicolumn{8}{@{}l@{}}{\textit{Table (continued)}} \\
+\endhead
+CaliCore & 0.0013 & 0.0269 & 0.0019 & 0.0241 & 0.6873 & 0.6147 & 0.2771 \\
+CaliKernel & 0.0141 & 0.0141 & 0.4085 & 0.4085 & 0.5006 & 0.5006 & 0.5424 \\
+CaliPert\_fused & 0.0097 & 0.0272 & 0.3582 & 0.3546 & 0.5549 & 0.6121 & 0.2910 \\
+ridge & 0.1028 & 0.1086 & 0.4519 & 0.1038 & 0.6402 & 0.6347 & 0.5216 \\
+svm\_rbf & 0.0141 & 0.0074 & 0.4085 & 0.0023 & 0.5006 & 0.5280 & 0.5616 \\
+knn & 0.0616 & 0.0556 & 0.2884 & 0.0467 & 0.7610 & 0.9016 & 0.8032 \\
+lr & 0.0999 & -- & 0.5760 & -- & 0.4371 & -- & -- \\
+elasticnet & 0.0133 & -- & 0.0323 & -- & 0.5308 & -- & -- \\
+rf & 0.0418 & -- & 0.5609 & -- & 0.7548 & -- & -- \\
+xgboost & -0.0017 & -- & 0.0285 & -- & -0.0208 & -- & -- \\
+lightgbm & -0.0019 & -- & 0.0281 & -- & -0.0212 & -- & -- \\
+mlp & 0.0906 & -- & 0.3104 & -- & 0.6900 & -- & -- \\
+gcn & -0.0022 & -- & 0.0237 & -- & 0.3721 & -- & -- \\
+\bottomrule
+\end{longtable}
+\end{center}
+
+\begin{center}
+\captionof{table}{S6. Full ablation grid: 31 arms, fold-0 exact caliber (protocol 44\_ablation fold0 quick-check (19/43 exact caliber: seed11\textbackslash\{\}dots\{\}). Reference anchor: flat 0.4047 / sig500 0.6493 / topk 0.2968 / det 0.8747. Source: 44\_ablation\_results.json and 44\_ablation\_arms/ in the GitHub repository.}
+\scriptsize
+\setlength{\tabcolsep}{2.5pt}
+\begin{longtable}{@{}p{1.5cm} p{0.9cm} p{5.6cm} p{2.2cm} p{1.1cm} p{1.1cm} p{1.1cm} p{1.1cm}@{}}
+\toprule
+\textbf{Arm} & \textbf{Grp} & \textbf{Config difference} & \textbf{Expected} & \textbf{flat} & \textbf{sig500} & \textbf{topk} & \textbf{det} \\
+\midrule
+\endfirsthead
+\multicolumn{8}{@{}l@{}}{\textit{Table (continued)}} \\
+\endhead
+FULL & REF & （无消融）full 配置锚复现 & 逐位复现锚 & 0.4047 & 0.6493 & 0.2968 & 0.8747 \\
+A1 & A & X 去掉 PW512 白化通路段（塔+缺指+net\_feats 保留） & flat 显著掉 & 0.3179 & 0.5151 & 0.2357 & 0.7208 \\
+A2 & A & X 去掉 net\_feats 10 维协变量 & flat 掉（幅度中等） & 0.4112 & 0.6583 & 0.3013 & 0.8199 \\
+A3 & A & X 去掉 5 维域缺失指示位（S 不动） & flat 掉 & 0.4047 & 0.6491 & 0.2975 & 0.8069 \\
+A4 & A & 塔集收缩为 esm2 单塔（+其缺失指示位）；PW/net\_feats 保留 & flat 显著掉 & 0.4063 & 0.6513 & 0.2987 & 0.8067 \\
+A5 & A & 塔集收缩为 esm2+geneformer 双塔（+两者缺指）；PW/net\_feats 保留 & flat 掉但好于 A4 & 0.4058 & 0.6504 & 0.2981 & 0.8226 \\
+A6 & A & PW 用原始 4602 OVR（仅 L2 归一，不 SVD 白化压维） & det 崩 ~0.5（flat 亦掉） & 0.3630 & 0.5824 & 0.2613 & 0.8791 \\
+B1 & B & 无检索基座（去 kNN+ridge）：tgt=lt，预测=mu·scale & flat 显著掉 & 0.2633 & 0.3907 & 0.0949 & 0.8904 \\
+B2 & B & 无 ridge：基座=纯 kNN 检索（混合 w=1.0） & flat 掉 & 0.3664 & 0.6048 & 0.2741 & 0.8570 \\
+B3 & B & 预测剔除 NN 残差（只 kNN+ridge）；NN 照常训练使 det 可比（保守实现） & flat ~0.25-0.30 & 0.4051 & 0.6487 & 0.2977 & 0.8747 \\
+B4w03 & B & 基座混合 w=0.3（0.3·kNN+0.7·ridge；full=0.5） & 稳健 |Δflat|≤0.02 & 0.4032 & 0.6481 & 0.2992 & 0.8123 \\
+B4w07 & B & 基座混合 w=0.7（0.7·kNN+0.3·ridge；full=0.5） & 稳健 |Δflat|≤0.02 & 0.3954 & 0.6392 & 0.2902 & 0.8109 \\
+C1 & C & cross-attn 读出 → v5 风格线性头 h@V（去 Kp/prog 路由与通路锚 Q） & flat 掉 & 0.4065 & 0.6572 & 0.2969 & 0.8623 \\
+C2 & C & 读出降为 rank-1 标量头 mu=prog·exp(w)+bias（复刻 v1 秘密头） & flat 崩 ~0.25 & 0.4013 & 0.6460 & 0.2963 & 0.7606 \\
+C3 & C & 去 gate：中性 context p\_enc(s[:1]) 恒注入（权重 1） & flat 掉 & 0.4049 & 0.6495 & 0.2971 & 0.8231 \\
+C4 & C & k\_proj 恒等映射（Kp=h） & flat 掉 & 0.4049 & 0.6493 & 0.2971 & 0.8740 \\
+D1 & D & Tobit 区间似然 → 纯 Gaussian huber NLL（删失行当点估计） & flat\_cens 掉 & 0.4046 & 0.6493 & 0.2970 & 0.8704 \\
+D2 & D & CENS\_W=1（去信息性删失加权） & flat\_cens 掉 & 0.4048 & 0.6496 & 0.2972 & 0.8114 \\
+D3a10 & D & 标签幂变换 α=1.0（full=0.75） & flat 低于 full（倒U） & 0.4050 & 0.6492 & 0.2975 & 0.5423 \\
+D3b05 & D & 标签幂变换 α=0.5（full=0.75） & flat 低于 full（倒U） & 0.4044 & 0.6496 & 0.2970 & 0.7237 \\
+D4 & D & 去 det 头与 focal 损失（soft-mask dp=0 中性化，保守实现注明） & det\_auc 不可计算；flat 如实报 & 0.4047 & 0.6493 & 0.2969 & None \\
+D5 & D & 去 σ 头：σ 恒为 1（去 s\_a/s\_b） & flat 掉 & 0.4047 & 0.6494 & 0.2976 & 0.7671 \\
+E0 & E & （组内基线，非消融）RA\_cal all-152 冻结基座：T*=8.0 γ*=0.3 & 复现 ~0.7134 & 0.7134 & 0.6814 & 0.5962 & None \\
+E1 & E & RA 双层库 → 单层 K562 库（27 zero-shot 同式 T4/γ0.5） & 崩到 ~0.05 & 0.0468 & 0.1510 & 0.1303 & None \\
+E2 & E & det 概率无温度校准（T\_det=1，无 cal 集） & 拟合温度后 held-out ECE 下降 & 0.7134 & 0.6814 & 0.5962 & 0.5720 \\
+E3 & E & 检索超参不校准（默认 T4/γ0.5） & Δ≈-0.026 & 0.6878 & 0.6403 & 0.5763 & None \\
+E4 & E & 无 STRING 混合（γ=0 纯余弦，T=T*=8.0） & 低于 E0 & 0.7323 & 0.7019 & 0.6105 & None \\
+F1s12 & F & seed 12（split 种子=seed+fold0 与 init 同换，14\_v5 SEEDS 惯例） & 与 full 差异小（汇总报 std） & 0.4046 & 0.6502 & 0.2974 & 0.8082 \\
+F1s13 & F & seed 13（split+init 同换） & 与 full 差异小（汇总报 std） & 0.4041 & 0.6491 & 0.2967 & 0.8080 \\
+F2b256 & F & BATCH=256（full=1024） & 稳健 |Δflat|≤0.02 & 0.4048 & 0.6498 & 0.2971 & 0.8727 \\
+F2b1024 & F & BATCH=1024（=full 配置，兼框架确定性检验） & 逐位复现锚 & 0.4047 & 0.6493 & 0.2968 & 0.8747 \\
+\bottomrule
+\end{longtable}
+\end{center}
+
+\begin{center}
+\captionof{table}{S7. Components and rounds that did not pass their preregistered gates (full source records, including frozen preregistration documents, are in the GitHub repository).}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{longtable}{@{}p{2.8cm} p{3.6cm} p{6.2cm} p{2.2cm}@{}}
+\toprule
+\textbf{Component} & \textbf{Hypothesis} & \textbf{Outcome (key numbers)} & \textbf{Verdict} \\
+\midrule
+\endfirsthead
+\multicolumn{4}{@{}l@{}}{\textit{Table S7 (continued)}} \\
+\endhead
+CaliTrust (72) & reliability-weighted fusion passes gate R1\$\textbackslash\{\}geq\$R0 and R1\$\textbackslash\{\}geq\$R3\$-\$0.01 in both cells & E2 R1 0.2923 \$<\$ R0 0.5549 and \$<\$ R3 0.5006; gate checks fail; first-run E2 numbers retracted after a confirmed implementation bug & FAIL (v2 re-run, bug disclosed) \\
+CaliBranch (74) & branch grid reaches floor flat \$\textbackslash\{\}geq\$ 0.3878 and beats CaliBridge on all 5 folds & 0 of the grid points reach the floor; best per-fold gates still below CaliBridge on all folds & NEGATIVE \\
+Learned gate (65) & row-feature learned gate adds \$\textbackslash\{\}geq\$ 0.002 F2 over fixed fusion & best F2 \$\textbackslash\{\}Delta\$ = 0.001; fixed \$\textbackslash\{\}alpha = 0.5\$ optimal; approximate-OOF leak risk flagged (oof\textbackslash\{\}\_leak\textbackslash\{\}\_risk = true) & FAIL (below hard gate) \\
+CaliRouter (80) & learned router beats constant-weight fusion & E2 0.8595 \$<\$ uniform 0.8960; E1 0.0370 \$<\$ ridge 0.1028 & NEGATIVE (both panels) \\
+v9 stacked arms (82) & stacked multi-branch model wins the external panels & E2-F 0.8268, E1-F 0.0228; still below ridge on E1; ridge-flip diagnosed & NEGATIVE \\
+v10 exploration arm (84) & exploration arm wins the external panel & did NOT win (verdict text in source) & NEGATIVE \\
+Directionality check (32) & uncorrected directional accuracy exceeds sign-flip control & uncorrected 0.0547 \$<\$ sign-flip 0.1132; 46\textbackslash\{\}\% of 6900 pathways reverse sign & NEGATIVE (weak directional signal) \\
+Few-shot adaptation (26) & few-shot rows improve over zero-shot & \$\textbackslash\{\}Delta\$ = 0.0009 (saturation; few-shot \$\textbackslash\{\}approx\$ zero-shot) & NEGATIVE (saturated) \\
+Dose response (28) & response follows dose grid hypotheses & grid points not flat (max \$\textbackslash\{\}Delta\$ +0.0156) & NEGATIVE (non-monotone) \\
+RA cross-domain expansion (27) & retrieval augmentation transfers across five RA domains & transductive warning recorded; expansion limited & CAUTION (disclosed) \\
+\bottomrule
+\end{longtable}
+\end{center}
+
+\begin{center}
+\captionof{table}{S8. Mining claims tiered against literature (49\_mine2: FULL-SUP / HALF-SUP / NOVEL-or-FAIL; 50\_cfcc\_verdict: per-claim literature adjudication with premise corrections; summary counts \{"FULL-SUP": 1, "HALF-SUP": 7, "NOVEL": 0\}). English condensed from the Chinese source records; full originals in the GitHub repository.}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{longtable}{@{}p{2.6cm} p{1.9cm} p{10.0cm}@{}}
+\toprule
+\textbf{Claim / task} & \textbf{Tier} & \textbf{Key evidence (condensed)} \\
+\midrule
+\endfirsthead
+\multicolumn{3}{@{}l@{}}{\textit{Table S8 (continued)}} \\
+\endhead
+2a\_essentiality & HALF-SUP & A1 必需集 AUROC 0.6946（核糖体0.7836/蛋白酶体0.588/剪接体0.6722）；A2 观测能量 spearman 0.135、topQ AUROC 0.5412；标签 HALF-SUP；外推 top-50 新高影响靶中 novel 37/50 \\
+2b\_norman\_gi & NOVEL & 10 个实测锚对：模型 GI vs 观测 GI per-pair spearman 均值 -0.306（Wilcoxon p=0.048828125），pooled pearson -0.255 (p=4.47e-154)；1035 组合外推 top-20 非加性候选；标签 NOVEL \\
+2c\_modules & NOVEL & k\_best=20（silhouette 0.0706）；0 簇 gmt 覆盖<30\%（新模块候选），其中 0 簇 STRING 内部密度≥1.5x 随机（有结构支撑）；1 簇 ≥30\% 单一已知通路（recovery 锚）；标签 NOVEL \\
+2d\_vulnerability & NOVEL & 1972 同靶：pred Δ vs obs Δ spearman -0.209；全局能量 K562 0.0614 vs RPE1 0.0423（观测 0.1156 vs 1.974）；标签 NOVEL \\
+2e\_biomarker & NOVEL & top-30 免疫标志基因（|r\_up| 0.577~0.408）；期望基因命中 0/12 → 标签 NOVEL \\
+CFCC-A & HALF-SUP & K562 特异脆弱性 = Mediator 复合体全家 (MED1/4/12/19/10 top) --- MENIN/MED26/CDK8-19/MED12 等 Mediator 子模块在白血病中的依赖已逐一见刊（单点/子模块线索充分），但未检索到任何全基因组级 CRISPR 筛选将 MED 全复合体家族整体排序为 K562 特异脆弱集的工作；另发现原前提有误：K562 是 KMT2A-wt/\textbackslash\{\}dots\{\} \\
+CFCC-B & FULL-SUP & in silico essentiality 新靶 top (MED30/SUPT6H/DNAJC17 头名) --- 三个头名基因的癌症 essentiality/功能依赖均已有正式文献（DNAJC17 已被明确报道在癌症细胞遗传筛选中 pan-essential、MED30 在 5+ 癌种促瘤且 8q24 扩增重编程 MYC、SUPT6H 是造血必需染色质伴侣），我们属验证性再发现而非新靶发\textbackslash\{\}dots\{\} \\
+CFCC-C & HALF-SUP & 非经典免疫 biomarker 轴（翻译/核糖体/线粒体删除效应 top，经典免疫基因 0/12） --- 翻译/核糖体-免疫 crosstalk 的单点文献已存在（eIF4F-STAT1-PD-L1 轴、P-stalk 核糖体、核糖体生物发生-IFN），经典轴（IFN-γ signature/JAK-STAT）更是充分发表；但'系统性删除效应挖掘得非经典免疫 biomarker 轴且经典基因完\textbackslash\{\}dots\{\} \\
+CFCC-D & HALF-SUP & 表征空间 4 反紧凑家族（核糖体/细胞周期/染色质/蛋白酶体扰动效应异质） --- 核糖体蛋白扰动效应异质性有直接文献（不同 RP 基因单倍不足产生不同线粒体表型；DBA 9 个 RP 基因-异质临床表现），核糖体家族成员的'多样化效应'已确证；但其余三个家族（细胞周期/染色质/蛋白酶体）的扰动效应异质性未逐一查证，且'表征空间反紧凑'的嵌入几何框架是模型挖掘视角而非文献既有结论。 \\
+CFCC-E & HALF-SUP & det 头行级强度校准 +0.952（perturbation response prediction 的检测头/排序校准） --- GEARS/CPA/scGen 等基线确实未实现模型内 det 头+行级强度校准（未检索到），但扰动响应预测的'校准'概念 2026 年已有正式文献（后处理仿射矩匹配校准匹敌深度模型、系统基准指出度量依赖效应量），故'校准无人做'不成立，NOVEL 降档为 HAL\textbackslash\{\}dots\{\} \\
+\bottomrule
+\end{longtable}
+\end{center}
+
+\begin{center}
+\captionof{table}{S9. Interpretability lens verdicts and threshold/tie disclosures (six-lens interpretability round 45; condensed from the source records).}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{longtable}{@{}p{3.4cm} p{10.8cm}@{}}
+\toprule
+\textbf{Lens / check} & \textbf{Finding (condensed)} \\
+\midrule
+\endfirsthead
+\multicolumn{2}{@{}l@{}}{\textit{Table S9 (continued)}} \\
+\endhead
+i1\_gene\_routing & fold0 口径：(a) 靶列富集 median 0.728x (>=3x? False) (b) top-50 重合 7.15x 随机 (>=2x? True) (c) A 熵 8.281 vs log(nG) 9.055 (d) STRING top-100 5.5x 随机；行特异边际 0.41x 随机 \\
+i2\_prog\_semantics & prog 编码扰动强度轴（负向（prog 高 = 弱响应端））：|dy| 行均值 spearman -0.927、energy -0.926、det 率 -0.921（|rho|>=0.3 记强）；k=8 聚类 8/8 簇 top 通路 q<0.05；带符号方向富集 top up-通路 5/8 个不同（聚类在强度轴之外恢复程序身份）: GOCC\_COLLAGEN\_CONTAINING\_EXTRACELLULAR\_MATRIX; GOC\textbackslash\{\}dots\{\} \\
+i3\_sigma\_calibration & σ 校准：gene-σ vs ctrl\_std spearman -0.398 → σ 与物理噪声反向/弱相关 —— σ 不是噪声地板的估计，而是跟踪效应量/残差尺度的不确定性；高σ(top20\%) 基因实测 SNR 1.49 vs 低σ 0.88（Q1/Q5=0.59x，>1 才支持'高σ标注低SNR'假设）；σ vs 实测 SNR spearman +0.921、σ vs |dy| +0.745（σ 随信号增大而增大 → 残差尺度\textbackslash\{\}dots\{\} \\
+i4\_domain\_attribution & 五域贡献（grad×input 行归一均值）：PLM 五域合计 34.4\%，PW 通路 60.6\%，net\_feats 4.5\%；主驱动域 = PW\_512 \\
+i5\_routing\_vs\_readout & 行轴（哪些扰动不同）：mu 行间方差 100\% 经路由 W（W 行均值化反事实 V/V\_full=0.00e+00）→ 行间信号唯一来源是程序路由；基因轴（哪些基因不同）：routed-Q 结构方差占比 63.0\%，静态 bias 41.3\%（cov -2.1\%）→ 基因身份由通路锚定 Q + 静态 bias 决定；最终 flat 信号（fold0 测试）行间方差占比：NN mu 路由 0.1\%，检索+ridge 基线 99.6\% \\
+i6\_ra\_retrieval\_biology & RA 检索找的是功能近邻：top-5 K562 邻居与查询靶的 STRING 直连率 0.2697（随机对 0.0099，27.1x）；gmt Jaccard 0.0467（随机 0.0155，3.0x）；纯嵌入余弦（去 STRING 项）top-5 直连率 0.0395（4.0x 随机）→ 功能近邻命中部分来自嵌入本身、部分来自设计内的 STRING 混合项；混合相似度 vs 通路重合 spearman -0.017、纯嵌入 -0.\textbackslash\{\}dots\{\} \\
+det threshold calibration (21c) & structural low F1 of the binarised detection head diagnosed (temperature calibration reported) \\
+ruler matrix (55) & self-check gate reported pass = false with 12 rank-inversion pairs disclosed \\
+tie sensitivity (58) & official gate passes on 15/16 model pairs; the single failing pair disclosed \\
+\bottomrule
+\end{longtable}
+\end{center}
+
+\begin{center}
+\captionof{table}{S10. Candidate external datasets excluded during the data-expansion scan (translated headers; verbatim scan log e3\_scan\_state.md in the GitHub repository).}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{longtable}{@{}p{4.6cm} p{7.0cm} p{2.6cm}@{}}
+\toprule
+\textbf{Candidate} & \textbf{Verification conclusion} & \textbf{Gate} \\
+\midrule
+\endfirsthead
+\multicolumn{3}{@{}l@{}}{\textit{Table S10 (continued)}} \\
+\endhead
+PerturbAtlas (NAR 35870449) & = bulk RNA-seq 扰动图谱，非单细胞 & G1 \\
+Ziller 2019 Nat "Mapping information-rich...genome-sca\textbackslash\{\}dots\{\} & HEK293T 调控元件 CRISPRi（沉默） & T2/S3 低优先 \\
+Hsu-Doudna 2018 (bioRxiv preprint) & K562 基因组级 KO & G2(⊥K562 内部轴; 同细胞系不同实验, 弱) \\
+Replogle 2022 GSE264667 之 K562+RPE1 臂 & 现用 TR/内部轴+旧 E2 & G2(已用) \\
+Frangieh 2021 & 旧 E1, 弱面板 n=76/303 组 & S1/S9 \\
+E3-ligase Perturb-seq (Geiger-Schuller bioRxiv 525198,\textbackslash\{\}dots\{\} & 小鼠骨髓 DC, Cas9 转基因鼠 & G1(非人) \\
+T-cell challenge GSE327731 (Zhang bioRxiv 726863 2026) & KO 73 基因, 小鼠黑色素瘤模型 T 细胞 & S1(靶<300) \\
+Marson CD4 T GSE314342 (Cell 2026, PMID 42664972) & 22M 细胞全表达基因, 但=CRISPRi(CD4i 臂), 4 供体 & G1/S3 低优先(沉默) \\
+GSE313958 Superb-seq & 编辑检测法, 非 KO 图谱 & G1/G4 \\
+GSE203240 HCT116 PLK1 & pooled CRISPR bulk, 非单细胞 KO 图谱 & G1/G3 \\
+Gawne 2019 / Bhatt 2021 / Sarkar / Tian 2023 & PubMed/GEO 检索无对应 scCRISPR-KO 图谱 & [未找到=不进表] \\
+Dixit 2016 / Norman 2019 & K562 / CRISPRa & G2/G1 \\
+Adamson 2020 Jurkat & 组合双 KO（非单基因 Δ） & G4/S4 \\
+Jurkat GSE249595 & 基因组级 CRISPRi Jurkat & S3 低优先 \\
+\bottomrule
+\end{longtable}
+\end{center}
+
+\section*{Placeholder items (to be filled at submission)}
+\begin{itemize}
+\item \textbf{Table S1} (baseline comparison on the training distribution under the reference-set metric, fourteen baseline methods),
+\item \textbf{Table S2} (external-panel results from the earlier external rounds, including the melanoma panel and the learned router),
+\item \textbf{Table S3} (results of the CaliTrust gate and the CaliBranch mixture against their pass criteria) are described in the main-text supplementary block; their full tables are supplied with the submission package.
+\end{itemize}
+
+\end{document}

@@ -1,0 +1,24 @@
+{
+ "arm": "A3",
+ "group": "A",
+ "config_diff": "X 去掉 5 维域缺失指示位（S 不动）",
+ "role": "嵌入覆盖缺口（每塔缺失指示位）的信息价值：五域覆盖互异，指示位告知模型哪些塔缺失（S 的 miss_all/nz 位保留）。",
+ "expect": "flat 掉",
+ "expect_type": "drop",
+ "metric_ref": "flat",
+ "metrics": {
+  "flat": 0.4047,
+  "sig500": 0.6491,
+  "topk": 0.2975,
+  "det": 0.8069,
+  "flat_cens": 0.2777,
+  "flat_uncens": 0.4319
+ },
+ "seed": 11,
+ "batch": 1024,
+ "alpha": 0.75,
+ "epochs_run": 16,
+ "n_in": 4874,
+ "wall_s": 11.5,
+ "protocol": "in-domain fold0 (19/43 exact caliber)"
+}

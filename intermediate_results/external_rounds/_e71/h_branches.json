@@ -1,0 +1,190 @@
+{
+ "per_fold": {
+  "0": {
+   "CaliCore": {
+    "flat": 0.4047,
+    "sig500": 0.6486,
+    "topk": 0.2968
+   },
+   "CaliKernel": {
+    "flat": 0.4085,
+    "sig500": 0.6524,
+    "topk": 0.2995
+   },
+   "CaliRidge": {
+    "flat": 0.3611,
+    "sig500": 0.609,
+    "topk": 0.2877
+   },
+   "CaliMemory": {
+    "flat": 0.3737,
+    "sig500": 0.615,
+    "topk": 0.279
+   },
+   "M0_equal": {
+    "flat": 0.4095,
+    "sig500": 0.6563,
+    "topk": 0.3032
+   },
+   "M2_calirank": {
+    "flat": 0.3548,
+    "sig500": 0.6312,
+    "topk": 0.2362
+   }
+  },
+  "1": {
+   "CaliCore": {
+    "flat": 0.4111,
+    "sig500": 0.6684,
+    "topk": 0.3094
+   },
+   "CaliKernel": {
+    "flat": 0.4158,
+    "sig500": 0.677,
+    "topk": 0.3096
+   },
+   "CaliRidge": {
+    "flat": 0.367,
+    "sig500": 0.632,
+    "topk": 0.2977
+   },
+   "CaliMemory": {
+    "flat": 0.3913,
+    "sig500": 0.6493,
+    "topk": 0.2937
+   },
+   "M0_equal": {
+    "flat": 0.4187,
+    "sig500": 0.6817,
+    "topk": 0.3148
+   },
+   "M2_calirank": {
+    "flat": 0.3643,
+    "sig500": 0.6564,
+    "topk": 0.2444
+   }
+  },
+  "2": {
+   "CaliCore": {
+    "flat": 0.3761,
+    "sig500": 0.6331,
+    "topk": 0.2804
+   },
+   "CaliKernel": {
+    "flat": 0.378,
+    "sig500": 0.6325,
+    "topk": 0.2786
+   },
+   "CaliRidge": {
+    "flat": 0.3312,
+    "sig500": 0.5884,
+    "topk": 0.2678
+   },
+   "CaliMemory": {
+    "flat": 0.3467,
+    "sig500": 0.5946,
+    "topk": 0.2585
+   },
+   "M0_equal": {
+    "flat": 0.381,
+    "sig500": 0.6396,
+    "topk": 0.2837
+   },
+   "M2_calirank": {
+    "flat": 0.3372,
+    "sig500": 0.6177,
+    "topk": 0.2224
+   }
+  },
+  "3": {
+   "CaliCore": {
+    "flat": 0.3735,
+    "sig500": 0.6235,
+    "topk": 0.2838
+   },
+   "CaliKernel": {
+    "flat": 0.3799,
+    "sig500": 0.6349,
+    "topk": 0.2852
+   },
+   "CaliRidge": {
+    "flat": 0.332,
+    "sig500": 0.5883,
+    "topk": 0.2744
+   },
+   "CaliMemory": {
+    "flat": 0.3407,
+    "sig500": 0.586,
+    "topk": 0.262
+   },
+   "M0_equal": {
+    "flat": 0.3794,
+    "sig500": 0.6358,
+    "topk": 0.2891
+   },
+   "M2_calirank": {
+    "flat": 0.337,
+    "sig500": 0.6145,
+    "topk": 0.2237
+   }
+  },
+  "4": {
+   "CaliCore": {
+    "flat": 0.3206,
+    "sig500": 0.5582,
+    "topk": 0.2456
+   },
+   "CaliKernel": {
+    "flat": 0.3265,
+    "sig500": 0.5688,
+    "topk": 0.2491
+   },
+   "CaliRidge": {
+    "flat": 0.2773,
+    "sig500": 0.5128,
+    "topk": 0.2392
+   },
+   "CaliMemory": {
+    "flat": 0.296,
+    "sig500": 0.5326,
+    "topk": 0.229
+   },
+   "M0_equal": {
+    "flat": 0.325,
+    "sig500": 0.5669,
+    "topk": 0.2509
+   },
+   "M2_calirank": {
+    "flat": 0.2823,
+    "sig500": 0.5484,
+    "topk": 0.1965
+   }
+  }
+ },
+ "mean_flat": {
+  "CaliCore": 0.3772,
+  "CaliKernel": 0.3817,
+  "CaliRidge": 0.3337,
+  "CaliMemory": 0.3497,
+  "M0_equal": 0.3827,
+  "M2_calirank": 0.3351
+ },
+ "mean_sig500": {
+  "CaliCore": 0.6264,
+  "CaliKernel": 0.6331,
+  "CaliRidge": 0.5861,
+  "CaliMemory": 0.5955,
+  "M0_equal": 0.6361,
+  "M2_calirank": 0.6136
+ },
+ "mean_topk": {
+  "CaliCore": 0.2832,
+  "CaliKernel": 0.2844,
+  "CaliRidge": 0.2734,
+  "CaliMemory": 0.2644,
+  "M0_equal": 0.2883,
+  "M2_calirank": 0.2246
+ },
+ "note_M1": "M1 CaliTrust skipped on the internal axis: its s_c must come from inner CV, and an inner CV for the K562 axis would require re-running 5x3 branch refits (incl. CaliCore LoRA). Recorded as skipped rather than leaking same-fold scores.",
+ "wall_s": 13
+}

@@ -1,0 +1,180 @@
+{
+ "protocol": "49b M2-2b Norman GI：模型 GI = mu_dY[AB]−mu_dY[A]−mu_dY[B]（fold0 v7，pair_feat=Hadamard+cosd 配方，映射 Norman→K562 1037 列）；观测 GI 同式（Norman 实测）",
+ "generated": "2026-11-21 23:02:04",
+ "n_pairs_observed_double": 52,
+ "n_singles_observed": 16,
+ "n_anchor_pairs": 10,
+ "anchor_spearman_mean": -0.3058,
+ "anchor_spearman_list": [
+  {
+   "pair": "CDKN1B+CDKN1A",
+   "rho": -0.1948
+  },
+  {
+   "pair": "CDKN1C+CDKN1A",
+   "rho": -0.5802
+  },
+  {
+   "pair": "CDKN1C+CDKN1B",
+   "rho": -0.3881
+  },
+  {
+   "pair": "CEBPB+CEBPA",
+   "rho": -0.4482
+  },
+  {
+   "pair": "CEBPB+MAPK1",
+   "rho": -0.1995
+  },
+  {
+   "pair": "CEBPE+CEBPA",
+   "rho": -0.5097
+  },
+  {
+   "pair": "CEBPE+CEBPB",
+   "rho": -0.4414
+  },
+  {
+   "pair": "CEBPE+KLF1",
+   "rho": 0.5222
+  },
+  {
+   "pair": "CEBPE+SPI1",
+   "rho": -0.593
+  },
+  {
+   "pair": "KLF1+CEBPA",
+   "rho": -0.2257
+  }
+ ],
+ "pooled_pearson_GI": -0.2554,
+ "pooled_pearson_p": 4.474460563306394e-154,
+ "wilcoxon_p_pos": 0.048828125,
+ "n_pairs_total": 1035,
+ "top20_nonadditive_candidates": [
+  {
+   "pair": "CEBPA+HOXB9",
+   "norm_GI": 1.739,
+   "mean_GI": -0.0059,
+   "observed": false
+  },
+  {
+   "pair": "JUN+POU3F2",
+   "norm_GI": 1.7,
+   "mean_GI": -0.0066,
+   "observed": false
+  },
+  {
+   "pair": "IER5L+POU3F2",
+   "norm_GI": 1.694,
+   "mean_GI": -0.006,
+   "observed": false
+  },
+  {
+   "pair": "CEBPA+POU3F2",
+   "norm_GI": 1.682,
+   "mean_GI": -0.0063,
+   "observed": false
+  },
+  {
+   "pair": "CEBPA+MIDN",
+   "norm_GI": 1.681,
+   "mean_GI": -0.0061,
+   "observed": false
+  },
+  {
+   "pair": "FOXA3+JUN",
+   "norm_GI": 1.636,
+   "mean_GI": -0.0053,
+   "observed": false
+  },
+  {
+   "pair": "ATL1+HOXB9",
+   "norm_GI": 1.623,
+   "mean_GI": -0.0065,
+   "observed": false
+  },
+  {
+   "pair": "ATL1+FOXA3",
+   "norm_GI": 1.609,
+   "mean_GI": -0.0053,
+   "observed": false
+  },
+  {
+   "pair": "CEBPA+IER5L",
+   "norm_GI": 1.607,
+   "mean_GI": -0.0056,
+   "observed": false
+  },
+  {
+   "pair": "ATL1+POU3F2",
+   "norm_GI": 1.584,
+   "mean_GI": -0.0067,
+   "observed": false
+  },
+  {
+   "pair": "FOSB+FOXL2",
+   "norm_GI": 1.584,
+   "mean_GI": -0.0058,
+   "observed": false
+  },
+  {
+   "pair": "FOXA3+MIDN",
+   "norm_GI": 1.568,
+   "mean_GI": -0.0059,
+   "observed": false
+  },
+  {
+   "pair": "CEBPA+JUN",
+   "norm_GI": 1.564,
+   "mean_GI": -0.0056,
+   "observed": true
+  },
+  {
+   "pair": "PTPN1+UBASH3A",
+   "norm_GI": 1.558,
+   "mean_GI": -0.0063,
+   "observed": false
+  },
+  {
+   "pair": "FOXA3+PTPN1",
+   "norm_GI": 1.523,
+   "mean_GI": -0.0058,
+   "observed": false
+  },
+  {
+   "pair": "CEBPA+FOXL2",
+   "norm_GI": 1.515,
+   "mean_GI": -0.0061,
+   "observed": false
+  },
+  {
+   "pair": "ATL1+CEBPA",
+   "norm_GI": 1.503,
+   "mean_GI": -0.0052,
+   "observed": false
+  },
+  {
+   "pair": "JUN+UBASH3A",
+   "norm_GI": 1.464,
+   "mean_GI": -0.0053,
+   "observed": false
+  },
+  {
+   "pair": "IER5L+UBASH3B",
+   "norm_GI": 1.456,
+   "mean_GI": -0.0063,
+   "observed": false
+  },
+  {
+   "pair": "FOSB+JUN",
+   "norm_GI": 1.455,
+   "mean_GI": -0.0047,
+   "observed": false
+  }
+ ],
+ "label": "NOVEL",
+ "verdict": "10 个实测锚对：模型 GI vs 观测 GI per-pair spearman 均值 -0.306（Wilcoxon p=0.048828125），pooled pearson -0.255 (p=4.47e-154)；1035 组合外推 top-20 非加性候选；标签 NOVEL",
+ "figure": "D:\\CaliPert\\mine_out\\49_norman_gi_heatmap.png",
+ "wall_s": 12.7
+}

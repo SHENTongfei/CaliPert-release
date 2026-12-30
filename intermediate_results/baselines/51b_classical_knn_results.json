@@ -1,0 +1,65 @@
+{
+  "tool": "classical_knn",
+  "mode": "51b_unified_rescore",
+  "protocol": "44b RAW 官方尺子（51b_unified.official_metrics，黄金测试 PASS）",
+  "k562_5fold": {
+    "per_fold": {
+      "0": {
+        "flat": 0.3737,
+        "sig500": 0.6149,
+        "topk": 0.279
+      },
+      "1": {
+        "flat": 0.3913,
+        "sig500": 0.6484,
+        "topk": 0.2937
+      },
+      "2": {
+        "flat": 0.3467,
+        "sig500": 0.5941,
+        "topk": 0.2585
+      },
+      "3": {
+        "flat": 0.3407,
+        "sig500": 0.5872,
+        "topk": 0.262
+      },
+      "4": {
+        "flat": 0.296,
+        "sig500": 0.5327,
+        "topk": 0.229
+      }
+    },
+    "mean": {
+      "flat": 0.3497,
+      "sig500": 0.5955,
+      "topk": 0.2644
+    }
+  },
+  "anchors_cited": {
+    "flat": 0.3772,
+    "sig500": 0.6266,
+    "topk": 0.2832,
+    "det": 0.852
+  },
+  "external": {
+    "frangieh_zs": {
+      "flat": 0.0121,
+      "optional_external": true,
+      "n_common_genes": 8331
+    },
+    "rpe1_zs": {
+      "flat": 0.0221,
+      "optional_external": true
+    },
+    "note": "旧 35c/44c z 对齐协议数字（内部数字已弃用，替换为 51b RAW 官方尺子）"
+  },
+  "meta": {
+    "recipe": "KNN k=10 1/d 加权（v4 口径）cdist GPU",
+    "device": "cuda（距离矩阵+topk）",
+    "wall_s": 1.4
+  },
+  "cpu_exception": null,
+  "subset_flag": null,
+  "generated": "2026-11-25 02:37:56"
+}

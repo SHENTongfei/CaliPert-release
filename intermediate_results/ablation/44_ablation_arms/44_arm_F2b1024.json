@@ -1,0 +1,24 @@
+{
+ "arm": "F2b1024",
+ "group": "F",
+ "config_diff": "BATCH=1024（=full 配置，兼框架确定性检验）",
+ "role": "批尺度敏感性（上档）+框架自证：配置与 full 逐位相同，重跑应复现锚四指标（不等则全表 Δ 不可信）。",
+ "expect": "逐位复现锚",
+ "expect_type": "anchor",
+ "metric_ref": null,
+ "metrics": {
+  "flat": 0.4047,
+  "sig500": 0.6493,
+  "topk": 0.2968,
+  "det": 0.8747,
+  "flat_cens": 0.2776,
+  "flat_uncens": 0.4319
+ },
+ "seed": 11,
+ "batch": 1024,
+ "alpha": 0.75,
+ "epochs_run": 38,
+ "n_in": 4879,
+ "wall_s": 15.5,
+ "protocol": "in-domain fold0 (19/43 exact caliber)"
+}

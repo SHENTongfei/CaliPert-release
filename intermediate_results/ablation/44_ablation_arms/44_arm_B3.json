@@ -1,0 +1,24 @@
+{
+ "arm": "B3",
+ "group": "B",
+ "config_diff": "预测剔除 NN 残差（只 kNN+ridge）；NN 照常训练使 det 可比（保守实现）",
+ "role": "传统方法天花板（NN 增量主张）：kNN+ridge 基座单独的 fold0 水平；full−B3=NN 残差净增量。保守实现注明：NN 仍训练（tgt 同 full）使 det_auc 口径可比，仅推理剔除 mu。",
+ "expect": "flat ~0.25-0.30",
+ "expect_type": "collapse",
+ "metric_ref": "flat",
+ "metrics": {
+  "flat": 0.4051,
+  "sig500": 0.6487,
+  "topk": 0.2977,
+  "det": 0.8747,
+  "flat_cens": 0.2787,
+  "flat_uncens": 0.4321
+ },
+ "seed": 11,
+ "batch": 1024,
+ "alpha": 0.75,
+ "epochs_run": 38,
+ "n_in": 4879,
+ "wall_s": 44.0,
+ "protocol": "in-domain fold0 (19/43 exact caliber)"
+}

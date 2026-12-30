@@ -1,0 +1,24 @@
+{
+ "arm": "D4",
+ "group": "D",
+ "config_diff": "去 det 头与 focal 损失（soft-mask dp=0 中性化，保守实现注明）",
+ "role": "两阶段 det 范式（B2 主张）贡献：检测头+焦点损失整体移除；det_auc 无法计算报 null，flat/sig/topk 变化如实报。",
+ "expect": "det_auc 不可计算；flat 如实报",
+ "expect_type": "na",
+ "metric_ref": null,
+ "metrics": {
+  "flat": 0.4047,
+  "sig500": 0.6493,
+  "topk": 0.2969,
+  "det": null,
+  "flat_cens": 0.2774,
+  "flat_uncens": 0.4319
+ },
+ "seed": 11,
+ "batch": 1024,
+ "alpha": 0.75,
+ "epochs_run": 33,
+ "n_in": 4879,
+ "wall_s": 15.2,
+ "protocol": "in-domain fold0 (19/43 exact caliber)"
+}

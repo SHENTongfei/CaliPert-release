@@ -1,0 +1,73 @@
+{
+  "tool": "classical_xgboost",
+  "mode": "51b_unified_rescore",
+  "protocol": "44b RAW 官方尺子（51b_unified.official_metrics，黄金测试 PASS）",
+  "k562_5fold": {
+    "per_fold": {
+      "0": {
+        "flat": 0.2075,
+        "sig500": 0.3485,
+        "topk": 0.1551
+      },
+      "1": {
+        "flat": 0.2102,
+        "sig500": 0.3445,
+        "topk": 0.1545
+      },
+      "2": {
+        "flat": 0.2031,
+        "sig500": 0.345,
+        "topk": 0.1525
+      },
+      "3": {
+        "flat": 0.2021,
+        "sig500": 0.3393,
+        "topk": 0.1539
+      },
+      "4": {
+        "flat": 0.1605,
+        "sig500": 0.2695,
+        "topk": 0.1344
+      }
+    },
+    "mean": {
+      "flat": 0.1967,
+      "sig500": 0.3294,
+      "topk": 0.1501
+    }
+  },
+  "anchors_cited": {
+    "flat": 0.3772,
+    "sig500": 0.6266,
+    "topk": 0.2832,
+    "det": 0.852
+  },
+  "external": {
+    "frangieh_zs": {
+      "flat": 0.0007,
+      "optional_external": true,
+      "n_common_genes": 8331
+    },
+    "rpe1_zs": {
+      "flat": -0.0099,
+      "optional_external": true
+    },
+    "note": "旧 35c/44c z 对齐协议数字（内部数字已弃用，替换为 51b RAW 官方尺子）"
+  },
+  "meta": {
+    "recipe": "XGBoost 3.2 top-300 逐基因 30 树 d4（v4 等价协议；全多输出实测>25min/折未竟→subset 留痕，同 lightgbm 行 flag）",
+    "device": "cuda（tree_method=hist+device=cuda）",
+    "per_fold_wall_s": [
+      1117.1,
+      1328.8,
+      1208.2,
+      1653.3,
+      1175.9
+    ],
+    "reference": "v4 旧行 top-300 zmetric flat≈0.043（已弃用）",
+    "wall_s": 6485.1
+  },
+  "cpu_exception": null,
+  "subset_flag": "v4 top-300 reference",
+  "generated": "2026-11-25 06:23:25"
+}

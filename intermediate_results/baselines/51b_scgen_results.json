@@ -1,0 +1,70 @@
+{
+  "tool": "scgen",
+  "group": "A_named_software",
+  "protocol": "44b RAW 官方尺子（51b_unified，黄金 PASS）；外部=35c/44c z 协议",
+  "k562_5fold": {
+    "per_fold": {
+      "0": {
+        "flat": 0.1069,
+        "sig500": 0.2902,
+        "topk": 0.1063
+      },
+      "1": {
+        "flat": 0.089,
+        "sig500": 0.2527,
+        "topk": 0.0966
+      },
+      "2": {
+        "flat": 0.0996,
+        "sig500": 0.2481,
+        "topk": 0.1018
+      },
+      "3": {
+        "flat": 0.1146,
+        "sig500": 0.2769,
+        "topk": 0.117
+      },
+      "4": {
+        "flat": 0.0479,
+        "sig500": 0.1155,
+        "topk": 0.1078
+      }
+    },
+    "mean": {
+      "flat": 0.0916,
+      "sig500": 0.2367,
+      "topk": 0.1059
+    }
+  },
+  "anchors_cited": {
+    "flat": 0.3772,
+    "sig500": 0.6266,
+    "topk": 0.2832,
+    "det": 0.852
+  },
+  "external": {
+    "frangieh_zs": {
+      "flat": -0.005,
+      "all152_flat": -0.005,
+      "heldout50pct_flat": -0.0056,
+      "n_targets": 242,
+      "n_common_genes": 8331,
+      "optional_external": true
+    },
+    "rpe1_zs": {
+      "flat": 0.0139,
+      "n_te_rows": 1198,
+      "n_te_genes": 875,
+      "n_genes": 8563,
+      "split": "36b group-split SEED=11 (40% genes + ood rows)",
+      "optional_external": true
+    },
+    "note": "外部 z 协议（35c/44c）数字沿用旧驱动产物；内部数字已换 51b RAW 官方尺子"
+  },
+  "meta": {
+    "recipe": "scGen(theislab) 12k cells/fold base-only（v4 ckpt_fold*.pt 复用，官方逐靶 fine-tune=同靶泄漏→主数字 base-only）",
+    "device": "cuda（前向/采样）",
+    "path": "reused_v4_ckpt_fold*.pt"
+  },
+  "generated": "2026-11-25 05:52:07"
+}

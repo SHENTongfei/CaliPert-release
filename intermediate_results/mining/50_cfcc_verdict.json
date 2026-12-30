@@ -1,0 +1,119 @@
+{
+  "task": "CFCC 文献查证：5 个模型挖掘发现逐条定档 FULL-SUP/HALF-SUP/NOVEL",
+  "date": "2026-11-21",
+  "agent": "CaliPert CFCC 文献查证代理",
+  "search_budget_used": {"A": 7, "B": 4, "C": 4, "D": 3, "E": 4},
+  "discipline": "每条判定>=2篇真实文献(PMID/DOI核实)；判定基于全基因组级CRISPR/系统排序 vs 单点线索的区分",
+  "verdicts": [
+    {
+      "id": "A",
+      "finding": "K562 特异脆弱性 = Mediator 复合体全家 (MED1/4/12/19/10 top)",
+      "verdict": "HALF-SUP",
+      "reason": "MENIN/MED26/CDK8-19/MED12 等 Mediator 子模块在白血病中的依赖已逐一见刊（单点/子模块线索充分），但未检索到任何全基因组级 CRISPR 筛选将 MED 全复合体家族整体排序为 K562 特异脆弱集的工作；另发现原前提有误：K562 是 KMT2A-wt/BCR::ABL1+ 系而非 MLL 重排系，机制解释需改写（更可能是高转录成瘾下的 Mediator 核心 essentiality，而非 MLL-fusion 特异依赖）。",
+      "key_papers": [
+        {"title": "A Molecular Switch between Mammalian MLL Complexes Dictates Response to Menin-MLL Inhibition", "journal": "Cancer Discovery", "year": 2023, "pmid": "36264143", "doi": "10.1158/2159-8290.cd-22-0416", "point": "用 CRISPR 筛选证明 MLL1-Menin 与 MLL3/4-UTX 复合体的分子开关决定 menin 抑制剂响应——MENIN 单点依赖已知。"},
+        {"title": "Mediator kinase inhibition exposes a transcriptional vulnerability and synergizes with venetoclax in AML", "journal": "Leukemia", "year": 2026, "pmid": null, "doi": "10.1038/s41375-026-03173-0", "point": "药理+CRISPR 证明 Mediator 激酶模块 CDK8/19 是 AML 转录脆弱点并与 venetoclax 协同——Mediator 子模块依赖已知，但只覆盖 kinase module 而非全复合体。"},
+        {"title": "TBP loading by AF4 through SL1 is the major rate-limiting step in MLL fusion-dependent transcription", "journal": "Cell Cycle", "year": 2016, "pmid": "27564129", "doi": "10.1080/15384101.2016.1222337", "point": "MLL 融合蛋白 AEP 复合体经 MED26 招募 Mediator，但认为 TBP 装载才是限速步——MLL-Mediator 招募机制线索已知。"},
+        {"title": "Epigenetic regulation of MED12: a key contributor to the leukemic chromatin landscape and transcriptional dysregulation", "journal": "Epigenetics & Chromatin", "year": 2025, "pmid": "40660382", "doi": "10.1186/s13072-025-00610-9", "point": "综述 MED12 在白血病染色质景观与转录失调中的关键作用——单亚基线索已知。"},
+        {"title": "K562 cell line genotype (ATCC CCL-243; SET-PP2A 2023 研究将 K562 明确列为 KMT2A-wt BCR::ABL1+ 对照)", "journal": "ATCC / Blood-related leukemia studies", "year": 2023, "pmid": null, "doi": null, "point": "K562 是 BCR-ABL1+ CML 爆发危机系，KMT2A 野生型；MLL-AF4 阳性模型是 SEM/RS4;11/MV4-11 等——原任务前提'K562 是 MLL 重排系'经查证不成立。"}
+      ],
+      "novelty_element": "MED1/4/12/19/10 五个跨 head/middle/kinase 亚基作为 K562 特异脆弱集的家族整体排序未见文献；但机制归因不能挂在 MLL 重排上"
+    },
+    {
+      "id": "B",
+      "finding": "in silico essentiality 新靶 top (MED30/SUPT6H/DNAJC17 头名)",
+      "verdict": "FULL-SUP",
+      "reason": "三个头名基因的癌症 essentiality/功能依赖均已有正式文献（DNAJC17 已被明确报道在癌症细胞遗传筛选中 pan-essential、MED30 在 5+ 癌种促瘤且 8q24 扩增重编程 MYC、SUPT6H 是造血必需染色质伴侣），我们属验证性再发现而非新靶发现；'新靶'表述应弱化为'确认已知 essential 节点'。",
+      "key_papers": [
+        {"title": "The essential chaperone DNAJC17 activates HSP70 to coordinate RNA splicing and G2-M progression", "journal": "Scientific Reports", "year": 2026, "pmid": "42156896", "doi": "10.1038/s41598-026-53526-z", "point": "明确指出 DNAJC17 在癌症细胞遗传筛选中 pan-essential，经 HSP70 激活协调 RNA 剪接与 G2-M 期进程——DNAJC17 功能已表征且 essentiality 已发表，NOVEL 候选不成立。"},
+        {"title": "Amplification of MED30 at chromosome 8q24 reprograms MYC binding to low-affinity oncogenic enhancers in cancer cells", "journal": "Cell Reports", "year": 2026, "pmid": "42275218", "doi": "10.1016/j.celrep.2026.117498", "point": "MED30 在 8q24 扩增重编程 MYC 结合至低亲和力致癌增强子，是 PDAC/GBM 独立预后标志。"},
+        {"title": "MED30 Regulates the Proliferation and Motility of Gastric Cancer Cells", "journal": "PLoS One", "year": 2015, "pmid": "26110885", "doi": "10.1371/journal.pone.0130826", "point": "MED30 在胃癌过表达并促进增殖/迁移/侵袭，敲低抑制——MED30 促瘤依赖早有多癌种报道（另见 RCC PMID 29661722、膀胱 PMID 29187445）。"},
+        {"title": "Histone chaperones coupled to DNA replication and transcription control divergent chromatin elements to maintain cell fate", "journal": "Genes & Development", "year": 2025, "pmid": "40240143", "doi": "10.1101/gad.352316.124", "point": "造血干/祖细胞组蛋白伴侣筛选中，转录偶联伴侣 SPT6(SUPT6H) 缺失对分化的驱动最强——SUPT6H 造血系统依赖已有正式报道。"}
+      ],
+      "novelty_element": "无显著新意；DNAJC17 的 NOVEL 候选资格被 Sci Rep 2026 pan-essential 报道否定"
+    },
+    {
+      "id": "C",
+      "finding": "非经典免疫 biomarker 轴（翻译/核糖体/线粒体删除效应 top，经典免疫基因 0/12）",
+      "verdict": "HALF-SUP",
+      "reason": "翻译/核糖体-免疫 crosstalk 的单点文献已存在（eIF4F-STAT1-PD-L1 轴、P-stalk 核糖体、核糖体生物发生-IFN），经典轴（IFN-γ signature/JAK-STAT）更是充分发表；但'系统性删除效应挖掘得非经典免疫 biomarker 轴且经典基因完全缺席(0/12)'的框架未检索到——有线索未做透。",
+      "key_papers": [
+        {"title": "P-stalk ribosomes act as master regulators of cytokine-mediated processes", "journal": "Cell", "year": 2024, "pmid": "39437780", "doi": "10.1016/j.cell.2024.09.039", "point": "P-stalk 核糖体(PSR)丢失抑制 CD8+ T 细胞识别与杀伤，TGF-β 阻止 PSR 形成——核糖体特化参与免疫逃逸的直接证据。"},
+        {"title": "Translational control of tumor immune escape via the eIF4F-STAT1-PD-L1 axis in melanoma", "journal": "Nature Medicine", "year": 2018, "pmid": "30374200", "doi": "10.1038/s41591-018-0217-1", "point": "eIF4F 翻译起始复合体经 STAT1/PD-L1 轴调控黑色素瘤免疫逃逸，且 eIF4F 复合体形成与免疫治疗响应相关——翻译调控-免疫 biomarker 轴已有顶刊证据。"},
+        {"title": "Ribosome biogenesis restricts innate immune responses to virus infection and DNA", "journal": "eLife", "year": 2019, "pmid": "31841110", "doi": "10.7554/elife.49551", "point": "rRNA 累积经 HMGB2 丰度控制 IFNB1 诱导——核糖体生物发生与先天免疫/IFN 的双向调控线索。"},
+        {"title": "Conserved Interferon-γ Signaling Drives Clinical Response to Immune Checkpoint Blockade Therapy in Melanoma", "journal": "Cancer Cell", "year": 2020, "pmid": "32916126", "doi": "10.1016/j.ccell.2020.08.005", "point": "101 例晚期黑色素瘤中 T 细胞浸润与 IFN-γ 信号 signature 与免疫治疗临床响应最相关——经典免疫 biomarker 轴已充分发表，反衬我们 0/12 经典基因缺席的挖掘更倾向非经典轴。"},
+        {"title": "Mitochondrial Dynamics Controls T Cell Fate through Metabolic Programming", "journal": "Cell", "year": 2016, "pmid": "27293185", "doi": "10.1016/j.cell.2016.05.035", "point": "线粒体动力学经代谢编程控制 T 细胞命运——线粒体-免疫轴邻近线索（免疫细胞侧；肿瘤细胞侧线粒体删除效应文献未单独检索到）。"}
+      ],
+      "novelty_element": "'删除效应→非经典免疫 biomarker'的系统挖掘 + 经典基因 0/12 的结构性缺席未见文献；线粒子轴证据较弱"
+    },
+    {
+      "id": "D",
+      "finding": "表征空间 4 反紧凑家族（核糖体/细胞周期/染色质/蛋白酶体扰动效应异质）",
+      "verdict": "HALF-SUP",
+      "reason": "核糖体蛋白扰动效应异质性有直接文献（不同 RP 基因单倍不足产生不同线粒体表型；DBA 9 个 RP 基因-异质临床表现），核糖体家族成员的'多样化效应'已确证；但其余三个家族（细胞周期/染色质/蛋白酶体）的扰动效应异质性未逐一查证，且'表征空间反紧凑'的嵌入几何框架是模型挖掘视角而非文献既有结论。",
+      "key_papers": [
+        {"title": "Differential impacts of ribosomal protein haploinsufficiency on mitochondrial function", "journal": "Journal of Cell Biology", "year": 2025, "pmid": "39786340", "doi": "10.1083/jcb.202404084", "point": "不同 DBA 相关 RP 基因单倍不足产生显著不同的线粒体形态/活性结局（如仅 rps-10 缺失引起线粒体功能下降）——RP 家族扰动效应异质性的直接证据。"},
+        {"title": "Ribosomal protein gene deletions in Diamond-Blackfan anemia", "journal": "Blood", "year": 2011, "pmid": "22045982", "doi": "10.1182/blood-2011-08-375170", "point": "SNP array 在 17% DBA 患者中鉴定 9 个不同 RP 基因位点的缺失，临床表现高度可变——RP 基因异质性奠基文献。"},
+        {"title": "Untangling the phenotypic heterogeneity of Diamond Blackfan anemia", "journal": "Seminars in Hematology", "year": 2011, "pmid": "21435509", "doi": "10.1053/j.seminhematol.2011.02.003", "point": "综述 DBA 表型异质性：不同 RP 突变对应不同贫血严重度/畸形/癌症风险——RP 家族内多样化效应早有总结。"}
+      ],
+      "novelty_element": "'表征空间反紧凑家族'的跨家族系统框架（4 家族并列）未见于文献；核糖体单家族异质性是验证性发现"
+    },
+    {
+      "id": "E",
+      "finding": "det 头行级强度校准 +0.952（perturbation response prediction 的检测头/排序校准）",
+      "verdict": "HALF-SUP",
+      "reason": "GEARS/CPA/scGen 等基线确实未实现模型内 det 头+行级强度校准（未检索到），但扰动响应预测的'校准'概念 2026 年已有正式文献（后处理仿射矩匹配校准匹敌深度模型、系统基准指出度量依赖效应量），故'校准无人做'不成立，NOVEL 降档为 HALF-SUP：机制组合（模型内 det 头行级校准）仍可主张方法学新点。",
+      "key_papers": [
+        {"title": "A Neural-Network-Free Calibration Matches or Beats Deep Single-Cell Perturbation Response Models Across Four Datasets", "journal": "Genes", "year": 2026, "pmid": "42510856", "doi": "10.3390/genes17070816", "point": "提出 AMM-SimWMag 仿射矩匹配后处理校准，在 4 数据集 9 度量上匹敌或超过 scGen 等深度扰动模型——扰动响应校准已有人做（数据集级仿射，非模型内行级校准头）。"},
+        {"title": "A systematic comparison of single-cell perturbation response prediction models", "journal": "Science Advances", "year": 2026, "pmid": "42715312", "doi": "10.1126/sciadv.aed3414", "point": "基准化 13 方法/25 数据集/24 度量，显示性能依赖效应量且不同度量探询不同生物信号——排序/度量校准问题已被系统讨论。"},
+        {"title": "Nature Biotechnology 2026 critique of deep perturbation models (标题含 deep-learning genetic perturbation models fail to outperform simple baselines)", "journal": "Nature Biotechnology", "year": 2026, "pmid": null, "doi": "10.1038/s41587-026-03307-w", "point": "报告 GEARS 等深度遗传扰动模型可能不敌简单基线——高相关可掩盖 delta 校准缺失，构成 det 头校准动机但非实现。"}
+      ],
+      "novelty_element": "保留：'模型内 det 头 + 行级强度校准'机制未检索到任何基线实现；但不得声称'校准无人做'"
+    }
+  ],
+  "premise_corrections": [
+    "K562 不是 MLL/KMT2A 重排系：ATCC CCL-243 为 BCR::ABL1+ CML 爆发危机系，KMT2A-wt（SET-PP2A 2023 研究明确列为 KMT2A-wt 对照）；发现 A 的机制解释需从 MLL-fusion-MENIN 改写为转录成瘾/BCR-ABL-MYC 驱动的 Mediator 核心 essentiality",
+    "DNAJC17 并非功能未表征：已有 HSP70 激活/剪接/G2-M 功能、听力损失、免疫缺陷综合征及癌症 pan-essential 报道（Sci Rep 2026 PMID 42156896）"
+  ],
+  "summary_counts": {"FULL-SUP": 1, "HALF-SUP": 7, "NOVEL": 0},
+  "appendix_additions": [
+    {
+      "id": "F",
+      "finding": "跨分辨率一致性刻画（模型 vs 单细胞对账 -0.11；背景：bulk dY vs 单细胞 Δz 中位仅 0.184）",
+      "verdict": "HALF-SUP",
+      "reason": "bulk 与 Perturb-seq 响应一致性的对照实践已存在（Replogle 2022 内部对照、Zhu 2026 逐扰动 Pearson 相关），但文献结论是 'agreement 较好'——无人系统刻画'跨分辨率测量一致性天花板本身弱（如中位 0.184）'并据此定位模型位置；我们的弱一致观察与文献报告的良好 agreement 构成口径对照，'天花板系统刻画+模型在其中位置'属未被发表的知识。",
+      "key_papers": [
+        {"title": "Mapping information-rich genotype-phenotype landscapes with genome-scale Perturb-seq", "journal": "Cell", "year": 2022, "pmid": "35688146", "doi": "10.1016/j.cell.2022.05.013", "point": "在 250 万 K562 细胞上做基因组尺度 CRISPRi Perturb-seq，内部将 Perturb-seq signatures 与 K562 bulk RNA-seq 表达筛选对照以证明一致性，主张 pooled 单细胞筛选可替代 bulk 表达筛选——bulk-SC 对照实践已有，但结论是 agreement 而非天花板刻画。"},
+        {"title": "Genome-scale perturb-seq in primary human CD4+ T cells maps context-specific regulators of T cell programs and human immune traits", "journal": "Cell", "year": 2026, "pmid": "42664972", "doi": "10.1016/j.cell.2026.08.002", "point": "对每个扰动基因计算 bulk RNA-seq 与 Perturb-seq z-scores 的 Pearson 相关（排除靶基因），系统对照两分辨率的响应一致性——逐扰动量化已有，方向是'证明 agreement'。"},
+        {"title": "Transcriptome-wide characterization of genetic perturbations", "journal": "Genome Biology (PMC11244993)", "year": 2024, "pmid": null, "doi": null, "point": "TRADE 方法把 5 个基因组尺度 Perturb-seq 数据集聚合为 pseudobulk 计数矩阵做 DE 估计——pseudobulk 聚合作为与 bulk 可比的标准化路径已被方法化，但聚合的信息损失未被作为'天花板'量化。"}
+      ],
+      "novelty_element": "'跨分辨率一致性天花板本身弱'的系统刻画 + 模型在其中的位置；我们 0.184 中位 vs 文献 agreement 结论的矛盾是可发表的方法学知识"
+    },
+    {
+      "id": "G",
+      "finding": "emergent 非加性结构的方向性（模型 GI 与观测 GI 系统性反向 -0.31）",
+      "verdict": "HALF-SUP",
+      "reason": "①基线评估口径已核实：GEARS/Norman 基准评的是'观测表达复现+观测 GI 分类'（观测 GI 复现口径）；②口径差异讨论文献存在（Nat Methods 2025 显式把深度模型对照加性 null，并证明组合扰动下深度模型不优于加性基线）→ 这半边是 FULL-SUP 性质的又一例证；③但'模型涌现表示与观测 GI 的系统性反向'（模型学全局响应结构得到的非加性方向与 μ_AB-μ_A-μ_B 口径相反）未被任何文献刻画——新现象知识，综合 HALF-SUP。",
+      "key_papers": [
+        {"title": "Predicting transcriptional outcomes of novel multigene perturbations with GEARS", "journal": "Nature Biotechnology", "year": 2024, "pmid": "37592036", "doi": "10.1038/s41587-023-01905-6", "point": "GEARS 在 Norman 数据集上评估预测 vs 观测表达变化与遗传交互分类（synergistic/epistatic），GI 预测精度提升约 40%——基线评估口径确为'观测 GI 复现'。"},
+        {"title": "Exploring genetic interaction manifolds constructed from rich single-cell phenotypes", "journal": "Science", "year": 2019, "pmid": "31395745", "doi": "10.1126/science.aax4438", "point": "Norman 用观测单细胞表型构建 GI manifold 并做通路排序/抑制子分类/新交互预测——观测 GI 空间是基准参照系。"},
+        {"title": "Deep-learning-based gene perturbation effect prediction does not yet outperform simple linear baselines", "journal": "Nature Methods", "year": 2025, "pmid": "40759747", "doi": "10.1038/s41592-025-02772-6", "point": "5 个基础模型+2 个深度模型在单/双扰动转录变化预测上均不敌刻意简单的基线，组合扰动下不优于加性模型——'模型预测 vs 加性 null 口径'的差异已有顶刊讨论，但只论性能差、未论涌现方向反向。"},
+        {"title": "Genome-Wide Scoring of Positive and Negative Epistasis", "journal": "PMC2904709 (TREE-related methodology review)", "year": 2010, "pmid": null, "doi": null, "point": "系统梳理 epistasis 打分：观测双突变表型偏离加性/乘性 null 的经典口径（ε = w_AB − w_A − w_B + w_WT）——GI 口径的奠基文献。"}
+      ],
+      "novelty_element": "'模型涌现结构与观测 GI 系统性反向'未被刻画；我们 = 口径差异的又一例证 + 方向性新现象"
+    },
+    {
+      "id": "H",
+      "finding": "响应空间的通路覆盖负空间（预测谱聚类 0 个未注释簇）",
+      "verdict": "HALF-SUP",
+      "reason": "①文献立场：基因组尺度 Perturb-seq 文献普遍把'未表征基因/未注释响应程序'当作存在且待发现的暗物质（Replogle 用转录表型给 poorly characterized genes 分配功能；Zhu 2026 报告 previously uncharacterized regulators；Perturbation Catalogue 以关闭功能注释差距为动机）——与我们'预测谱 0 个未注释簇'形成有趣的结构性对照；②但'负空间丈量'框架（用预测响应谱聚类度量 gmt 谱系覆盖度）未见任何文献；且需注意我们测的是预测谱而非观测谱——预测谱被 gmt 完整覆盖本身可能是模型表示继承注释偏置的反映，这一解释路径是新的。",
+      "key_papers": [
+        {"title": "Mapping information-rich genotype-phenotype landscapes with genome-scale Perturb-seq", "journal": "Cell", "year": 2022, "pmid": "35688146", "doi": "10.1016/j.cell.2022.05.013", "point": "明确宣称用转录表型'assign functions to poorly characterized genes'——文献立场：存在大量未表征基因的响应暗物质待发现。"},
+        {"title": "Genome-scale perturb-seq in primary human CD4+ T cells maps context-specific regulators of T cell programs and human immune traits", "journal": "Cell", "year": 2026, "pmid": "42664972", "doi": "10.1016/j.cell.2026.08.002", "point": "基因组尺度扰动图谱识别包括先前未表征的细胞因子产生调控因子在内的上下文特异调控子——未表征响应程序持续被当作发现对象。"},
+        {"title": "Transcriptome-wide characterization of genetic perturbations", "journal": "Genome Biology (PMC11244993)", "year": 2024, "pmid": null, "doi": null, "point": "系统刻画多少扰动产生可测转录响应及多少 hits 保持功能未注释——承认注释差距是活的测量问题。"}
+      ],
+      "novelty_element": "文献宣称响应暗物质存在而我们预测谱 0 未注释簇=结构性对照；'负空间丈量'框架+预测谱继承注释偏置的解释未见文献"
+    }
+  ],
+  "appendix_note": "F/G/H 为 2026-11-22 领导追加查证；'找到什么都是产出'纪律下 F 亦如实记录与文献 agreement 结论的口径矛盾"
+}

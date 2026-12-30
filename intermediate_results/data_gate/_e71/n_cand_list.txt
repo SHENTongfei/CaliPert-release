@@ -1,0 +1,80 @@
+GSE314342 577 Genome-scale perturb-seq in primary human CD4+ T cells reveals genes regulating T cell programs and human immu
+GSE303901 97 An unbiased survey of distal element-gene regulatory interactions with direct-capture targeted Perturb-seq
+GSE306853 70 Perturb-seq experiment on patient-derived cancer-associated fibroblast in vitro cell line models from pancreat
+GSE161824 64 Massively parallel phenotyping of coding variants in cancer with Perturb-seq
+GSE213957 55 Efficient combinatorial targeting of RNA transcripts in single cells with Cas13 RNA Perturb-seq
+GSE349851 48 Distinct responses to pluripotency regulator dosages underlying control of self-renewal and differentiation
+GSE337988 48 Joint analysis of multiply perturbed cells improves statistical power and cost efficiency in Perturb-seq scree
+GSE270828 48 Human Accelerated Regions regulate gene networks implicated in apical-to-basal neural progenitor fate transiti
+GSE349847 44 Perturb-seq reveals distinct responses to pluripotency regulator dosages underlying control of self-renewal an
+GSE229505 36 High-throughput identification of Toxoplasma gondii effector proteins that target host cell transcription
+GSE284197 35 Dissecting Gene Regulatory Networks Governing Human Cortical Cell Fate 
+GSE225809 27 A Unified Framework for Systematic Identification of Post-Transcriptional Regulatory Modules
+GSE274751 24 Method of moments approach for generalized differential gene expression analysis (Perturb-seq)
+GSE250558 18 Targeted Perturb-seq of regulators of the transcriptional network downstream of RAF-MAPK signaling [perturb_se
+GSE354700 17 A multimodal arrayed Perturb-seq platform for dissecting microglial state dynamics and target identification
+GSE90546 17 A multiplexed single-cell CRISPR screening platform enables systematic dissection of the unfolded protein resp
+GSE344535 16 Single-cell ORF perturbation screening of an enriched viral microprotein library in hTERT RPE-1 cells using 10
+GSE249595 16 Genome-scale CRISPRi Perturb-seq on both unstimulated and stimulated Jurkat cells reveals regulators of human 
+GSE220974 16 CRISPRai Perturb-seq [Series 1]
+GSE197452 16 Single cell RNA-seq by mostly-natural sequencing by synthesis
+GSE190604 16 CRISPR activation and interference screens decode stimulation responses in primary human T cells [CRISPRa Pert
+GSE133344 16 Exploring genetic interaction manifolds constructed from rich phenotypes
+GSE319338 13 Distinct transcriptional and functional modules mediate resistance to targeted therapy in glioblastoma
+GSE305037 12 Inhibition of p300/CREBBP catalytic activity drives context-dependent transcriptional activation in AML. [Pert
+GSE349416 10 Scalable variant-to-function screens using prime editing perturb-seq -- gDNA lentiviral-insert / plasmid-libra
+GSE256096 10 Mechanisms linking cytoplasmic decay of translation-defective mRNA to transcriptional adaptation [Perturb-seq]
+GSE273677 9 Perturb-seq (CRISPR-based screens with single-cell RNA-sequencing readouts) screens Endoc-betaH1 cell line tar
+GSE349414 8 Scalable variant-to-function screens using prime editing perturb-seq -- single-cell PEP-seq screen (Gene Expre
+GSE347104 8 Single cell variant to enhancer to gene map in coronary artery disease [Perturb-seq]
+GSE343912 8 Accurate isoform quantification in bulk and single-cell RNA-seq by integrating multi-platform sequencing data 
+GSE294096 8 Integrated Perturb-seq and Computational Modeling Identifies KAT6A-Menin-DOT1L Synergy and Associated Gene Pro
+GSE303158 8 A single-cell CRISPR screen defines a gene regulatory network governing human pluripotency in primed and naïve
+GSE176038 8 Perturb-Seq in pluripotent stem cells
+GSE311359 7 Functional genomic dissection of MS risk loci reveals convergence of cis and trans gene regulatory mechanisms 
+GSE281464 7 Dissecting Non-Coding GWAS Loci with High-Resolution 3D Chromatin Interactions Reveals Causal Genes with Relev
+GSE313589 6 Functional screening of osteoporosis-associated promoter variants with enhancer-like activity reveals converge
+GSE132080 6 Titrating gene expression with allelic series of CRISPR guide RNAs
+GSE90063 6 Perturb-seq: Dissecting molecular circuits with scalable single cell RNA profiling of pooled genetic screens
+GSE238219 5 Perturb-seq against putative NAFLD target genes in differentiated HepaRG cells
+GSE343369 4 UCSF Study 2- Perturb-seq targeting 225 genes expressed during embryoid body formation
+GSE337804 4 Single cell perturb seq of A549 cells
+GSE253842 4 Perturb-seq analysis using genes associated with alcohol consumption and alcohol use disorder
+GSE311503 4 Mismatch tolerance of a gRNA for CRISPR-based gene activation confers broad activity critical for cell reprogr
+GSE255608 4 Tailoring a CRISPR/Cas-based Epigenome Editor for Programmable Chromatin Acylation and Decreased Cytotoxicity 
+GSE283614 4 Enhancer perturbations reveal divergent responses to pluripotency regulator dosages underlying the control of 
+GSE221321 4 Compressed Perturb-seq: highly efficient screens for regulatory circuits using random composite perturbations
+GSE137766 4 Perturb-Seq using T2D islets
+GSE236304 3 MethNet: a robust approach to identify regulatory hubs and their distal targets in cancer [Perturb-seq]
+GSE349415 2 Scalable variant-to-function screens using prime editing perturb-seq -- bulk ATAC-seq (unedited HEK293T-PE7)
+GSE294098 2 Integrated Perturb-seq and Computational Modeling Identifies KAT6A-Menin-DOT1L Synergy and Associated Gene Pro
+GSE225807 2 A Unified Framework for Systematic Identification of Post-Transcriptional Regulatory Modules [perturb_seq]
+GSE208240 2 Systematic functional interrogation of SARS-CoV-2 host factors using Perturb-seq
+GSE205310 2 Comparison of dual sgRNA library versus Dolcetto by Perturb-seq
+GSM9981041 0 RPE-1 viral microprotein ORF Perturb-seq, ORF feature barcode, GEM well 8 (batch 2)
+GSM9981040 0 RPE-1 viral microprotein ORF Perturb-seq, gene expression, GEM well 8 (batch 2)
+GSM9981039 0 RPE-1 viral microprotein ORF Perturb-seq, ORF feature barcode, GEM well 7 (batch 2)
+GSM9981038 0 RPE-1 viral microprotein ORF Perturb-seq, gene expression, GEM well 7 (batch 2)
+GSM9981037 0 RPE-1 viral microprotein ORF Perturb-seq, ORF feature barcode, GEM well 6 (batch 2)
+GSM9981036 0 RPE-1 viral microprotein ORF Perturb-seq, gene expression, GEM well 6 (batch 2)
+GSM9981035 0 RPE-1 viral microprotein ORF Perturb-seq, ORF feature barcode, GEM well 5 (batch 2)
+GSM9981034 0 RPE-1 viral microprotein ORF Perturb-seq, gene expression, GEM well 5 (batch 2)
+GSM9981033 0 RPE-1 viral microprotein ORF Perturb-seq, ORF feature barcode, GEM well 4 (batch 1)
+GSM9981032 0 RPE-1 viral microprotein ORF Perturb-seq, gene expression, GEM well 4 (batch 1)
+GSM9981031 0 RPE-1 viral microprotein ORF Perturb-seq, ORF feature barcode, GEM well 3 (batch 1)
+GSM9981030 0 RPE-1 viral microprotein ORF Perturb-seq, gene expression, GEM well 3 (batch 1)
+GSM9981029 0 RPE-1 viral microprotein ORF Perturb-seq, ORF feature barcode, GEM well 2 (batch 1)
+GSM9981028 0 RPE-1 viral microprotein ORF Perturb-seq, gene expression, GEM well 2 (batch 1)
+GSM9981027 0 RPE-1 viral microprotein ORF Perturb-seq, ORF feature barcode, GEM well 1 (batch 1)
+GSM9981026 0 RPE-1 viral microprotein ORF Perturb-seq, gene expression, GEM well 1 (batch 1)
+GSM9326139 0 hPA, Donor 2, perturb-seq, CRISPR
+GSM9326138 0 hPA, Donor 2, perturb-seq
+GSM9326137 0 hPA, Donor 1, perturb-seq, CRISPR
+GSM9326136 0 hPA, Donor 1, perturb-seq
+GSM9119485 0 Perturb seq in Naive cells, gRNA library, replicate2
+GSM9119484 0 Perturb seq in Naive cells, gene expression library, replicate2
+GSM9119483 0 Perturb seq in Naive cells, gRNA library, replicate1
+GSM9119482 0 Perturb seq in Naive cells, gene expression library, replicate1
+GSM9119481 0 Perturb seq in Primed cells, gRNA library, replicate2
+GSM9119480 0 Perturb seq in Primed cells, gene expression library, replicate2
+GSM9119479 0 Perturb seq in Primed cells, gRNA library, replicate1

@@ -1,0 +1,57 @@
+{
+  "tool": "classical_ours",
+  "group": "ours",
+  "protocol": "44b RAW 官方尺子（rescore from 38_fold_preds）",
+  "k562_5fold": {
+    "per_fold": {
+      "0": {
+        "flat": 0.4047,
+        "sig500": 0.6493,
+        "topk": 0.2968
+      },
+      "1": {
+        "flat": 0.4111,
+        "sig500": 0.6671,
+        "topk": 0.3094
+      },
+      "2": {
+        "flat": 0.3761,
+        "sig500": 0.6323,
+        "topk": 0.2804
+      },
+      "3": {
+        "flat": 0.3735,
+        "sig500": 0.6254,
+        "topk": 0.2838
+      },
+      "4": {
+        "flat": 0.3206,
+        "sig500": 0.5589,
+        "topk": 0.2456
+      }
+    },
+    "mean": {
+      "flat": 0.3772,
+      "sig500": 0.6266,
+      "topk": 0.2832
+    }
+  },
+  "anchors_cited": {
+    "flat": 0.3772,
+    "sig500": 0.6266,
+    "topk": 0.2832,
+    "det": 0.852
+  },
+  "meta": {
+    "recipe": "CALIPERT-ours 19_v7 FULL 官方 5 折（38_fold_preds，44b 锚点源）"
+  },
+  "external": {
+    "frangieh_zs": {
+      "flat": 0.7342
+    },
+    "rpe1_zs": {
+      "flat": 0.7536
+    }
+  },
+  "generated": "2026-11-25 05:37:59"
+}

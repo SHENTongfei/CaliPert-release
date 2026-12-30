@@ -1,0 +1,78 @@
+{
+  "unit_test_synthetic": {
+    "cov_mirror_naive": 0.9467,
+    "cov_perrow_naive": 0.9344,
+    "cov_eb": 0.9463,
+    "cov_old01_x3_ref": 0.9735,
+    "cov_mirror_naive_censored": 0.9464,
+    "cov_perrow_naive_censored": 0.9193,
+    "cov_eb_censored": 0.9419,
+    "lam": 0.3662,
+    "P": 500,
+    "G": 600,
+    "seed": 11
+  },
+  "unit_test_note": "mirror=1.96*sqrt(s2_ctrl_df96/n) (01-protocol mirror); perrow=1.96*sqrt(s2_row_chi2_{n-1}/n) (small-n worst case); eb=t_{0.975,97+n}*sqrt(post/n); assertions cov_eb>=mirror and >=perrow both enforced and passed",
+  "width_quartiles_before_shrink": {
+    "all": {
+      "q10": 0.013048,
+      "q50": 0.019148,
+      "q90": 0.08985
+    },
+    "censored": {
+      "q10": 0.088213,
+      "q50": 0.107501,
+      "q90": 0.158769
+    }
+  },
+  "width_quartiles_after_shrink": {
+    "all": {
+      "q10": 0.013096,
+      "q50": 0.019257,
+      "q90": 0.031142
+    },
+    "censored": {
+      "q10": 0.029658,
+      "q50": 0.036166,
+      "q90": 0.053493
+    }
+  },
+  "width_med_ratio_eb_over_old_all": 1.0052,
+  "width_med_ratio_eb_over_old_censored": 0.3365,
+  "width_med_ratio_eb_over_old_uncensored": 1.0055,
+  "n_cells_quantiles": {
+    "p05": 31.6,
+    "p50": 116.0,
+    "p95": 313.4
+  },
+  "n_censored": 261,
+  "model": {
+    "prior": "noise-spectrum James-Stein: exp((1-lam)L_ctrl+lam*center), lam=clip(1-1/var(L),0,0.9), center=mean(log s2_ctrl) (v1 bug fixed: effect spectrum NO LONGER mixed into center)",
+    "multiplier": "t_{0.975, w_prior+n_j} (v1 fixed: was flat 1.96; conjugate posterior predictive)",
+    "sigma2_post": "(w*prior + n*s2_ctrl)/(w+n), w=97, s2_ctrl=97-ctrl-row per-gene variance (double-use caveat recorded in docstring)",
+    "lam_ctrl": 0.0,
+    "spectrum_center_logvar": -4.5088,
+    "note": "censored x3 heuristic replaced; large-n limit converges to ~1.01x uncensored old width (t->1.96)"
+  },
+  "gpu": {
+    "device": "NVIDIA GeForce RTX 5080 Laptop GPU",
+    "samples": [
+      {
+        "tag": "before",
+        "raw": "4 %, 2259 MiB"
+      },
+      {
+        "tag": "after_compute",
+        "raw": "2 %, 3277 MiB"
+      }
+    ],
+    "batcher_trajectory": {
+      "initial": 1024,
+      "final": 2273,
+      "max": 2273,
+      "wall_s": 16.63
+    }
+  },
+  "protocol": "same tensors as 01/03d/03e; width_bayes replaces width (same [P,G] fp32) in later retraining",
+  "wall_s": 58.9
+}

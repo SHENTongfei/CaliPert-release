@@ -1,0 +1,482 @@
+[
+ [
+  "GSE313589",
+  6,
+  "Functional screening of osteoporosis-associated promoter variants with enhancer-like activity reveals convergence on bone-relevant transcriptional programs [Perturb-seq]",
+  "Recent studies have uncovered a subset of promoters that can function as distal enhancers, termed Epromoters. First, we identified 82 Epromoter SNPs with biased allelic enhancer activity (allele-biased Epromoter SNPs) through STARR-seq. Then we performed Perturb-seq screening using an optimized dual-repressor dCas9-KRAB-MeCP2 system in human osteoblast-like cells (U2OS) to investigate the endogeno"
+ ],
+ [
+  "GSE354700",
+  17,
+  "A multimodal arrayed Perturb-seq platform for dissecting microglial state dynamics and target identification",
+  "This SuperSeries is composed of the SubSeries listed below."
+ ],
+ [
+  "GSE349416",
+  10,
+  "Scalable variant-to-function screens using prime editing perturb-seq -- gDNA lentiviral-insert / plasmid-library integrity sequencing",
+  "Linking genetic variants to their functional consequences at scale remains a major challenge in human genetics. Perturb-seq is limited in the variants it can install, while prime editing has largely been restricted to simpler mechanistic readouts. Here, we introduce prime editing perturb-seq (PEP-seq), which links programmed mutations to transcriptomic states. We designed 2,164 prime editing guide"
+ ],
+ [
+  "GSE349415",
+  2,
+  "Scalable variant-to-function screens using prime editing perturb-seq -- bulk ATAC-seq (unedited HEK293T-PE7)",
+  "Linking genetic variants to their functional consequences at scale remains a major challenge in human genetics. Perturb-seq is limited in the variants it can install, while prime editing has largely been restricted to simpler mechanistic readouts. Here, we introduce prime editing perturb-seq (PEP-seq), which links programmed mutations to transcriptomic states. We designed 2,164 prime editing guide"
+ ],
+ [
+  "GSE349414",
+  8,
+  "Scalable variant-to-function screens using prime editing perturb-seq -- single-cell PEP-seq screen (Gene Expression + CRISPR Guide Capture)",
+  "Linking genetic variants to their functional consequences at scale remains a major challenge in human genetics. Perturb-seq is limited in the variants it can install, while prime editing has largely been restricted to simpler mechanistic readouts. Here, we introduce prime editing perturb-seq (PEP-seq), which links programmed mutations to transcriptomic states. We designed 2,164 prime editing guide"
+ ],
+ [
+  "GSE349847",
+  44,
+  "Perturb-seq reveals distinct responses to pluripotency regulator dosages underlying control of self-renewal and differentiation",
+  "Precise regulation of transcription factor (TF) expression is critical for maintaining cell identity, but studies on how graded expression levels affect cellular phenotypes are limited. To address this gap, we employed human embryonic stem cells (hESCs) as a dynamic model to study gene dosage effects and systematically titrated key TFs NANOG and OCT4 expression using CRISPR interference (CRISPRi)."
+ ],
+ [
+  "GSE349851",
+  48,
+  "Distinct responses to pluripotency regulator dosages underlying control of self-renewal and differentiation",
+  "This SuperSeries is composed of the SubSeries listed below."
+ ],
+ [
+  "GSE347104",
+  8,
+  "Single cell variant to enhancer to gene map in coronary artery disease [Perturb-seq]",
+  "Although coronary artery disease (CAD) genome-wide association studies (GWAS) have identified hundreds of loci, most GWAS variants lie in non-coding regions of the genome, obscuring the causal gene programs and cell types driving disease. Here, we performed single nuclei multi-omic profiling of gene expression and chromatin accessibility in human coronary arteries from 44 individuals to construct "
+ ],
+ [
+  "GSE343912",
+  8,
+  "Accurate isoform quantification in bulk and single-cell RNA-seq by integrating multi-platform sequencing data and sequence-to-expression models [Perturb-Seq]",
+  "This screen tested 32 RNA-binding proteins (RBPs) using a dual-guide system, two sgRNAs per RBP were selected from hCRISPRi_v3 and used to generate a pooled plasmid library together with 10 negative control plasmids. K562 cells stably expressing Zim3-dCas9 were transduced with the library at low multiplicity of infection. BFP-positive cells were sorted after 72 h, and 3 × 10^5 cells were collected"
+ ],
+ [
+  "GSE344535",
+  16,
+  "Single-cell ORF perturbation screening of an enriched viral microprotein library in hTERT RPE-1 cells using 10x Genomics Flex fixed-RNA profiling",
+  "Viral genomes encode large numbers of short open reading frames whose products (microproteins) remain largely uncharacterized. To assay their cellular consequences at scale, we assembled an enriched viral microprotein ORF library in the doxycycline-inducible pANDORA lentiviral vector and delivered it to hTERT RPE-1 cells expressing the pINDUCER20 at low multiplicity of infection (<30% infection ra"
+ ],
+ [
+  "GSE343369",
+  4,
+  "UCSF Study 2- Perturb-seq targeting 225 genes expressed during embryoid body formation",
+  "This study phenotypes the knockout of 225 genes by single cell RNAseq during embryoid body formation. Guides targeting 225 genes known to be expressed in the pluripotent state or during embryoid body formation."
+ ],
+ [
+  "GSE319338",
+  13,
+  "Distinct transcriptional and functional modules mediate resistance to targeted therapy in glioblastoma",
+  "Glioblastomas (GBM) harbor recurrent mutations in receptor tyrosine kinase (RTK) signaling, yet targeted therapy has shown limited efficacy. To dissect mechanisms underlying drug resistance, we combined single cell RNA-sequencing (scRNA-seq) and functional genomic screens following MEK or SHP2 inhibition in preclinical GBM models. ScRNA-seq of mouse intracranial xenografts revealed that although m"
+ ],
+ [
+  "GSE337988",
+  48,
+  "Joint analysis of multiply perturbed cells improves statistical power and cost efficiency in Perturb-seq screens",
+  "Perturb-seq measures transcriptomic responses to genetic perturbations at scale, but standard low-MOI designs remain resource-intensive. Conventional designs aim to recover one guide RNA per cell and often discard cells carrying multiple guides during analysis. Here, we characterize how overloading cells with guides affects signal recovery, information loss, and cost reduction. Increasing guide RN"
+ ],
+ [
+  "GSE337804",
+  4,
+  "Single cell perturb seq of A549 cells",
+  "Single cell perturb seq of A549 cells from Myllia Biotechnology."
+ ],
+ [
+  "GSE253842",
+  4,
+  "Perturb-seq analysis using genes associated with alcohol consumption and alcohol use disorder",
+  "Although genome-wide association studies (GWAS) have identified loci associated with alcohol consumption and alcohol use disorder (AUD), they do not identify which variants are functional. To approach this, we evaluated the impact of variants in 3’ untranslated regions (3’-UTRs) of genes in loci associated with substance use and neurological disorders using a massively parallel reporter assay (MPR"
+ ],
+ [
+  "GSE294098",
+  2,
+  "Integrated Perturb-seq and Computational Modeling Identifies KAT6A-Menin-DOT1L Synergy and Associated Gene Program as Therapeutic Targets in Acute Myeloid Leukemia [Perturb-seq]",
+  "Background: Acute myeloid leukemia (AML) is a heterogeneous malignancy characterized by genetic and epigenetic dysregulation. Despite advances in targeted therapies against individual epigenetic regulators, clinical responses are often transient due to complex compensatory mechanisms. Identifying functional interactions between chromatin regulators and their associated transcriptional programs rep"
+ ],
+ [
+  "GSE294096",
+  8,
+  "Integrated Perturb-seq and Computational Modeling Identifies KAT6A-Menin-DOT1L Synergy and Associated Gene Program as Therapeutic Targets in Acute Myeloid Leukemia [RNA-Seq]",
+  "Background: Acute myeloid leukemia (AML) is a heterogeneous malignancy characterized by genetic and epigenetic dysregulation. Despite advances in targeted therapies against individual epigenetic regulators, clinical responses are often transient due to complex compensatory mechanisms. Identifying functional interactions between chromatin regulators and their associated transcriptional programs rep"
+ ],
+ [
+  "GSE311503",
+  4,
+  "Mismatch tolerance of a gRNA for CRISPR-based gene activation confers broad activity critical for cell reprogramming [perturb-seq]",
+  "CRISPR activation and interference systems (CRISPRa/i) are widely used for programmable transcriptional control without introducing DNA edits. Although these technologies are capable of highly specific single-gene activity, some applications of transcriptional network reprogramming require broad, genome-wide effects. In this study, we identify a CRISPRa gRNA that is highly effective at reprogrammi"
+ ],
+ [
+  "GSE305037",
+  12,
+  "Inhibition of p300/CREBBP catalytic activity drives context-dependent transcriptional activation in AML. [Perturb-Seq]",
+  "The lysine acetyltransferase (KAT) activity of p300/CREBBP has traditionally been linked to transcriptional activation. This has been attributed largely to acetylation of histone residues such as H3K27ac, a defining hallmark of active regulatory elements. Here we show that, in acute myeloid leukemia (AML), inhibition of p300/CREBBP catalysis can paradoxically increase transcription. We combined ti"
+ ],
+ [
+  "GSE256096",
+  10,
+  "Mechanisms linking cytoplasmic decay of translation-defective mRNA to transcriptional adaptation [Perturb-seq]",
+  "Transcriptional adaptation (TA) is a genetic robustness mechanism through which mutant mRNA decay induces sequence-dependent upregulation of so-called adapting genes. How cytoplasmically generated mRNA fragments impact nuclear transcription remains poorly understood. Using genome-wide CRISPR screens, we uncover ILF3 as an RNA-binding protein connecting cytoplasmic mRNA decay and transcription duri"
+ ],
+ [
+  "GSE303158",
+  8,
+  "A single-cell CRISPR screen defines a gene regulatory network governing human pluripotency in primed and naïve cells",
+  "Human pluripotent stem cells (hPSCs) can give rise to the three embryonic germ layers and possess a limitless propagation potential. We have previously defined the essentialome of hPSCs through a genome-wide CRISPR screen, but the function of each essential gene is still obscure. Here, we uncovered the role of pluripotent-specific transcription factors (TFs) that are essential in hPSCs, using a po"
+ ],
+ [
+  "GSE314342",
+  577,
+  "Genome-scale perturb-seq in primary human CD4+ T cells reveals genes regulating T cell programs and human immune traits.",
+  "CD4+ T cells orchestrate immune responses against infection and cancer, yet a comprehensive map of their gene regulatory networks has been lacking. Perturb-seq enables systematic mapping of such networks, but large-scale application in primary human T cells has been challenging. Here, we developed a scalable, probe-based Perturb-seq platform and performed genome-scale perturbations of all expresse"
+ ],
+ [
+  "GSE311359",
+  7,
+  "Functional genomic dissection of MS risk loci reveals convergence of cis and trans gene regulatory mechanisms in microglia",
+  "Neurological diseases (NDs) are a major source of unmet medical need, and translational insights have been hampered by complex underlying pathophysiologies and limitations of experimental models.  Noncoding single nucleotide polymorphisms (SNPs) at hundreds of loci have been linked to ND risk by genome-wide association studies (GWAS), but the causal genes and pathways are largely unknown. Despite "
+ ],
+ [
+  "GSE255608",
+  4,
+  "Tailoring a CRISPR/Cas-based Epigenome Editor for Programmable Chromatin Acylation and Decreased Cytotoxicity [Perturb-seq]",
+  "Precisely engineering histone acylation states can inform mechanistic epigenetics and catalyze new therapeutic epigenome editing opportunities. Here, we developed engineered lysine acyltransferases that enable the deposition of acetylation and longer-chain acylations in a programmable manner using a dead Cas9 (dCas9) fusion protein. We show that targeting an engineered lysine crotonyltransferase, "
+ ],
+ [
+  "GSE284197",
+  35,
+  "Dissecting Gene Regulatory Networks Governing Human Cortical Cell Fate ",
+  "Human cortical neurogenesis involves conserved and specialized developmental processes during a restricted window of prenatal development. Radial glia (RG) neural stem cells shape cortical cell diversity by giving rise to excitatory neurons, oligodendrocytes, and astrocytes, as well as olfactory bulb interneurons (INs) and a recently characterized population of cortical INs. Complex genetic progra"
+ ],
+ [
+  "GSE273677",
+  9,
+  "Perturb-seq (CRISPR-based screens with single-cell RNA-sequencing readouts) screens Endoc-betaH1 cell line targeting 61 T2D coding variants genes and 40 RQC function genes.",
+  "Two set of genes were selected for Perturb-seq experiments. sgRNAs targeting each gene were selected according to previously published algorithm and cloned into the lentivirus construct containing sgRNA cassette available for 3’ direct capture Perturb-seq: hU6-gRNA with CR1CS1-EF1α-BFP."
+ ],
+ [
+  "GSE306853",
+  70,
+  "Perturb-seq experiment on patient-derived cancer-associated fibroblast in vitro cell line models from pancreatic ductal adenocarcinoma",
+  "Cancer-associated fibroblasts (CAFs) are sought after as potential therapeutic targets due to their plethora of pro- and antitumorigenic functions. Recent findings attributed this functional heterogeneity to specializations in CAF subtypes. A precise targeting of specific subtypes would thus be required to design therapies that effectively modulate CAF phenotypes, but our knowledge of CAF heteroge"
+ ],
+ [
+  "GSE303901",
+  97,
+  "An unbiased survey of distal element-gene regulatory interactions with direct-capture targeted Perturb-seq",
+  "We developed Direct-Capture Targeted Perturb-seq (DC-TAP-seq), a cost-effective and sensitive approach that integrates U6-driven guide RNA capture with TAP-seq, enabling high-throughput screening of thousands of E–G connections at lower read depth. We applied this method to perform unbiased enhancer screens in two human cell types, K562 and WTC11. Our dataset revealed novel classes of non-canonica"
+ ],
+ [
+  "GSE281464",
+  7,
+  "Dissecting Non-Coding GWAS Loci with High-Resolution 3D Chromatin Interactions Reveals Causal Genes with Relevance to Heart Failure [Perturb-seq]",
+  "Heart failure is caused in part by cardiac remodeling processes that include the death of cardiac myocytes and their replacement by cardiac fibroblasts. We hypothesized that these two cell types may harbor epigenetic contexts in which heart disease-associated non-coding SNPs perturb gene expression relevant to disease. Accordingly, we generated high-resolution Hi-C data layered with functional gen"
+ ],
+ [
+  "GSE176038",
+  8,
+  "Perturb-Seq in pluripotent stem cells",
+  "CRISPRi Perturb-Seq of coding genes and lncRNAs in pluripotent stem cells"
+ ],
+ [
+  "GSE283614",
+  4,
+  "Enhancer perturbations reveal divergent responses to pluripotency regulator dosages underlying the control of self-renewal and differentiation",
+  "Single cell perturb-seq. Abstract WIP."
+ ],
+ [
+  "GSE274751",
+  24,
+  "Method of moments approach for generalized differential gene expression analysis (Perturb-seq)",
+  "Differential expression analysis of scRNA-seq data is central for characterizing how experimental factors affect the distribution of gene expression. However, distinguishing between biological and technical sources of cell-cell variability and assessing the statistical significance of quantitative comparisons between cell groups remains challenging. Here, we introduce memento, a tool designed to a"
+ ],
+ [
+  "GSE238219",
+  5,
+  "Perturb-seq against putative NAFLD target genes in differentiated HepaRG cells",
+  "We used Perturb-seq to characterize the role of putative NAFLD genes prioritized from molecular human genetic studies in differentiated HepaRG cells."
+ ],
+ [
+  "GSE249595",
+  16,
+  "Genome-scale CRISPRi Perturb-seq on both unstimulated and stimulated Jurkat cells reveals regulators of human T-cell signaling",
+  "The goal of the experiment is to identify genes involved in T-cell receptor (TCR) signaling and T-cell activation in human T cells."
+ ],
+ [
+  "GSE270828",
+  48,
+  "Human Accelerated Regions regulate gene networks implicated in apical-to-basal neural progenitor fate transitions",
+  "The evolution of the human cerebral cortex involved modifications in the composition and proliferative potential of the neural stem cell (NSC) niche during brain development. Genetic changes that altered the activity of transcriptional enhancers have been linked to phenotypic differences between humans and other primates. Human Accelerated Regions (HARs) consist of >1600 highly constrained noncodi"
+ ],
+ [
+  "GSE220974",
+  16,
+  "CRISPRai Perturb-seq [Series 1]",
+  "We develop a system for bidirectional epigenetic editing (CRISPRai), in which orthogonal activating (CRISPRa) and repressive (CRISPRi) perturbations are applied simultaneously to multiple loci the same cell. We perform Perturb-seq, a method for single-cell RNA-seq paired with CRISPR guide RNA (gRNA) detection, on cells perturbed using CRISPRai for a panel of pairwise combinations of genes in K562 "
+ ],
+ [
+  "GSE225809",
+  27,
+  "A Unified Framework for Systematic Identification of Post-Transcriptional Regulatory Modules",
+  "This SuperSeries is composed of the SubSeries listed below."
+ ],
+ [
+  "GSE225807",
+  2,
+  "A Unified Framework for Systematic Identification of Post-Transcriptional Regulatory Modules [perturb_seq]",
+  "RNA-binding proteins (RBPs) are multifunctional regulators of gene expression with complex and context-dependent mechanisms of action, yet the regulatory grammar that underlies RBP-mediated functions remains underexplored. Here, we performed a multi-omic data integration to systematically decipher the context-specific functions of RBPs. First, we report a compendium of in vivo proximity-dependent "
+ ],
+ [
+  "GSE250558",
+  18,
+  "Targeted Perturb-seq of regulators of the transcriptional network downstream of RAF-MAPK signaling [perturb_seq]",
+  "In this study we use a (targeted) perturb seq experiment in which we knock out 22 transcription factors downstream of MAPK signalling in order to reconstruct the transcriptional network downstream of RAF/MAPK signaling."
+ ],
+ [
+  "GSE236304",
+  3,
+  "MethNet: a robust approach to identify regulatory hubs and their distal targets in cancer [Perturb-seq]",
+  "We present MethNet, a pipeline that integrates large-scale DNA methylation and gene expression data across multiple cancers, to uncover novel cis regulatory elements (CREs) in a 1Mb region around every promoter in the genome. MethNet identifies highly ranked CREs, referred to as ‘hubs’, which contribute to the regulation of multiple genes and strongly affect patient survival. Promoter-capture Hi-C"
+ ],
+ [
+  "GSE229505",
+  36,
+  "High-throughput identification of Toxoplasma gondii effector proteins that target host cell transcription",
+  "Intracellular pathogens and other endosymbionts reprogram host cell transcription to suppress immune responses and recalibrate biosynthetic pathways. This reprogramming is critical in determining the outcome of infection or colonization. We combine pooled CRISPR knockout screening with dual host-microbe single-cell RNA sequencing, a method we term dual perturb-seq, to identify the molecular mediat"
+ ],
+ [
+  "GSE221321",
+  4,
+  "Compressed Perturb-seq: highly efficient screens for regulatory circuits using random composite perturbations",
+  "Pooled CRISPR screens with single-cell RNA-seq readout (Perturb-seq) have emerged as a key technique in functional genomics, but are limited in scale by cost and combinatorial complexity. Here, we reimagine Perturb-seq’s design through the lens of algorithms applied to random, low-dimensional observations. We present compressed Perturb-seq, in which we measure multiple perturbations per cell or mu"
+ ],
+ [
+  "GSE213957",
+  55,
+  "Efficient combinatorial targeting of RNA transcripts in single cells with Cas13 RNA Perturb-seq",
+  "Pooled CRISPR screens coupled with single-cell RNA-sequencing have enabled systematic interrogation of gene function and regulatory networks. Here, we introduce Cas13 RNA Perturb-seq (CaRPool-seq) which leverages the RNA-targeting CRISPR/Cas13d system and enables efficient combinatorial perturbations alongside multimodal single-cell profiling. CaRPool-seq encodes multiple perturbations on a cleava"
+ ],
+ [
+  "GSE208240",
+  2,
+  "Systematic functional interrogation of SARS-CoV-2 host factors using Perturb-seq",
+  "Numerous host factors of SARS-CoV-2 have been identified by screening approaches, but delineating their molecular roles during infection and whether they can be targeted for antiviral intervention remains a challenge. Here we use Perturb-seq, a single-cell CRISPR screening approach, to investigate how CRISPR interference of host factors changes the course of SARS-CoV-2 infection and the host respo"
+ ],
+ [
+  "GSE205310",
+  2,
+  "Comparison of dual sgRNA library versus Dolcetto by Perturb-seq",
+  "CRISPR interference (CRISPRi) genetic screens use programmable repression of gene expression to systematically explore questions in cell biology and genetics. However, wider adoption of CRISPRi screening has been constrained by the large size of single guide RNA (sgRNA) libraries and lack of consensus on the choice of CRISPRi effector proteins. Here, we address these challenges to present next-gen"
+ ],
+ [
+  "GSE197452",
+  16,
+  "Single cell RNA-seq by mostly-natural sequencing by synthesis",
+  "Massively parallel single cell RNA-seq (scRNA-seq) for diverse applications, from cell atlases to functional screens, is increasingly limited by sequencing costs, and large-scale low-cost sequencing can open many additional applications, including patient diagnostics and drug screens. Here, we adapted and systematically benchmarked a newly developed, mostly-natural sequencing by synthesis method f"
+ ],
+ [
+  "GSE190604",
+  16,
+  "CRISPR activation and interference screens decode stimulation responses in primary human T cells [CRISPRa Perturb-seq]",
+  "Regulation of cytokine production in stimulated T cells can be disrupted in autoimmunity, immunodeficiencies, and cancer. Systematic discovery of stimulation-dependent cytokine regulators requires both loss-of-function and gain-of-function studies, which have been challenging in primary human cells. We now report genome-wide CRISPR activation (CRISPRa) and interference (CRISPRi) screens in primary"
+ ],
+ [
+  "GSE137766",
+  4,
+  "Perturb-Seq using T2D islets",
+  "Type 2 diabetes is associated with defective insulin secretion and reduced β-cell mass. Available treatments provide a temporary reprieve, but secondary failure rates are high, making insulin supplementation necessary. Reversibility of b-cell failure is a key translational question. Here, we reverse-engineered and interrogated pancreatic islet-specific regulatory networks to discover T2D-specific "
+ ],
+ [
+  "GSE161824",
+  64,
+  "Massively parallel phenotyping of coding variants in cancer with Perturb-seq",
+  "Genome sequencing studies have identified millions of somatic variants in cancer, but it remains challenging to predict the phenotypic impact of most. Experimental approaches to distinguish impactful variants often use phenotypic assays that report on predefined gene-specific functional effects in bulk cell populations. Here, we develop an approach to functionally assess variant impact in single c"
+ ],
+ [
+  "GSE132080",
+  6,
+  "Titrating gene expression with allelic series of CRISPR guide RNAs",
+  "Cellular phenotypes arise from the degrees to which different genes are expressed, yet the  ability to monitor these phenotypes is limited by a lack of tools to precisely control gene expression. We  describe the development of allelic series of systematically compromised sgRNAs to titrate expression of human genes with CRISPR interference. Using large-scale measurements of compromised sgRNA activ"
+ ],
+ [
+  "GSE133344",
+  16,
+  "Exploring genetic interaction manifolds constructed from rich phenotypes",
+  "Rich phenotyping using single-cell RNA sequencing reveals principles and mechanisms of genetic interactions."
+ ],
+ [
+  "GSE90063",
+  6,
+  "Perturb-seq: Dissecting molecular circuits with scalable single cell RNA profiling of pooled genetic screens",
+  "Methods: We create a CRISPR vector containing a polyadenylated RNA barcode and couple it with droplet scRNA-seq to get a large scale transcriptional measurements of perturbations Results: We were able to perform regulatory inference of gene function, observe nonlinear interactions, and perform downsampling analysis to show that gene signature effects can be seen with as few as 10's of cells while "
+ ],
+ [
+  "GSE90546",
+  17,
+  "A multiplexed single-cell CRISPR screening platform enables systematic dissection of the unfolded protein response",
+  "Functional genomics efforts face tradeoffs between number of perturbations examined and complexity of phenotypes measured.  We bridge this gap with Perturb-seq, which combines droplet-based single-cell RNA-seq with a strategy for barcoding CRISPR-mediated perturbations, allowing many perturbations to be profiled in pooled format. We applied Perturb-seq to dissect the mammalian unfolded protein res"
+ ],
+ [
+  "GSM9981041",
+  0,
+  "RPE-1 viral microprotein ORF Perturb-seq, ORF feature barcode, GEM well 8 (batch 2)",
+  "retinal pigment epithelium"
+ ],
+ [
+  "GSM9981040",
+  0,
+  "RPE-1 viral microprotein ORF Perturb-seq, gene expression, GEM well 8 (batch 2)",
+  "retinal pigment epithelium"
+ ],
+ [
+  "GSM9981039",
+  0,
+  "RPE-1 viral microprotein ORF Perturb-seq, ORF feature barcode, GEM well 7 (batch 2)",
+  "retinal pigment epithelium"
+ ],
+ [
+  "GSM9981038",
+  0,
+  "RPE-1 viral microprotein ORF Perturb-seq, gene expression, GEM well 7 (batch 2)",
+  "retinal pigment epithelium"
+ ],
+ [
+  "GSM9981037",
+  0,
+  "RPE-1 viral microprotein ORF Perturb-seq, ORF feature barcode, GEM well 6 (batch 2)",
+  "retinal pigment epithelium"
+ ],
+ [
+  "GSM9981036",
+  0,
+  "RPE-1 viral microprotein ORF Perturb-seq, gene expression, GEM well 6 (batch 2)",
+  "retinal pigment epithelium"
+ ],
+ [
+  "GSM9981035",
+  0,
+  "RPE-1 viral microprotein ORF Perturb-seq, ORF feature barcode, GEM well 5 (batch 2)",
+  "retinal pigment epithelium"
+ ],
+ [
+  "GSM9981034",
+  0,
+  "RPE-1 viral microprotein ORF Perturb-seq, gene expression, GEM well 5 (batch 2)",
+  "retinal pigment epithelium"
+ ],
+ [
+  "GSM9981033",
+  0,
+  "RPE-1 viral microprotein ORF Perturb-seq, ORF feature barcode, GEM well 4 (batch 1)",
+  "retinal pigment epithelium"
+ ],
+ [
+  "GSM9981032",
+  0,
+  "RPE-1 viral microprotein ORF Perturb-seq, gene expression, GEM well 4 (batch 1)",
+  "retinal pigment epithelium"
+ ],
+ [
+  "GSM9981031",
+  0,
+  "RPE-1 viral microprotein ORF Perturb-seq, ORF feature barcode, GEM well 3 (batch 1)",
+  "retinal pigment epithelium"
+ ],
+ [
+  "GSM9981030",
+  0,
+  "RPE-1 viral microprotein ORF Perturb-seq, gene expression, GEM well 3 (batch 1)",
+  "retinal pigment epithelium"
+ ],
+ [
+  "GSM9981029",
+  0,
+  "RPE-1 viral microprotein ORF Perturb-seq, ORF feature barcode, GEM well 2 (batch 1)",
+  "retinal pigment epithelium"
+ ],
+ [
+  "GSM9981028",
+  0,
+  "RPE-1 viral microprotein ORF Perturb-seq, gene expression, GEM well 2 (batch 1)",
+  "retinal pigment epithelium"
+ ],
+ [
+  "GSM9981027",
+  0,
+  "RPE-1 viral microprotein ORF Perturb-seq, ORF feature barcode, GEM well 1 (batch 1)",
+  "retinal pigment epithelium"
+ ],
+ [
+  "GSM9981026",
+  0,
+  "RPE-1 viral microprotein ORF Perturb-seq, gene expression, GEM well 1 (batch 1)",
+  "retinal pigment epithelium"
+ ],
+ [
+  "GSM9326139",
+  0,
+  "hPA, Donor 2, perturb-seq, CRISPR",
+  "astrocyte"
+ ],
+ [
+  "GSM9326138",
+  0,
+  "hPA, Donor 2, perturb-seq",
+  "astrocyte"
+ ],
+ [
+  "GSM9326137",
+  0,
+  "hPA, Donor 1, perturb-seq, CRISPR",
+  "astrocyte"
+ ],
+ [
+  "GSM9326136",
+  0,
+  "hPA, Donor 1, perturb-seq",
+  "astrocyte"
+ ],
+ [
+  "GSM9119485",
+  0,
+  "Perturb seq in Naive cells, gRNA library, replicate2",
+  "hPES10"
+ ],
+ [
+  "GSM9119484",
+  0,
+  "Perturb seq in Naive cells, gene expression library, replicate2",
+  "hPES10"
+ ],
+ [
+  "GSM9119483",
+  0,
+  "Perturb seq in Naive cells, gRNA library, replicate1",
+  "hPES10"
+ ],
+ [
+  "GSM9119482",
+  0,
+  "Perturb seq in Naive cells, gene expression library, replicate1",
+  "hPES10"
+ ],
+ [
+  "GSM9119481",
+  0,
+  "Perturb seq in Primed cells, gRNA library, replicate2",
+  "hPES10"
+ ],
+ [
+  "GSM9119480",
+  0,
+  "Perturb seq in Primed cells, gene expression library, replicate2",
+  "hPES10"
+ ],
+ [
+  "GSM9119479",
+  0,
+  "Perturb seq in Primed cells, gRNA library, replicate1",
+  "hPES10"
+ ]
+]

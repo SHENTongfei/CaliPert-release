@@ -1,0 +1,398 @@
+{
+ "panel": "E1_frangieh",
+ "n_test_rows": 76,
+ "module_configs": {
+  "attn": [
+   1.0,
+   16.0,
+   20
+  ],
+  "kern": [
+   4.0,
+   0.1
+  ],
+  "ro": 1.0,
+  "rox": 1.0,
+  "res": "fixed"
+ },
+ "v9_router": {
+  "flat_z": 0.0228,
+  "flat_raw": 0.6243,
+  "per_target_z": [
+   -0.009535,
+   0.016515,
+   -0.011255,
+   0.009551,
+   -0.061023,
+   0.022889,
+   0.01696,
+   0.09075,
+   -0.042519,
+   0.018303,
+   -0.037591,
+   -0.144832,
+   0.012883,
+   0.000777,
+   0.060261,
+   0.015504,
+   0.004015,
+   -0.01532,
+   -0.02347,
+   0.017693,
+   -0.063407,
+   0.047088,
+   -0.03314,
+   -0.005013,
+   0.064994,
+   -0.030608,
+   -0.088311,
+   0.022717,
+   0.005438,
+   0.009787,
+   -0.04799,
+   -0.004175,
+   0.233743,
+   0.035576,
+   0.010003,
+   0.053292,
+   0.012331,
+   0.132617,
+   0.034268,
+   0.00028,
+   0.059656,
+   0.030688,
+   -0.053884,
+   0.027483,
+   0.088182,
+   -0.012224,
+   0.01536,
+   0.012656,
+   -0.020207,
+   0.008612,
+   0.086378,
+   0.022527,
+   -0.056514,
+   -0.014753,
+   -0.039136,
+   -0.024625,
+   0.003668,
+   -0.076506,
+   -0.010211,
+   -0.009533,
+   -0.001877,
+   -0.008197,
+   -0.034904,
+   -0.018728,
+   0.018959,
+   -0.043842,
+   0.054834,
+   0.17347,
+   0.012421,
+   -0.039289,
+   0.010547,
+   0.013134,
+   -0.022865,
+   -0.030603,
+   -0.019898,
+   -0.023706
+  ],
+  "s_intrain_final": {
+   "attn": 1.30783,
+   "kern": 1.535385,
+   "ro": 1.499687,
+   "rox": 1.628325,
+   "res": 0.136167
+  }
+ },
+ "stack_ref_v9": {
+  "form": "z-space mix (the optimized form; headline)",
+  "flat_z": 0.0999,
+  "flat_raw": 0.7476,
+  "per_target_z": [
+   0.150846,
+   0.079444,
+   0.049418,
+   0.019359,
+   0.095723,
+   0.01857,
+   0.062232,
+   0.168612,
+   0.005214,
+   -0.017883,
+   0.062762,
+   0.092422,
+   0.024952,
+   0.130299,
+   0.061663,
+   0.02014,
+   0.043952,
+   0.065214,
+   0.02676,
+   0.112735,
+   0.015165,
+   0.069617,
+   0.047873,
+   0.051695,
+   0.06578,
+   0.039693,
+   0.080432,
+   0.038336,
+   0.073505,
+   0.049951,
+   0.051015,
+   0.030988,
+   0.47352,
+   0.159059,
+   0.160222,
+   0.026588,
+   0.075856,
+   0.150636,
+   0.069731,
+   0.035471,
+   0.019954,
+   0.0311,
+   0.054928,
+   0.068168,
+   0.131464,
+   -0.029832,
+   0.038643,
+   0.110185,
+   0.00553,
+   -0.002045,
+   -0.002945,
+   0.051355,
+   0.104154,
+   0.011112,
+   0.061664,
+   0.003923,
+   0.074067,
+   0.032637,
+   0.058154,
+   0.065492,
+   0.062795,
+   0.037261,
+   0.038407,
+   0.080921,
+   0.011312,
+   0.041189,
+   0.016591,
+   0.518849,
+   0.038206,
+   0.077861,
+   0.035428,
+   0.06951,
+   0.070291,
+   0.202883,
+   -0.009629,
+   0.029419
+  ],
+  "multiply_back_variant": {
+   "flat_z": 0.0999,
+   "flat_raw": 0.7476,
+   "note": "sum w_m p_m raw-unit convex mix (79 form); secondary line"
+  }
+ },
+ "ablation_no_router_uniform": {
+  "flat_z": 0.0937,
+  "flat_raw": 0.778
+ },
+ "ablation_beta0": {
+  "attn_config": [
+   0.0,
+   16.0,
+   20
+  ],
+  "router_inner_flat_z": 0.004762,
+  "flat_z": 0.0256,
+  "flat_raw": 0.636
+ },
+ "ablation_v_single_partition_stackref": {
+  "seed11_only": {
+   "flat_z": 0.0999,
+   "flat_raw": 0.7476
+  },
+  "seed12_only_79partition": {
+   "flat_z": 0.0999,
+   "flat_raw": 0.7476
+  }
+ },
+ "bootstrap_v9_vs_F": {
+  "per_method": {
+   "ridge": {
+    "baseline_flat_z": 0.1028,
+    "v9_flat_z": 0.0228,
+    "point_win": false,
+    "p_boot_raw": 0.0005,
+    "p_holm": 0.005
+   },
+   "svm_rbf": {
+    "baseline_flat_z": 0.0141,
+    "v9_flat_z": 0.0228,
+    "point_win": true,
+    "p_boot_raw": 0.003,
+    "p_holm": 0.015
+   },
+   "knn": {
+    "baseline_flat_z": 0.0616,
+    "v9_flat_z": 0.0228,
+    "point_win": false,
+    "p_boot_raw": 0.0005,
+    "p_holm": 0.005
+   },
+   "lr": {
+    "baseline_flat_z": 0.0999,
+    "v9_flat_z": 0.0228,
+    "point_win": false,
+    "p_boot_raw": 0.0005,
+    "p_holm": 0.005
+   },
+   "elasticnet": {
+    "baseline_flat_z": 0.0133,
+    "v9_flat_z": 0.0228,
+    "point_win": true,
+    "p_boot_raw": 0.09,
+    "p_holm": 0.36
+   },
+   "rf": {
+    "baseline_flat_z": 0.0418,
+    "v9_flat_z": 0.0228,
+    "point_win": false,
+    "p_boot_raw": 0.0005,
+    "p_holm": 0.005
+   },
+   "xgboost": {
+    "baseline_flat_z": -0.0017,
+    "v9_flat_z": 0.0228,
+    "point_win": true,
+    "p_boot_raw": 0.455,
+    "p_holm": 0.981
+   },
+   "lightgbm": {
+    "baseline_flat_z": -0.0019,
+    "v9_flat_z": 0.0228,
+    "point_win": true,
+    "p_boot_raw": 0.394,
+    "p_holm": 0.981
+   },
+   "mlp": {
+    "baseline_flat_z": 0.0906,
+    "v9_flat_z": 0.0228,
+    "point_win": false,
+    "p_boot_raw": 0.0005,
+    "p_holm": 0.005
+   },
+   "gcn": {
+    "baseline_flat_z": -0.0022,
+    "v9_flat_z": 0.0228,
+    "point_win": true,
+    "p_boot_raw": 0.327,
+    "p_holm": 0.981
+   }
+  },
+  "point_win_cells": 5,
+  "significant_win_cells": 1,
+  "n_comparisons": 10,
+  "note": "paired per-target bootstrap B=2000 seed11, Holm within panel"
+ },
+ "bootstrap_stackref_v9_vs_F": {
+  "per_method": {
+   "ridge": {
+    "point_win": false,
+    "p_holm": 0.005
+   },
+   "svm_rbf": {
+    "point_win": true,
+    "p_holm": 0.005
+   },
+   "knn": {
+    "point_win": true,
+    "p_holm": 0.005
+   },
+   "lr": {
+    "point_win": false,
+    "p_holm": 0.005
+   },
+   "elasticnet": {
+    "point_win": true,
+    "p_holm": 0.005
+   },
+   "rf": {
+    "point_win": true,
+    "p_holm": 0.005
+   },
+   "xgboost": {
+    "point_win": true,
+    "p_holm": 0.005
+   },
+   "lightgbm": {
+    "point_win": true,
+    "p_holm": 0.005
+   },
+   "mlp": {
+    "point_win": true,
+    "p_holm": 0.133
+   },
+   "gcn": {
+    "point_win": true,
+    "p_holm": 0.005
+   }
+  },
+  "point_win_cells": 8,
+  "significant_win_cells": 7
+ },
+ "relative_criteria": {
+  "v9_vs_stackref_v9": {
+   "v9": 0.0228,
+   "stack_ref": 0.0999,
+   "pass": false
+  },
+  "v9_vs_strongest_frozen_special_case": {
+   "strongest": "ridge",
+   "its_flat_z": 0.1028,
+   "v9": 0.0228,
+   "pass": false
+  },
+  "frozen_special_cases_flat_z_cited": {
+   "knn": 0.0616,
+   "svm_rbf": 0.0141,
+   "ridge": 0.1028
+  }
+ },
+ "ablation_ii_constant_w_note": "constant-weight row = stack_ref-v9 itself; the 79 stack_ref (7-branch, single partition) is cited from 79_calipert_v7_results.json",
+ "cited_79_stack_ref": {
+  "flat_z": 0.1,
+  "flat_raw": 0.7477
+ },
+ "frozen_gates": {
+  "k_frozen_80_cited_all_pass": true,
+  "l_gate_rox_v9": true
+ },
+ "pmon": {
+  "tag": "evalF-e1",
+  "pid": 26840,
+  "n_samples": 15,
+  "n_with_sm": 9,
+  "sm_max": 76,
+  "sm_median": 13.0,
+  "sm_first": {
+   "sm": "39",
+   "type": "C",
+   "mem": "15",
+   "t": 5.0
+  },
+  "sm_mid": {
+   "sm": "12",
+   "type": "C",
+   "mem": "1",
+   "t": 30.5
+  },
+  "sm_last": {
+   "sm": "56",
+   "type": "C",
+   "mem": "1",
+   "t": 60.9
+  }
+ },
+ "gpu_free_gb": 14.71,
+ "wall_s": 63.2
+}

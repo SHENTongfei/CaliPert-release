@@ -1,0 +1,66 @@
+{
+  "tool": "classical_lightgbm",
+  "mode": "51b_unified_rescore",
+  "protocol": "44b RAW 官方尺子（51b_unified.official_metrics，黄金测试 PASS）",
+  "k562_5fold": {
+    "per_fold": {
+      "0": {
+        "flat": 0.2091,
+        "sig500": 0.3504,
+        "topk": 0.1577
+      },
+      "1": {
+        "flat": 0.212,
+        "sig500": 0.3456,
+        "topk": 0.1568
+      },
+      "2": {
+        "flat": 0.2048,
+        "sig500": 0.347,
+        "topk": 0.1547
+      },
+      "3": {
+        "flat": 0.2038,
+        "sig500": 0.341,
+        "topk": 0.1565
+      },
+      "4": {
+        "flat": 0.1619,
+        "sig500": 0.2711,
+        "topk": 0.136
+      }
+    },
+    "mean": {
+      "flat": 0.1983,
+      "sig500": 0.331,
+      "topk": 0.1523
+    }
+  },
+  "anchors_cited": {
+    "flat": 0.3772,
+    "sig500": 0.6266,
+    "topk": 0.2832,
+    "det": 0.852
+  },
+  "external": {
+    "frangieh_zs": {
+      "flat": 0.0017,
+      "optional_external": true,
+      "n_common_genes": 8331
+    },
+    "rpe1_zs": {
+      "flat": -0.0148,
+      "optional_external": true
+    },
+    "note": "旧 35c/44c z 对齐协议数字（内部数字已弃用，替换为 51b RAW 官方尺子）"
+  },
+  "meta": {
+    "recipe": "LightGBM n_est=50 leaves=15 CPU（v4 口径，top-300 子集+行均值填补）",
+    "device": "CPU（例外 #2，wheel 无 GPU 构建）",
+    "path": "reused_v4_npz",
+    "wall_s": 0.6
+  },
+  "cpu_exception": "LightGBM 4.7 PyPI wheel 无 GPU Tree Learner（-DUSE_GPU=1 源码构建 out-of-scope）→ CPU 留痕例外",
+  "subset_flag": "subset-trained(300/8563)+row-mean",
+  "generated": "2026-11-25 02:25:19"
+}

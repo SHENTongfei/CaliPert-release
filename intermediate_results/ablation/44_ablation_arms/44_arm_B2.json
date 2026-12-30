@@ -1,0 +1,24 @@
+{
+ "arm": "B2",
+ "group": "B",
+ "config_diff": "无 ridge：基座=纯 kNN 检索（混合 w=1.0）",
+ "role": "线性骨架（ridge）贡献：去掉线性回归底座只留 kNN+NN。",
+ "expect": "flat 掉",
+ "expect_type": "drop",
+ "metric_ref": "flat",
+ "metrics": {
+  "flat": 0.3664,
+  "sig500": 0.6048,
+  "topk": 0.2741,
+  "det": 0.857,
+  "flat_cens": 0.2532,
+  "flat_uncens": 0.3908
+ },
+ "seed": 11,
+ "batch": 1024,
+ "alpha": 0.75,
+ "epochs_run": 25,
+ "n_in": 4879,
+ "wall_s": 17.7,
+ "protocol": "in-domain fold0 (19/43 exact caliber)"
+}

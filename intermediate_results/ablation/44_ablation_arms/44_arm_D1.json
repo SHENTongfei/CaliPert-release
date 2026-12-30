@@ -1,0 +1,24 @@
+{
+ "arm": "D1",
+ "group": "D",
+ "config_diff": "Tobit 区间似然 → 纯 Gaussian huber NLL（删失行当点估计）",
+ "role": "区间似然的贡献：删失行 width 区间信息丢弃（当点估计）；ES 判据同步用臂损失（保守实现注明）；预期删失子集 flat_cens 掉。",
+ "expect": "flat_cens 掉",
+ "expect_type": "drop",
+ "metric_ref": "flat_cens",
+ "metrics": {
+  "flat": 0.4046,
+  "sig500": 0.6493,
+  "topk": 0.297,
+  "det": 0.8704,
+  "flat_cens": 0.2774,
+  "flat_uncens": 0.4319
+ },
+ "seed": 11,
+ "batch": 1024,
+ "alpha": 0.75,
+ "epochs_run": 31,
+ "n_in": 4879,
+ "wall_s": 42.6,
+ "protocol": "in-domain fold0 (19/43 exact caliber)"
+}

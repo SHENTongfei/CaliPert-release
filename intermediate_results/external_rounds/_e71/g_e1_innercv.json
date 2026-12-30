@@ -1,0 +1,48 @@
+{
+ "per_fold": [
+  {
+   "fold": 0,
+   "n_fit": 57,
+   "n_score": 19,
+   "CaliCore": 0.0124,
+   "CaliKernel": 0.0412,
+   "CaliRidge": 0.0712,
+   "CaliMemory": 0.023
+  },
+  {
+   "fold": 1,
+   "n_fit": 57,
+   "n_score": 19,
+   "CaliCore": -0.0376,
+   "CaliKernel": -0.0359,
+   "CaliRidge": 0.0405,
+   "CaliMemory": 0.0012
+  },
+  {
+   "fold": 2,
+   "n_fit": 57,
+   "n_score": 19,
+   "CaliCore": 0.0176,
+   "CaliKernel": 0.0279,
+   "CaliRidge": 0.1159,
+   "CaliMemory": 0.0399
+  },
+  {
+   "fold": 3,
+   "n_fit": 57,
+   "n_score": 19,
+   "CaliCore": -0.0069,
+   "CaliKernel": -0.0118,
+   "CaliRidge": 0.0416,
+   "CaliMemory": 0.0281
+  }
+ ],
+ "s": {
+  "CaliCore": -0.0036249999999999998,
+  "CaliKernel": 0.005350000000000001,
+  "CaliRidge": 0.0673,
+  "CaliMemory": 0.023049999999999998
+ },
+ "note": "FULL chain for CaliCore; closed form for others",
+ "wall_s": 39
+}

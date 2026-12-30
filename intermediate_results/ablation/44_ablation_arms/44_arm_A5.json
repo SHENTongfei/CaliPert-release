@@ -1,0 +1,24 @@
+{
+ "arm": "A5",
+ "group": "A",
+ "config_diff": "塔集收缩为 esm2+geneformer 双塔（+两者缺指）；PW/net_feats 保留",
+ "role": "蛋白塔+上下文塔最小组合的边际：量化每塔增量，与 A4/full 比较给出发者塔排序；预期介于 A4 与 full 之间。",
+ "expect": "flat 掉但好于 A4",
+ "expect_type": "drop",
+ "metric_ref": "flat",
+ "metrics": {
+  "flat": 0.4058,
+  "sig500": 0.6504,
+  "topk": 0.2981,
+  "det": 0.8226,
+  "flat_cens": 0.2766,
+  "flat_uncens": 0.4335
+ },
+ "seed": 11,
+ "batch": 1024,
+ "alpha": 0.75,
+ "epochs_run": 17,
+ "n_in": 2572,
+ "wall_s": 11.9,
+ "protocol": "in-domain fold0 (19/43 exact caliber)"
+}

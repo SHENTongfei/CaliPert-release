@@ -1,0 +1,24 @@
+{
+ "arm": "B1",
+ "group": "B",
+ "config_diff": "无检索基座（去 kNN+ridge）：tgt=lt，预测=mu·scale",
+ "role": "检索底座贡献：纯 NN 从零学全量标签；Residual-over-Linear 中底座项的贡献。",
+ "expect": "flat 显著掉",
+ "expect_type": "drop",
+ "metric_ref": "flat",
+ "metrics": {
+  "flat": 0.2633,
+  "sig500": 0.3907,
+  "topk": 0.0949,
+  "det": 0.8904,
+  "flat_cens": 0.1808,
+  "flat_uncens": 0.2819
+ },
+ "seed": 11,
+ "batch": 1024,
+ "alpha": 0.75,
+ "epochs_run": 84,
+ "n_in": 4879,
+ "wall_s": 63.8,
+ "protocol": "in-domain fold0 (19/43 exact caliber)"
+}

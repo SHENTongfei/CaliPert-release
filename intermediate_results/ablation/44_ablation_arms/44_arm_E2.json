@@ -1,0 +1,27 @@
+{
+ "arm": "E2",
+ "group": "E",
+ "config_diff": "det 概率无温度校准（T_det=1，无 cal 集）",
+ "role": "校准贡献（det 口径 ECE）：臂=T_det 1 无校准；另在 50% cal 行拟合 logit 域温度标量，在 50% held-out 报 ECE 改善。det 头冻结→ 排序指标结构性同 E0（保守实现注明），作用以 ECE 前后对比呈现。",
+ "expect": "拟合温度后 held-out ECE 下降",
+ "expect_type": "ece",
+ "metrics": {
+  "flat": 0.7134,
+  "sig500": 0.6814,
+  "topk": 0.5962,
+  "det": 0.572,
+  "ece_T1_cal": 0.0275,
+  "ece_T1_ho": 0.0338,
+  "T_fit": 1.0,
+  "ece_Tfit_ho": 0.0338,
+  "note": "det 头冻结 → 排序指标结构性同 E0；ECE 为 det 概率口径（logit 域温度缩放，cal=50% 行拟合，ho=50% 行评估）"
+ },
+ "delta": {
+  "flat": 0.0,
+  "sig500": 0.0,
+  "topk": 0.0
+ },
+ "delta_vs": "E0",
+ "protocol": "27/29 RA pipeline, all-152 transductive, frozen K562 5-fold base (29 C_zero_RA_calibrated caliber)",
+ "wall_s": 226.6
+}

@@ -1,0 +1,24 @@
+{
+ "arm": "F2b256",
+ "group": "F",
+ "config_diff": "BATCH=256（full=1024）",
+ "role": "批尺度敏感性（下档）：小批 256；预期稳健。",
+ "expect": "稳健 |Δflat|≤0.02",
+ "expect_type": "robust",
+ "metric_ref": null,
+ "metrics": {
+  "flat": 0.4048,
+  "sig500": 0.6498,
+  "topk": 0.2971,
+  "det": 0.8727,
+  "flat_cens": 0.2774,
+  "flat_uncens": 0.4321
+ },
+ "seed": 11,
+ "batch": 256,
+ "alpha": 0.75,
+ "epochs_run": 16,
+ "n_in": 4879,
+ "wall_s": 21.2,
+ "protocol": "in-domain fold0 (19/43 exact caliber)"
+}

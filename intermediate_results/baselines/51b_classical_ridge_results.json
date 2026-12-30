@@ -1,0 +1,65 @@
+{
+  "tool": "classical_ridge",
+  "mode": "51b_unified_rescore",
+  "protocol": "44b RAW 官方尺子（51b_unified.official_metrics，黄金测试 PASS）",
+  "k562_5fold": {
+    "per_fold": {
+      "0": {
+        "flat": 0.3611,
+        "sig500": 0.6105,
+        "topk": 0.2877
+      },
+      "1": {
+        "flat": 0.367,
+        "sig500": 0.6331,
+        "topk": 0.2977
+      },
+      "2": {
+        "flat": 0.3312,
+        "sig500": 0.5872,
+        "topk": 0.2678
+      },
+      "3": {
+        "flat": 0.332,
+        "sig500": 0.5894,
+        "topk": 0.2744
+      },
+      "4": {
+        "flat": 0.2773,
+        "sig500": 0.5128,
+        "topk": 0.2392
+      }
+    },
+    "mean": {
+      "flat": 0.3337,
+      "sig500": 0.5866,
+      "topk": 0.2734
+    }
+  },
+  "anchors_cited": {
+    "flat": 0.3772,
+    "sig500": 0.6266,
+    "topk": 0.2832,
+    "det": 0.852
+  },
+  "external": {
+    "frangieh_zs": {
+      "flat": -0.0073,
+      "optional_external": true,
+      "n_common_genes": 8331
+    },
+    "rpe1_zs": {
+      "flat": 0.1028,
+      "optional_external": true
+    },
+    "note": "旧 35c/44c z 对齐协议数字（内部数字已弃用，替换为 51b RAW 官方尺子）"
+  },
+  "meta": {
+    "recipe": "Ridge alpha=10（v4 sklearn 口径）GPU 闭式复刻",
+    "device": "cuda",
+    "wall_s": 1.1
+  },
+  "cpu_exception": null,
+  "subset_flag": null,
+  "generated": "2026-11-25 02:25:26"
+}

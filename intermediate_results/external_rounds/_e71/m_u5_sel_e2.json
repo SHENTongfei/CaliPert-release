@@ -1,0 +1,432 @@
+{
+ "panel": "E2_rpe1",
+ "n_ft": 1108,
+ "n_te": 1198,
+ "n_targets": 8563,
+ "fold_seed": 11,
+ "fold_sizes": [
+  274,
+  284,
+  275,
+  275
+ ],
+ "oof_library": "other-fold ft rows only (target-group 4-fold, seed11); test rows excluded from every selection set",
+ "cfg_star": {
+  "w_scheme": "invd",
+  "tau": 1.0,
+  "topk": 20
+ },
+ "cfg_star_oof_flat_z": 0.9187,
+ "grid_top6": [
+  {
+   "cfg": {
+    "w_scheme": "invd",
+    "tau": 1.0,
+    "topk": 20
+   },
+   "oof_flat_z": 0.9187
+  },
+  {
+   "cfg": {
+    "w_scheme": "invd",
+    "tau": 2.0,
+    "topk": 20
+   },
+   "oof_flat_z": 0.9187
+  },
+  {
+   "cfg": {
+    "w_scheme": "invd",
+    "tau": 4.0,
+    "topk": 20
+   },
+   "oof_flat_z": 0.9187
+  },
+  {
+   "cfg": {
+    "w_scheme": "invd",
+    "tau": 8.0,
+    "topk": 20
+   },
+   "oof_flat_z": 0.9187
+  },
+  {
+   "cfg": {
+    "w_scheme": "soft",
+    "tau": 1.0,
+    "topk": 20
+   },
+   "oof_flat_z": 0.9187
+  },
+  {
+   "cfg": {
+    "w_scheme": "soft",
+    "tau": 2.0,
+    "topk": 20
+   },
+   "oof_flat_z": 0.9187
+  }
+ ],
+ "grid_full": [
+  {
+   "cfg": {
+    "w_scheme": "invd",
+    "tau": 1.0,
+    "topk": 20
+   },
+   "oof_flat_z": 0.9187
+  },
+  {
+   "cfg": {
+    "w_scheme": "invd",
+    "tau": 2.0,
+    "topk": 20
+   },
+   "oof_flat_z": 0.9187
+  },
+  {
+   "cfg": {
+    "w_scheme": "invd",
+    "tau": 4.0,
+    "topk": 20
+   },
+   "oof_flat_z": 0.9187
+  },
+  {
+   "cfg": {
+    "w_scheme": "invd",
+    "tau": 8.0,
+    "topk": 20
+   },
+   "oof_flat_z": 0.9187
+  },
+  {
+   "cfg": {
+    "w_scheme": "soft",
+    "tau": 1.0,
+    "topk": 20
+   },
+   "oof_flat_z": 0.9187
+  },
+  {
+   "cfg": {
+    "w_scheme": "soft",
+    "tau": 2.0,
+    "topk": 20
+   },
+   "oof_flat_z": 0.9187
+  },
+  {
+   "cfg": {
+    "w_scheme": "soft",
+    "tau": 4.0,
+    "topk": 20
+   },
+   "oof_flat_z": 0.9187
+  },
+  {
+   "cfg": {
+    "w_scheme": "soft",
+    "tau": 8.0,
+    "topk": 20
+   },
+   "oof_flat_z": 0.9187
+  },
+  {
+   "cfg": {
+    "w_scheme": "unif",
+    "tau": 1.0,
+    "topk": 20
+   },
+   "oof_flat_z": 0.9187
+  },
+  {
+   "cfg": {
+    "w_scheme": "unif",
+    "tau": 2.0,
+    "topk": 20
+   },
+   "oof_flat_z": 0.9187
+  },
+  {
+   "cfg": {
+    "w_scheme": "unif",
+    "tau": 4.0,
+    "topk": 20
+   },
+   "oof_flat_z": 0.9187
+  },
+  {
+   "cfg": {
+    "w_scheme": "unif",
+    "tau": 8.0,
+    "topk": 20
+   },
+   "oof_flat_z": 0.9187
+  },
+  {
+   "cfg": {
+    "w_scheme": "invd",
+    "tau": 1.0,
+    "topk": 10
+   },
+   "oof_flat_z": 0.9137
+  },
+  {
+   "cfg": {
+    "w_scheme": "invd",
+    "tau": 2.0,
+    "topk": 10
+   },
+   "oof_flat_z": 0.9137
+  },
+  {
+   "cfg": {
+    "w_scheme": "invd",
+    "tau": 4.0,
+    "topk": 10
+   },
+   "oof_flat_z": 0.9137
+  },
+  {
+   "cfg": {
+    "w_scheme": "invd",
+    "tau": 8.0,
+    "topk": 10
+   },
+   "oof_flat_z": 0.9137
+  },
+  {
+   "cfg": {
+    "w_scheme": "soft",
+    "tau": 1.0,
+    "topk": 10
+   },
+   "oof_flat_z": 0.9137
+  },
+  {
+   "cfg": {
+    "w_scheme": "soft",
+    "tau": 2.0,
+    "topk": 10
+   },
+   "oof_flat_z": 0.9137
+  },
+  {
+   "cfg": {
+    "w_scheme": "soft",
+    "tau": 4.0,
+    "topk": 10
+   },
+   "oof_flat_z": 0.9137
+  },
+  {
+   "cfg": {
+    "w_scheme": "soft",
+    "tau": 8.0,
+    "topk": 10
+   },
+   "oof_flat_z": 0.9137
+  },
+  {
+   "cfg": {
+    "w_scheme": "unif",
+    "tau": 1.0,
+    "topk": 10
+   },
+   "oof_flat_z": 0.9137
+  },
+  {
+   "cfg": {
+    "w_scheme": "unif",
+    "tau": 2.0,
+    "topk": 10
+   },
+   "oof_flat_z": 0.9137
+  },
+  {
+   "cfg": {
+    "w_scheme": "unif",
+    "tau": 4.0,
+    "topk": 10
+   },
+   "oof_flat_z": 0.9137
+  },
+  {
+   "cfg": {
+    "w_scheme": "unif",
+    "tau": 8.0,
+    "topk": 10
+   },
+   "oof_flat_z": 0.9137
+  },
+  {
+   "cfg": {
+    "w_scheme": "invd",
+    "tau": 1.0,
+    "topk": 5
+   },
+   "oof_flat_z": 0.91
+  },
+  {
+   "cfg": {
+    "w_scheme": "invd",
+    "tau": 2.0,
+    "topk": 5
+   },
+   "oof_flat_z": 0.91
+  },
+  {
+   "cfg": {
+    "w_scheme": "invd",
+    "tau": 4.0,
+    "topk": 5
+   },
+   "oof_flat_z": 0.91
+  },
+  {
+   "cfg": {
+    "w_scheme": "invd",
+    "tau": 8.0,
+    "topk": 5
+   },
+   "oof_flat_z": 0.91
+  },
+  {
+   "cfg": {
+    "w_scheme": "soft",
+    "tau": 1.0,
+    "topk": 5
+   },
+   "oof_flat_z": 0.91
+  },
+  {
+   "cfg": {
+    "w_scheme": "soft",
+    "tau": 2.0,
+    "topk": 5
+   },
+   "oof_flat_z": 0.91
+  },
+  {
+   "cfg": {
+    "w_scheme": "soft",
+    "tau": 4.0,
+    "topk": 5
+   },
+   "oof_flat_z": 0.91
+  },
+  {
+   "cfg": {
+    "w_scheme": "soft",
+    "tau": 8.0,
+    "topk": 5
+   },
+   "oof_flat_z": 0.91
+  },
+  {
+   "cfg": {
+    "w_scheme": "unif",
+    "tau": 1.0,
+    "topk": 5
+   },
+   "oof_flat_z": 0.91
+  },
+  {
+   "cfg": {
+    "w_scheme": "unif",
+    "tau": 2.0,
+    "topk": 5
+   },
+   "oof_flat_z": 0.91
+  },
+  {
+   "cfg": {
+    "w_scheme": "unif",
+    "tau": 4.0,
+    "topk": 5
+   },
+   "oof_flat_z": 0.91
+  },
+  {
+   "cfg": {
+    "w_scheme": "unif",
+    "tau": 8.0,
+    "topk": 5
+   },
+   "oof_flat_z": 0.91
+  }
+ ],
+ "w5_scores": [
+  {
+   "w5": 0.3,
+   "oof_flat_z": 0.9077
+  },
+  {
+   "w5": 0.5,
+   "oof_flat_z": 0.9124
+  },
+  {
+   "w5": 0.7,
+   "oof_flat_z": 0.9145
+  }
+ ],
+ "w5_star": 0.7,
+ "w5_star_oof_flat_z": 0.9145,
+ "s_u5": 24.117456436157227,
+ "s_intrain_v9": {
+  "attn": 35.89863967895508,
+  "kern": 3.2433652877807617,
+  "ro": 35.27154541015625,
+  "rox": 35.278629302978516,
+  "res": 0.7514459490776062
+ },
+ "module_configs_v9": {
+  "attn": [
+   0.75,
+   16.0,
+   5
+  ],
+  "kern": [
+   4.0,
+   10.0
+  ],
+  "ro": 100.0,
+  "rox": 100.0,
+  "res": "fixed"
+ },
+ "scheme_semantics": {
+  "invd": "d=(1-cos).clamp(min=0.001); w=(1/d)/sum",
+  "soft": "softmax(tau*cos) over topk",
+  "unif": "1/k",
+  "note": "tau is a no-op for invd/unif (grid collapse disclosed)"
+ },
+ "wall_s": 14.4,
+ "gpu_free_gb": 14.71,
+ "pmon": {
+  "tag": "u5_select",
+  "pid": 31468,
+  "n_samples": 4,
+  "n_with_sm": 3,
+  "sm_max": 3,
+  "sm_median": 3.0,
+  "sm_first": {
+   "sm": "3",
+   "type": "C",
+   "mem": "1",
+   "t": 4.5
+  },
+  "sm_mid": {
+   "sm": "0",
+   "type": "C",
+   "mem": "0",
+   "t": 8.6
+  },
+  "sm_last": {
+   "sm": "3",
+   "type": "C",
+   "mem": "1",
+   "t": 12.7
+  }
+ }
+}

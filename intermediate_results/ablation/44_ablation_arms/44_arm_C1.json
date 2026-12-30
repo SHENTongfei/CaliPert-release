@@ -1,0 +1,24 @@
+{
+ "arm": "C1",
+ "group": "C",
+ "config_diff": "cross-attn 读出 → v5 风格线性头 h@V（去 Kp/prog 路由与通路锚 Q）",
+ "role": "cross-attention 读出主创新贡献：每基因通路 query 路由程序激活→ 全基因共享线性读出（v5 对照架构）；预期 flat 掉。",
+ "expect": "flat 掉",
+ "expect_type": "drop",
+ "metric_ref": "flat",
+ "metrics": {
+  "flat": 0.4065,
+  "sig500": 0.6572,
+  "topk": 0.2969,
+  "det": 0.8623,
+  "flat_cens": 0.2833,
+  "flat_uncens": 0.4335
+ },
+ "seed": 11,
+ "batch": 1024,
+ "alpha": 0.75,
+ "epochs_run": 24,
+ "n_in": 4879,
+ "wall_s": 10.7,
+ "protocol": "in-domain fold0 (19/43 exact caliber)"
+}

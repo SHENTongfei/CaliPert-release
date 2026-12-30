@@ -1,0 +1,7 @@
+{
+ "lr": 0.001,
+ "ep": 100,
+ "cv_flat_z_mean": 0.4047,
+ "n_inner_folds": 4,
+ "selection": "inner-CV fold-mean"
+}

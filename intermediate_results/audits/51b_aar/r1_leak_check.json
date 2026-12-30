@@ -1,0 +1,56 @@
+{
+ "leak_check": {
+  "n_rows": 2273,
+  "n_unique_targets": 2058,
+  "targets_split_across_folds": [],
+  "per_fold": {
+   "0": {
+    "n_te_rows": 455,
+    "n_tr_rows": 1818,
+    "n_te_genes": 425,
+    "leak_cross_targets": [],
+    "leak_cross_count": 0
+   },
+   "1": {
+    "n_te_rows": 455,
+    "n_tr_rows": 1818,
+    "n_te_genes": 431,
+    "leak_cross_targets": [],
+    "leak_cross_count": 0
+   },
+   "2": {
+    "n_te_rows": 455,
+    "n_tr_rows": 1818,
+    "n_te_genes": 431,
+    "leak_cross_targets": [],
+    "leak_cross_count": 0
+   },
+   "3": {
+    "n_te_rows": 454,
+    "n_tr_rows": 1819,
+    "n_te_genes": 432,
+    "leak_cross_targets": [],
+    "leak_cross_count": 0
+   },
+   "4": {
+    "n_te_rows": 454,
+    "n_tr_rows": 1819,
+    "n_te_genes": 339,
+    "leak_cross_targets": [],
+    "leak_cross_count": 0
+   }
+  },
+  "leak_cross_total": 0,
+  "verdict_leak": "LEAKAGE=0",
+  "k562_splits_crosscheck": {
+   "official_leak_cross": {
+    "0": [],
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": []
+   },
+   "agrees": true
+  }
+ }
+}

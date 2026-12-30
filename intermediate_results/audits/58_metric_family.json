@@ -1,0 +1,77 @@
+{
+  "provenance": {
+    "question": "Is the literature value 0.373 for a zero-information train-mean predictor a Pearson (not Spearman) value?",
+    "spearman_definition": "pooled Spearman over flattened [n_test_rows x 8563] pred and dY (44b RAW flat metric)",
+    "pearson_definition": "pooled Pearson over the SAME flattened pred and dY, no standardisation, no per-gene z",
+    "pred_sources": {
+      "trainmean": "train-fold per-gene dY mean broadcast to every test row (zero-shot, zero-parameter)",
+      "ours": "51b_preds/ours.npz pred_main_{0..4}",
+      "KRR": "51b_preds/svm_rbf.npz pred_main_{0..4} (KernelRidge-RBF)"
+    },
+    "label_source": "D:/CaliPert/embed/prepared/train_tensors.npz :: dY, fold_of_gene",
+    "script": "58_metric_family.py",
+    "auditor": "严复核",
+    "gpu": false,
+    "validation": "trainmean Spearman must reproduce 0.1953 digit-exact from 54_trainmean_baseline.json"
+  },
+  "metrics": {
+    "trainmean": {
+      "spearman_per_fold": [
+        0.2058,
+        0.2085,
+        0.202,
+        0.201,
+        0.1591
+      ],
+      "spearman_mean": 0.1953,
+      "pearson_per_fold": [
+        0.2381,
+        0.2378,
+        0.2333,
+        0.2318,
+        0.1872
+      ],
+      "pearson_mean": 0.2256,
+      "pearson_minus_spearman": 0.0303,
+      "branch": "B — value outside [0.35,0.40]; report as measured and write 0.373 provenance as limitation"
+    },
+    "ours": {
+      "spearman_per_fold": [
+        0.4047,
+        0.4111,
+        0.3761,
+        0.3735,
+        0.3206
+      ],
+      "spearman_mean": 0.3772,
+      "pearson_per_fold": [
+        0.5921,
+        0.59,
+        0.5539,
+        0.5588,
+        0.5072
+      ],
+      "pearson_mean": 0.5604,
+      "pearson_minus_spearman": 0.1832
+    },
+    "KRR": {
+      "spearman_per_fold": [
+        0.4085,
+        0.4158,
+        0.378,
+        0.3799,
+        0.3265
+      ],
+      "spearman_mean": 0.3818,
+      "pearson_per_fold": [
+        0.6046,
+        0.6046,
+        0.5632,
+        0.5762,
+        0.5238
+      ],
+      "pearson_mean": 0.5745,
+      "pearson_minus_spearman": 0.1927
+    }
+  }
+}

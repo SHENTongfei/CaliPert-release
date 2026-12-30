@@ -1,0 +1,101 @@
+{
+  "_purpose": "待并入主表的候选行（数字全部由本次零训练计算产生，未被任何主表采用过）",
+  "_generated_by": "53_null_battery.py / 56_topk_kmulti.py / 55_ruler_matrix.py",
+  "_lock_note": "本文件是新文件，不修改 51b_baseline_comparison.json。合并动作需 team-lead 授权。",
+
+  "A_det_axis_rows_for_51b_classical_detaxis_results.json": {
+    "gene_freq_prior": {
+      "per_fold_auc": [0.6887, 0.6974, 0.6922, 0.6983, 0.6878],
+      "mean_auc": 0.6929,
+      "granularity": "cell（只用基因身份，无任何 cell 特征）",
+      "source": "53_null_battery.json → mean.gene_freq.pooled",
+      "role": "零模型 null（不是模型类基线）",
+      "note": "训练折逐 panel 基因 det 正类率广播到测试折所有 cell；folds 按靶基因切分，panel 基因跨折出现，故该边际可从训练集学到、无泄漏"
+    },
+    "gene_variance_prior": {
+      "per_fold_auc": [0.6713, 0.6800, 0.6749, 0.6829, 0.6734],
+      "mean_auc": 0.6765,
+      "granularity": "cell（只用基因身份）",
+      "source": "53_null_battery.json → mean.gene_variance.pooled",
+      "role": "零模型 null（Kendiukhov 2026 同款口径）"
+    },
+    "gene_mean_abs_prior": {
+      "per_fold_auc": [0.6750, 0.6825, 0.6783, 0.6857, 0.6767],
+      "mean_auc": 0.6796,
+      "granularity": "cell（只用基因身份）",
+      "source": "53_null_battery.json → mean.gene_mean_abs.pooled",
+      "role": "零模型 null（平均表达代理）"
+    },
+    "ours_abs_mu_no_det_head": {
+      "per_fold_auc": [0.7825, 0.7840, 0.7825, 0.7847, 0.7681],
+      "mean_auc": 0.7804,
+      "granularity": "cell（含 row 信息，零额外参数）",
+      "source": "team_data_contract_evidence3.json → mean.auc_abs_pred_ours",
+      "role": "消融行：我方主预测 |mu|，不经过 det 头 ⇒ det 头的净增量 = 0.852 − 0.7804 = +0.0716",
+      "note": "同时给出 macro-per-gene = 0.7083（53_null_battery.json → cell_level_macro_check），说明该信号在逐基因粒度下仍远高于 0.5，不是纯基因边际"
+    },
+    "knn_abs_pred": {
+      "per_fold_auc": [0.7693, 0.7785, 0.7654, 0.7694, 0.7579],
+      "mean_auc": 0.7681,
+      "granularity": "cell",
+      "source": "team_data_contract_evidence3.json",
+      "role": "基线类 cell 级代理（远强于现行 kNN-vote 0.6317）"
+    },
+    "ridge_abs_pred": {
+      "per_fold_auc": [0.7615, 0.7628, 0.7592, 0.7607, 0.7442],
+      "mean_auc": 0.7577,
+      "granularity": "cell",
+      "source": "team_data_contract_evidence3.json",
+      "role": "基线类 cell 级代理（略强于现行 ridge-det 0.7525）"
+    },
+    "_after_merge_det_ladder": "gene_mean_abs 0.6796 / gene_variance 0.6765 / gene_freq 0.6929（零模型）→ kNN-vote 0.6317 / ridge-det 0.7525 / |ridge mu| 0.7577 / |knn mu| 0.7681 → |ours mu| 0.7804（无 det 头）→ ours det head 0.852"
+  },
+
+  "B_train_mean_negative_control_for_master_rows": {
+    "name": "ref_train_mean",
+    "group": "reference",
+    "k562_official": {
+      "flat": 0.1953,
+      "sig500": 0.3213,
+      "topk": 0.1606,
+      "det": null
+    },
+    "per_fold": {
+      "0": {"flat": 0.2058, "sig500": 0.3400, "topk": 0.1670},
+      "1": {"flat": 0.2085, "sig500": 0.3374, "topk": 0.1664},
+      "2": {"flat": 0.2020, "sig500": 0.3374, "topk": 0.1627},
+      "3": {"flat": 0.2010, "sig500": 0.3317, "topk": 0.1654},
+      "4": {"flat": 0.1591, "sig500": 0.2600, "topk": 0.1416}
+    },
+    "meta": {
+      "recipe": "每折训练集 dY 逐基因均值作为预测（所有测试行同值），44b 官方 RAW 三口径重算",
+      "note": "负对照/参考行，非 baseline 计数；答 lit-reviewer 的『训练集平均 Δ』必答题"
+    },
+    "vs_ours_flat_gain": 0.1819,
+    "share_of_ours_flat": 0.518,
+    "share_of_ours_sig500": 0.513,
+    "interpretation": "我方 flat 0.3772 中 0.1953（51.8%）可由『训练集平均响应』解释；真实 row 级增量 = 0.1819"
+  },
+
+  "C_geneformer_promotion": {
+    "from": "excluded_reference[0]",
+    "to_rows_with_group": "reference",
+    "k562_official": {"flat": 0.2018, "sig500": 0.1941, "topk": 0.0914, "det": null},
+    "label": "reference, not counted（BLM 探针，不计入 14 基线）",
+    "rationale": "藏起来反而像有鬼；进主表标 not counted 可零成本消掉一个 objection"
+  },
+
+  "D_xgboost_det_verdict_fix": {
+    "path": "51b_baseline_comparison.json → rows[xgboost].verdict.det",
+    "before": "赢",
+    "after": "n/c（row 粒度，退化折，不计胜负）",
+    "supporting_evidence": "51b_classical_detaxis_results.json → xgb_det.per_fold_auc = [0.0, NaN, 0.5242, 0.5982, NaN]（5 折中 2 折 NaN、1 折 0.0 = 完全不可用）",
+    "rule_fix": "『无 loss cell 即判赢』不可辩护：一个没有数值的格不能算赢。det 轴可比对象只有 2 个 cell 级代理（ridge-det、kNN-vote）+ 本次新增的零模型/|mu| 行，不是 14 行。",
+    "knock_on": "『13/14 基线全赢』的 det 计数应改写为『det 轴仅 2 行有 cell 级可比数字』；flat/sig500/topk 三列计数不受影响"
+  },
+
+  "E_external_column_annotation": {
+    "text_suggestion": "frangieh_zs / rpe1_zs 列：逐基因 z 归一后池化 Spearman；我方两项为 transductive 检索（检索库含外部集自身真值）+ frangieh 50% LoRA 微调 + all-152 靶子集，与基线的 242 靶零样本不可直接相减；详见 team_data_contract_audit.md 项 4 / P0-B",
+    "why": "三处口径不同（raw vs 逐基因 z / all152 vs 242 靶 / 转导+微调 vs 零样本），Δ≥0.65 不可作为卖点句"
+  }
+}

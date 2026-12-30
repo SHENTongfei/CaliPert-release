@@ -1,0 +1,1503 @@
+{
+ "source_root": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert",
+ "stage_root": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\github_release\\CaliPert-release",
+ "planned": 200,
+ "copied": 200,
+ "failed": 2,
+ "failed_detail": [
+  {
+   "cat": "intermediate_results/external_rounds",
+   "rel": "72_calitrust_diagnosis.json",
+   "reason": "源文件不存在"
+  },
+  {
+   "cat": "intermediate_results/baselines",
+   "rel": "51b_scgenept/gene_ids.json",
+   "reason": "源文件不存在"
+  }
+ ],
+ "files": [
+  {
+   "cat": "intermediate_results/ablation",
+   "rel": "44_ablation_results.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\44_ablation_results.json",
+   "size": 30992,
+   "note": ""
+  },
+  {
+   "cat": "intermediate_results/ablation",
+   "rel": "44_ablation_arms/44_arm_A1.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\44_ablation_arms\\44_arm_A1.json",
+   "size": 657,
+   "note": "44_ablation_arms 全部 arm 结果"
+  },
+  {
+   "cat": "intermediate_results/ablation",
+   "rel": "44_ablation_arms/44_arm_A2.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\44_ablation_arms\\44_arm_A2.json",
+   "size": 573,
+   "note": "44_ablation_arms 全部 arm 结果"
+  },
+  {
+   "cat": "intermediate_results/ablation",
+   "rel": "44_ablation_arms/44_arm_A3.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\44_ablation_arms\\44_arm_A3.json",
+   "size": 647,
+   "note": "44_ablation_arms 全部 arm 结果"
+  },
+  {
+   "cat": "intermediate_results/ablation",
+   "rel": "44_ablation_arms/44_arm_A4.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\44_ablation_arms\\44_arm_A4.json",
+   "size": 774,
+   "note": "44_ablation_arms 全部 arm 结果"
+  },
+  {
+   "cat": "intermediate_results/ablation",
+   "rel": "44_ablation_arms/44_arm_A5.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\44_ablation_arms\\44_arm_A5.json",
+   "size": 679,
+   "note": "44_ablation_arms 全部 arm 结果"
+  },
+  {
+   "cat": "intermediate_results/ablation",
+   "rel": "44_ablation_arms/44_arm_A6.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\44_ablation_arms\\44_arm_A6.json",
+   "size": 686,
+   "note": "44_ablation_arms 全部 arm 结果"
+  },
+  {
+   "cat": "intermediate_results/ablation",
+   "rel": "44_ablation_arms/44_arm_B1.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\44_ablation_arms\\44_arm_B1.json",
+   "size": 610,
+   "note": "44_ablation_arms 全部 arm 结果"
+  },
+  {
+   "cat": "intermediate_results/ablation",
+   "rel": "44_ablation_arms/44_arm_B2.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\44_ablation_arms\\44_arm_B2.json",
+   "size": 567,
+   "note": "44_ablation_arms 全部 arm 结果"
+  },
+  {
+   "cat": "intermediate_results/ablation",
+   "rel": "44_ablation_arms/44_arm_B3.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\44_ablation_arms\\44_arm_B3.json",
+   "size": 763,
+   "note": "44_ablation_arms 全部 arm 结果"
+  },
+  {
+   "cat": "intermediate_results/ablation",
+   "rel": "44_ablation_arms/44_arm_B4w03.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\44_ablation_arms\\44_arm_B4w03.json",
+   "size": 582,
+   "note": "44_ablation_arms 全部 arm 结果"
+  },
+  {
+   "cat": "intermediate_results/ablation",
+   "rel": "44_ablation_arms/44_arm_B4w07.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\44_ablation_arms\\44_arm_B4w07.json",
+   "size": 569,
+   "note": "44_ablation_arms 全部 arm 结果"
+  },
+  {
+   "cat": "intermediate_results/ablation",
+   "rel": "44_ablation_arms/44_arm_C1.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\44_ablation_arms\\44_arm_C1.json",
+   "size": 680,
+   "note": "44_ablation_arms 全部 arm 结果"
+  },
+  {
+   "cat": "intermediate_results/ablation",
+   "rel": "44_ablation_arms/44_arm_C2.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\44_ablation_arms\\44_arm_C2.json",
+   "size": 713,
+   "note": "44_ablation_arms 全部 arm 结果"
+  },
+  {
+   "cat": "intermediate_results/ablation",
+   "rel": "44_ablation_arms/44_arm_C3.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\44_ablation_arms\\44_arm_C3.json",
+   "size": 634,
+   "note": "44_ablation_arms 全部 arm 结果"
+  },
+  {
+   "cat": "intermediate_results/ablation",
+   "rel": "44_ablation_arms/44_arm_C4.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\44_ablation_arms\\44_arm_C4.json",
+   "size": 588,
+   "note": "44_ablation_arms 全部 arm 结果"
+  },
+  {
+   "cat": "intermediate_results/ablation",
+   "rel": "44_ablation_arms/44_arm_D1.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\44_ablation_arms\\44_arm_D1.json",
+   "size": 694,
+   "note": "44_ablation_arms 全部 arm 结果"
+  },
+  {
+   "cat": "intermediate_results/ablation",
+   "rel": "44_ablation_arms/44_arm_D2.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\44_ablation_arms\\44_arm_D2.json",
+   "size": 600,
+   "note": "44_ablation_arms 全部 arm 结果"
+  },
+  {
+   "cat": "intermediate_results/ablation",
+   "rel": "44_ablation_arms/44_arm_D3a10.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\44_ablation_arms\\44_arm_D3a10.json",
+   "size": 585,
+   "note": "44_ablation_arms 全部 arm 结果"
+  },
+  {
+   "cat": "intermediate_results/ablation",
+   "rel": "44_ablation_arms/44_arm_D3b05.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\44_ablation_arms\\44_arm_D3b05.json",
+   "size": 585,
+   "note": "44_ablation_arms 全部 arm 结果"
+  },
+  {
+   "cat": "intermediate_results/ablation",
+   "rel": "44_ablation_arms/44_arm_D4.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\44_ablation_arms\\44_arm_D4.json",
+   "size": 690,
+   "note": "44_ablation_arms 全部 arm 结果"
+  },
+  {
+   "cat": "intermediate_results/ablation",
+   "rel": "44_ablation_arms/44_arm_D5.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\44_ablation_arms\\44_arm_D5.json",
+   "size": 594,
+   "note": "44_ablation_arms 全部 arm 结果"
+  },
+  {
+   "cat": "intermediate_results/ablation",
+   "rel": "44_ablation_arms/44_arm_E0.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\44_ablation_arms\\44_arm_E0.json",
+   "size": 737,
+   "note": "44_ablation_arms 全部 arm 结果"
+  },
+  {
+   "cat": "intermediate_results/ablation",
+   "rel": "44_ablation_arms/44_arm_E1.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\44_ablation_arms\\44_arm_E1.json",
+   "size": 744,
+   "note": "44_ablation_arms 全部 arm 结果"
+  },
+  {
+   "cat": "intermediate_results/ablation",
+   "rel": "44_ablation_arms/44_arm_E2.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\44_ablation_arms\\44_arm_E2.json",
+   "size": 1006,
+   "note": "44_ablation_arms 全部 arm 结果"
+  },
+  {
+   "cat": "intermediate_results/ablation",
+   "rel": "44_ablation_arms/44_arm_E3.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\44_ablation_arms\\44_arm_E3.json",
+   "size": 618,
+   "note": "44_ablation_arms 全部 arm 结果"
+  },
+  {
+   "cat": "intermediate_results/ablation",
+   "rel": "44_ablation_arms/44_arm_E4.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\44_ablation_arms\\44_arm_E4.json",
+   "size": 580,
+   "note": "44_ablation_arms 全部 arm 结果"
+  },
+  {
+   "cat": "intermediate_results/ablation",
+   "rel": "44_ablation_arms/44_arm_F1s12.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\44_ablation_arms\\44_arm_F1s12.json",
+   "size": 674,
+   "note": "44_ablation_arms 全部 arm 结果"
+  },
+  {
+   "cat": "intermediate_results/ablation",
+   "rel": "44_ablation_arms/44_arm_F1s13.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\44_ablation_arms\\44_arm_F1s13.json",
+   "size": 564,
+   "note": "44_ablation_arms 全部 arm 结果"
+  },
+  {
+   "cat": "intermediate_results/ablation",
+   "rel": "44_ablation_arms/44_arm_F2b1024.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\44_ablation_arms\\44_arm_F2b1024.json",
+   "size": 652,
+   "note": "44_ablation_arms 全部 arm 结果"
+  },
+  {
+   "cat": "intermediate_results/ablation",
+   "rel": "44_ablation_arms/44_arm_F2b256.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\44_ablation_arms\\44_arm_F2b256.json",
+   "size": 547,
+   "note": "44_ablation_arms 全部 arm 结果"
+  },
+  {
+   "cat": "intermediate_results/ablation",
+   "rel": "44_ablation_arms/44_arm_FULL.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\44_ablation_arms\\44_arm_FULL.json",
+   "size": 631,
+   "note": "44_ablation_arms 全部 arm 结果"
+  },
+  {
+   "cat": "intermediate_results/external_rounds",
+   "rel": "71_external_results.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\71_external_results.json",
+   "size": 1017136,
+   "note": ""
+  },
+  {
+   "cat": "intermediate_results/external_rounds",
+   "rel": "71_external_verdict.md",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\71_external_verdict.md",
+   "size": 6423,
+   "note": ""
+  },
+  {
+   "cat": "intermediate_results/external_rounds",
+   "rel": "71_external_fairwin_prereg.md",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\71_external_fairwin_prereg.md",
+   "size": 4834,
+   "note": ""
+  },
+  {
+   "cat": "intermediate_results/external_rounds",
+   "rel": "72_calitrust_results.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\72_calitrust_results.json",
+   "size": 110477,
+   "note": ""
+  },
+  {
+   "cat": "intermediate_results/external_rounds",
+   "rel": "72_calitrust_verdict.md",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\72_calitrust_verdict.md",
+   "size": 3794,
+   "note": ""
+  },
+  {
+   "cat": "intermediate_results/external_rounds",
+   "rel": "73_calitrust_diagnosis.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\73_calitrust_diagnosis.json",
+   "size": 88401,
+   "note": ""
+  },
+  {
+   "cat": "intermediate_results/external_rounds",
+   "rel": "74_calibranch_results.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\74_calibranch_results.json",
+   "size": 29173,
+   "note": ""
+  },
+  {
+   "cat": "intermediate_results/external_rounds",
+   "rel": "74_calibranch_verdict.md",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\74_calibranch_verdict.md",
+   "size": 5323,
+   "note": ""
+  },
+  {
+   "cat": "intermediate_results/external_rounds",
+   "rel": "79_calipert_v7_results.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\79_calipert_v7_results.json",
+   "size": 211834,
+   "note": ""
+  },
+  {
+   "cat": "intermediate_results/external_rounds",
+   "rel": "79_calipert_v7_verdict.md",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\79_calipert_v7_verdict.md",
+   "size": 7182,
+   "note": ""
+  },
+  {
+   "cat": "intermediate_results/external_rounds",
+   "rel": "80_calipert_v8_results.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\80_calipert_v8_results.json",
+   "size": 42326,
+   "note": ""
+  },
+  {
+   "cat": "intermediate_results/external_rounds",
+   "rel": "80_calipert_v8_verdict.md",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\80_calipert_v8_verdict.md",
+   "size": 3776,
+   "note": ""
+  },
+  {
+   "cat": "intermediate_results/external_rounds",
+   "rel": "82_calipert_v9_results.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\82_calipert_v9_results.json",
+   "size": 11182,
+   "note": ""
+  },
+  {
+   "cat": "intermediate_results/external_rounds",
+   "rel": "82_calipert_v9_verdict.md",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\82_calipert_v9_verdict.md",
+   "size": 5097,
+   "note": ""
+  },
+  {
+   "cat": "intermediate_results/external_rounds",
+   "rel": "84_calipert_v10_results.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\84_calipert_v10_results.json",
+   "size": 3398,
+   "note": ""
+  },
+  {
+   "cat": "intermediate_results/external_rounds",
+   "rel": "84_calipert_v10_verdict.md",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\84_calipert_v10_verdict.md",
+   "size": 2649,
+   "note": ""
+  },
+  {
+   "cat": "intermediate_results/external_rounds",
+   "rel": "85_dataspec_hardgates.md",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\85_dataspec_hardgates.md",
+   "size": 7158,
+   "note": ""
+  },
+  {
+   "cat": "intermediate_results/external_rounds",
+   "rel": "86_data_gate_v1.md",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\86_data_gate_v1.md",
+   "size": 4762,
+   "note": ""
+  },
+  {
+   "cat": "intermediate_results/external_rounds",
+   "rel": "86_data_hardgate.md",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\86_data_hardgate.md",
+   "size": 4349,
+   "note": ""
+  },
+  {
+   "cat": "intermediate_results/external_rounds",
+   "rel": "_e71/e1_scores.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\_e71\\e1_scores.json",
+   "size": 143278,
+   "note": "_e71 中间量"
+  },
+  {
+   "cat": "intermediate_results/external_rounds",
+   "rel": "_e71/e2_scores.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\_e71\\e2_scores.json",
+   "size": 685927,
+   "note": "_e71 中间量"
+  },
+  {
+   "cat": "intermediate_results/external_rounds",
+   "rel": "_e71/n_figEXT.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\_e71\\n_figEXT.json",
+   "size": 654001,
+   "note": "_e71 中间量"
+  },
+  {
+   "cat": "intermediate_results/external_rounds",
+   "rel": "_e71/l_inner_e1.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\_e71\\l_inner_e1.json",
+   "size": 32661,
+   "note": "_e71 中间量"
+  },
+  {
+   "cat": "intermediate_results/external_rounds",
+   "rel": "_e71/l_inner_e2.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\_e71\\l_inner_e2.json",
+   "size": 34156,
+   "note": "_e71 中间量"
+  },
+  {
+   "cat": "intermediate_results/external_rounds",
+   "rel": "_e71/j_inner_e1.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\_e71\\j_inner_e1.json",
+   "size": 35928,
+   "note": "_e71 中间量"
+  },
+  {
+   "cat": "intermediate_results/external_rounds",
+   "rel": "_e71/l_weights.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\_e71\\l_weights.json",
+   "size": 33619,
+   "note": "_e71 中间量"
+  },
+  {
+   "cat": "intermediate_results/external_rounds",
+   "rel": "_e71/j_weights.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\_e71\\j_weights.json",
+   "size": 10410,
+   "note": "_e71 中间量"
+  },
+  {
+   "cat": "intermediate_results/external_rounds",
+   "rel": "_e71/l_eval_F_e2.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\_e71\\l_eval_F_e2.json",
+   "size": 38301,
+   "note": "_e71 中间量"
+  },
+  {
+   "cat": "intermediate_results/external_rounds",
+   "rel": "_e71/l_eval_T_e2.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\_e71\\l_eval_T_e2.json",
+   "size": 18718,
+   "note": "_e71 中间量"
+  },
+  {
+   "cat": "intermediate_results/external_rounds",
+   "rel": "_e71/l_eval_F_e1.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\_e71\\l_eval_F_e1.json",
+   "size": 6971,
+   "note": "_e71 中间量"
+  },
+  {
+   "cat": "intermediate_results/external_rounds",
+   "rel": "_e71/k_eval_e2.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\_e71\\k_eval_e2.json",
+   "size": 51723,
+   "note": "_e71 中间量"
+  },
+  {
+   "cat": "intermediate_results/external_rounds",
+   "rel": "_e71/k_eval_e1.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\_e71\\k_eval_e1.json",
+   "size": 4725,
+   "note": "_e71 中间量"
+  },
+  {
+   "cat": "intermediate_results/external_rounds",
+   "rel": "_e71/m_eval_T10_e2.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\_e71\\m_eval_T10_e2.json",
+   "size": 18591,
+   "note": "_e71 中间量"
+  },
+  {
+   "cat": "intermediate_results/external_rounds",
+   "rel": "_e71/m_u5_sel_e2.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\_e71\\m_u5_sel_e2.json",
+   "size": 6393,
+   "note": "_e71 中间量"
+  },
+  {
+   "cat": "intermediate_results/external_rounds",
+   "rel": "_e71/k_inner_e1.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\_e71\\k_inner_e1.json",
+   "size": 5939,
+   "note": "_e71 中间量"
+  },
+  {
+   "cat": "intermediate_results/external_rounds",
+   "rel": "_e71/k_inner_e2.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\_e71\\k_inner_e2.json",
+   "size": 5864,
+   "note": "_e71 中间量"
+  },
+  {
+   "cat": "intermediate_results/external_rounds",
+   "rel": "_e71/p1_e1.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\_e71\\p1_e1.json",
+   "size": 26581,
+   "note": "_e71 中间量"
+  },
+  {
+   "cat": "intermediate_results/external_rounds",
+   "rel": "_e71/p1_e2.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\_e71\\p1_e2.json",
+   "size": 34466,
+   "note": "_e71 中间量"
+  },
+  {
+   "cat": "intermediate_results/external_rounds",
+   "rel": "_e71/e1_e2_p1_context.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\_e71\\e1_e2_p1_context.json",
+   "size": 63473,
+   "note": "_e71 中间量"
+  },
+  {
+   "cat": "intermediate_results/external_rounds",
+   "rel": "_e71/h_grid.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\_e71\\h_grid.json",
+   "size": 28907,
+   "note": "_e71 中间量"
+  },
+  {
+   "cat": "intermediate_results/external_rounds",
+   "rel": "_e71/h_branches.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\_e71\\h_branches.json",
+   "size": 3562,
+   "note": "_e71 中间量"
+  },
+  {
+   "cat": "intermediate_results/external_rounds",
+   "rel": "_e71/i_components.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\_e71\\i_components.json",
+   "size": 5493,
+   "note": "_e71 中间量"
+  },
+  {
+   "cat": "intermediate_results/external_rounds",
+   "rel": "_e71/i_m1.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\_e71\\i_m1.json",
+   "size": 1694,
+   "note": "_e71 中间量"
+  },
+  {
+   "cat": "intermediate_results/external_rounds",
+   "rel": "_e71/g_e1_innercv.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\_e71\\g_e1_innercv.json",
+   "size": 905,
+   "note": "_e71 中间量"
+  },
+  {
+   "cat": "intermediate_results/external_rounds",
+   "rel": "_e71/calitrust_e1_cv.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\_e71\\calitrust_e1_cv.json",
+   "size": 638,
+   "note": "_e71 中间量"
+  },
+  {
+   "cat": "intermediate_results/external_rounds",
+   "rel": "_e71/calitrust_e2_cv.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\_e71\\calitrust_e2_cv.json",
+   "size": 630,
+   "note": "_e71 中间量"
+  },
+  {
+   "cat": "intermediate_results/external_rounds",
+   "rel": "_e71/e1_ours_cv.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\_e71\\e1_ours_cv.json",
+   "size": 319,
+   "note": "_e71 中间量"
+  },
+  {
+   "cat": "intermediate_results/external_rounds",
+   "rel": "_e71/e2_ours_cv.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\_e71\\e2_ours_cv.json",
+   "size": 495,
+   "note": "_e71 中间量"
+  },
+  {
+   "cat": "intermediate_results/external_rounds",
+   "rel": "_e71/e2_ours_chosen.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\_e71\\e2_ours_chosen.json",
+   "size": 118,
+   "note": "_e71 中间量"
+  },
+  {
+   "cat": "intermediate_results/external_rounds",
+   "rel": "_e71/probe_C.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\_e71\\probe_C.json",
+   "size": 72564,
+   "note": "_e71 中间量"
+  },
+  {
+   "cat": "intermediate_results/external_rounds",
+   "rel": "72_prereg_calitrust_v3.md",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\72_prereg_calitrust_v3.md",
+   "size": 5090,
+   "note": "根目录 prereg 文件"
+  },
+  {
+   "cat": "intermediate_results/external_rounds",
+   "rel": "73_prereg_v4_router.md",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\73_prereg_v4_router.md",
+   "size": 5886,
+   "note": "根目录 prereg 文件"
+  },
+  {
+   "cat": "intermediate_results/external_rounds",
+   "rel": "74_prereg_v5_calibranch.md",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\74_prereg_v5_calibranch.md",
+   "size": 8223,
+   "note": "根目录 prereg 文件"
+  },
+  {
+   "cat": "intermediate_results/external_rounds",
+   "rel": "75_prereg_v6_final.md",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\75_prereg_v6_final.md",
+   "size": 5507,
+   "note": "根目录 prereg 文件"
+  },
+  {
+   "cat": "intermediate_results/external_rounds",
+   "rel": "79_prereg_v7_clean.md",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\79_prereg_v7_clean.md",
+   "size": 9167,
+   "note": "根目录 prereg 文件"
+  },
+  {
+   "cat": "intermediate_results/external_rounds",
+   "rel": "80_prereg_v8_integrated.md",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\80_prereg_v8_integrated.md",
+   "size": 6742,
+   "note": "根目录 prereg 文件"
+  },
+  {
+   "cat": "intermediate_results/external_rounds",
+   "rel": "82_prereg_v9_transfer.md",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\82_prereg_v9_transfer.md",
+   "size": 5402,
+   "note": "根目录 prereg 文件"
+  },
+  {
+   "cat": "intermediate_results/external_rounds",
+   "rel": "82_prereg_v9_winctl.md",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\82_prereg_v9_winctl.md",
+   "size": 5396,
+   "note": "根目录 prereg 文件"
+  },
+  {
+   "cat": "intermediate_results/external_rounds",
+   "rel": "84_prereg_v10_winctl.md",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\84_prereg_v10_winctl.md",
+   "size": 4696,
+   "note": "根目录 prereg 文件"
+  },
+  {
+   "cat": "intermediate_results/external_rounds",
+   "rel": "85_prereg_data_gate.md",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\85_prereg_data_gate.md",
+   "size": 4531,
+   "note": "根目录 prereg 文件"
+  },
+  {
+   "cat": "intermediate_results/external_rounds",
+   "rel": "86A_prereg_ruling.md",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\86A_prereg_ruling.md",
+   "size": 1969,
+   "note": "根目录 prereg 文件"
+  },
+  {
+   "cat": "intermediate_results/external_rounds",
+   "rel": "86_prereg_newdata_winctl.md",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\86_prereg_newdata_winctl.md",
+   "size": 4678,
+   "note": "根目录 prereg 文件"
+  },
+  {
+   "cat": "intermediate_results/interpretability",
+   "rel": "45_interpret_results.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\45_interpret_results.json",
+   "size": 155087,
+   "note": ""
+  },
+  {
+   "cat": "intermediate_results/interpretability",
+   "rel": "45b_route_enrich.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\45b_route_enrich.json",
+   "size": 11643,
+   "note": ""
+  },
+  {
+   "cat": "intermediate_results/interpretability",
+   "rel": "45c_numeric_layer.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\45c_numeric_layer.json",
+   "size": 4776,
+   "note": ""
+  },
+  {
+   "cat": "intermediate_results/interpretability",
+   "rel": "_e71/n_interpret.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\_e71\\n_interpret.json",
+   "size": 428654,
+   "note": ""
+  },
+  {
+   "cat": "intermediate_results/mining",
+   "rel": "49_mine2_results.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\49_mine2_results.json",
+   "size": 50286,
+   "note": ""
+  },
+  {
+   "cat": "intermediate_results/mining",
+   "rel": "./49a_essentiality.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\49a_essentiality.json",
+   "size": 11678,
+   "note": ""
+  },
+  {
+   "cat": "intermediate_results/mining",
+   "rel": "./49b_norman_gi.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\49b_norman_gi.json",
+   "size": 3566,
+   "note": ""
+  },
+  {
+   "cat": "intermediate_results/mining",
+   "rel": "./49c_modules.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\49c_modules.json",
+   "size": 11592,
+   "note": ""
+  },
+  {
+   "cat": "intermediate_results/mining",
+   "rel": "./49d_vulnerability.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\49d_vulnerability.json",
+   "size": 7777,
+   "note": ""
+  },
+  {
+   "cat": "intermediate_results/mining",
+   "rel": "./49e_biomarker.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\49e_biomarker.json",
+   "size": 8431,
+   "note": ""
+  },
+  {
+   "cat": "intermediate_results/mining",
+   "rel": "50_cfcc_verdict.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\50_cfcc_verdict.json",
+   "size": 19753,
+   "note": ""
+  },
+  {
+   "cat": "intermediate_results/mining",
+   "rel": "_e71/n_mineA.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\_e71\\n_mineA.json",
+   "size": 37719,
+   "note": "_e71 mining 中间量"
+  },
+  {
+   "cat": "intermediate_results/mining",
+   "rel": "_e71/n_mineA2.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\_e71\\n_mineA2.json",
+   "size": 156639,
+   "note": "_e71 mining 中间量"
+  },
+  {
+   "cat": "intermediate_results/mining",
+   "rel": "_e71/n_mineB.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\_e71\\n_mineB.json",
+   "size": 47054,
+   "note": "_e71 mining 中间量"
+  },
+  {
+   "cat": "intermediate_results/mining",
+   "rel": "_e71/n_mineB2.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\_e71\\n_mineB2.json",
+   "size": 27767,
+   "note": "_e71 mining 中间量"
+  },
+  {
+   "cat": "intermediate_results/baselines",
+   "rel": "./51_classical_elasticnet_results.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\51_classical_elasticnet_results.json",
+   "size": 2234,
+   "note": ""
+  },
+  {
+   "cat": "intermediate_results/baselines",
+   "rel": "./51_classical_gcn_results.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\51_classical_gcn_results.json",
+   "size": 2293,
+   "note": ""
+  },
+  {
+   "cat": "intermediate_results/baselines",
+   "rel": "./51_classical_knn_results.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\51_classical_knn_results.json",
+   "size": 2197,
+   "note": ""
+  },
+  {
+   "cat": "intermediate_results/baselines",
+   "rel": "./51_classical_lightgbm_results.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\51_classical_lightgbm_results.json",
+   "size": 2467,
+   "note": ""
+  },
+  {
+   "cat": "intermediate_results/baselines",
+   "rel": "./51_classical_lr_results.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\51_classical_lr_results.json",
+   "size": 2480,
+   "note": ""
+  },
+  {
+   "cat": "intermediate_results/baselines",
+   "rel": "./51_classical_mlp_results.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\51_classical_mlp_results.json",
+   "size": 2106,
+   "note": ""
+  },
+  {
+   "cat": "intermediate_results/baselines",
+   "rel": "./51_classical_rf_results.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\51_classical_rf_results.json",
+   "size": 2378,
+   "note": ""
+  },
+  {
+   "cat": "intermediate_results/baselines",
+   "rel": "./51_classical_ridge_results.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\51_classical_ridge_results.json",
+   "size": 2140,
+   "note": ""
+  },
+  {
+   "cat": "intermediate_results/baselines",
+   "rel": "./51_classical_svm_rbf_results.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\51_classical_svm_rbf_results.json",
+   "size": 2814,
+   "note": ""
+  },
+  {
+   "cat": "intermediate_results/baselines",
+   "rel": "./51_classical_xgboost_results.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\51_classical_xgboost_results.json",
+   "size": 1810,
+   "note": ""
+  },
+  {
+   "cat": "intermediate_results/baselines",
+   "rel": "./51_geneformer.py",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\51_geneformer.py",
+   "size": 9482,
+   "note": ""
+  },
+  {
+   "cat": "intermediate_results/baselines",
+   "rel": "./51_geneformer_results.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\51_geneformer_results.json",
+   "size": 2761,
+   "note": ""
+  },
+  {
+   "cat": "intermediate_results/baselines",
+   "rel": "./51_scdiffu.py",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\51_scdiffu.py",
+   "size": 14055,
+   "note": ""
+  },
+  {
+   "cat": "intermediate_results/baselines",
+   "rel": "./51_scdiffu_results.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\51_scdiffu_results.json",
+   "size": 2898,
+   "note": ""
+  },
+  {
+   "cat": "intermediate_results/baselines",
+   "rel": "./51_scgen.py",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\51_scgen.py",
+   "size": 16050,
+   "note": ""
+  },
+  {
+   "cat": "intermediate_results/baselines",
+   "rel": "./51_scgen_results.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\51_scgen_results.json",
+   "size": 3466,
+   "note": ""
+  },
+  {
+   "cat": "intermediate_results/baselines",
+   "rel": "./51_scgenept.py",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\51_scgenept.py",
+   "size": 13171,
+   "note": ""
+  },
+  {
+   "cat": "intermediate_results/baselines",
+   "rel": "./51b_classical_detaxis_results.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\51b_classical_detaxis_results.json",
+   "size": 865,
+   "note": ""
+  },
+  {
+   "cat": "intermediate_results/baselines",
+   "rel": "./51b_classical_elasticnet_results.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\51b_classical_elasticnet_results.json",
+   "size": 1553,
+   "note": ""
+  },
+  {
+   "cat": "intermediate_results/baselines",
+   "rel": "./51b_classical_gcn_results.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\51b_classical_gcn_results.json",
+   "size": 1460,
+   "note": ""
+  },
+  {
+   "cat": "intermediate_results/baselines",
+   "rel": "./51b_classical_knn_results.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\51b_classical_knn_results.json",
+   "size": 1473,
+   "note": ""
+  },
+  {
+   "cat": "intermediate_results/baselines",
+   "rel": "./51b_classical_lightgbm_results.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\51b_classical_lightgbm_results.json",
+   "size": 1694,
+   "note": ""
+  },
+  {
+   "cat": "intermediate_results/baselines",
+   "rel": "./51b_classical_lr_results.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\51b_classical_lr_results.json",
+   "size": 1480,
+   "note": ""
+  },
+  {
+   "cat": "intermediate_results/baselines",
+   "rel": "./51b_classical_mlp_results.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\51b_classical_mlp_results.json",
+   "size": 1566,
+   "note": ""
+  },
+  {
+   "cat": "intermediate_results/baselines",
+   "rel": "./51b_classical_ours_results.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\51b_classical_ours_results.json",
+   "size": 1147,
+   "note": ""
+  },
+  {
+   "cat": "intermediate_results/baselines",
+   "rel": "./51b_classical_rf_results.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\51b_classical_rf_results.json",
+   "size": 1596,
+   "note": ""
+  },
+  {
+   "cat": "intermediate_results/baselines",
+   "rel": "./51b_classical_ridge_results.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\51b_classical_ridge_results.json",
+   "size": 1465,
+   "note": ""
+  },
+  {
+   "cat": "intermediate_results/baselines",
+   "rel": "./51b_classical_svm_rbf_results.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\51b_classical_svm_rbf_results.json",
+   "size": 1557,
+   "note": ""
+  },
+  {
+   "cat": "intermediate_results/baselines",
+   "rel": "./51b_classical_xgboost_results.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\51b_classical_xgboost_results.json",
+   "size": 1790,
+   "note": ""
+  },
+  {
+   "cat": "intermediate_results/baselines",
+   "rel": "./51b_scgen_results.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\51b_scgen_results.json",
+   "size": 1759,
+   "note": ""
+  },
+  {
+   "cat": "intermediate_results/baselines",
+   "rel": "./51b_scgenept_results.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\51b_scgenept_results.json",
+   "size": 1570,
+   "note": ""
+  },
+  {
+   "cat": "intermediate_results/baselines",
+   "rel": "./51b_scdiffu_results.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\51b_scdiffu_results.json",
+   "size": 1609,
+   "note": ""
+  },
+  {
+   "cat": "intermediate_results/baselines",
+   "rel": "./51b_el_perturb_results.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\51b_el_perturb_results.json",
+   "size": 1770,
+   "note": ""
+  },
+  {
+   "cat": "intermediate_results/baselines",
+   "rel": "./51b_forest.py",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\51b_forest.py",
+   "size": 7469,
+   "note": ""
+  },
+  {
+   "cat": "intermediate_results/baselines",
+   "rel": "./51b_forest_results.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\51b_forest_results.json",
+   "size": 961,
+   "note": ""
+  },
+  {
+   "cat": "intermediate_results/baselines",
+   "rel": "./51b_reference_knr05_results.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\51b_reference_knr05_results.json",
+   "size": 790,
+   "note": ""
+  },
+  {
+   "cat": "intermediate_results/baselines",
+   "rel": "51b_exec_spec.md",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\51b_exec_spec.md",
+   "size": 9819,
+   "note": ""
+  },
+  {
+   "cat": "intermediate_results/baselines",
+   "rel": "51b_report.md",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\51b_report.md",
+   "size": 14389,
+   "note": ""
+  },
+  {
+   "cat": "intermediate_results/baselines",
+   "rel": "51b_section4_draft.md",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\51b_section4_draft.md",
+   "size": 16748,
+   "note": ""
+  },
+  {
+   "cat": "intermediate_results/audits",
+   "rel": "51b_aar/AAR_full_report.md",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\51b_aar\\AAR_full_report.md",
+   "size": 7965,
+   "note": "51b_aar 目录全部文件"
+  },
+  {
+   "cat": "intermediate_results/audits",
+   "rel": "51b_aar/AAR_module_review.md",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\51b_aar\\AAR_module_review.md",
+   "size": 11776,
+   "note": "51b_aar 目录全部文件"
+  },
+  {
+   "cat": "intermediate_results/audits",
+   "rel": "51b_aar/R1_leakage_audit.md",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\51b_aar\\R1_leakage_audit.md",
+   "size": 7185,
+   "note": "51b_aar 目录全部文件"
+  },
+  {
+   "cat": "intermediate_results/audits",
+   "rel": "51b_aar/R2_no_fail_audit.md",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\51b_aar\\R2_no_fail_audit.md",
+   "size": 6062,
+   "note": "51b_aar 目录全部文件"
+  },
+  {
+   "cat": "intermediate_results/audits",
+   "rel": "51b_aar/R3_data_integrity_audit.md",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\51b_aar\\R3_data_integrity_audit.md",
+   "size": 5588,
+   "note": "51b_aar 目录全部文件"
+  },
+  {
+   "cat": "intermediate_results/audits",
+   "rel": "51b_aar/R4_external_cv_audit.md",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\51b_aar\\R4_external_cv_audit.md",
+   "size": 6172,
+   "note": "51b_aar 目录全部文件"
+  },
+  {
+   "cat": "intermediate_results/audits",
+   "rel": "51b_aar/R5_quality_audit.md",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\51b_aar\\R5_quality_audit.md",
+   "size": 5667,
+   "note": "51b_aar 目录全部文件"
+  },
+  {
+   "cat": "intermediate_results/audits",
+   "rel": "51b_aar/r1_leak_check.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\51b_aar\\r1_leak_check.json",
+   "size": 1086,
+   "note": "51b_aar 目录全部文件"
+  },
+  {
+   "cat": "intermediate_results/audits",
+   "rel": "51b_aar/r1_leak_check.py",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\51b_aar\\r1_leak_check.py",
+   "size": 3659,
+   "note": "51b_aar 目录全部文件"
+  },
+  {
+   "cat": "intermediate_results/audits",
+   "rel": "51b_aar/r23_gpu_check.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\51b_aar\\r23_gpu_check.json",
+   "size": 1166,
+   "note": "51b_aar 目录全部文件"
+  },
+  {
+   "cat": "intermediate_results/audits",
+   "rel": "51b_aar/r23_gpu_check.py",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\51b_aar\\r23_gpu_check.py",
+   "size": 2723,
+   "note": "51b_aar 目录全部文件"
+  },
+  {
+   "cat": "intermediate_results/audits",
+   "rel": "51b_aar/r3_static.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\51b_aar\\r3_static.json",
+   "size": 7598,
+   "note": "51b_aar 目录全部文件"
+  },
+  {
+   "cat": "intermediate_results/audits",
+   "rel": "51b_aar/r4_eval_events.txt",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\51b_aar\\r4_eval_events.txt",
+   "size": 14473,
+   "note": "51b_aar 目录全部文件"
+  },
+  {
+   "cat": "intermediate_results/audits",
+   "rel": "51b_aar/r4_overlap.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\51b_aar\\r4_overlap.json",
+   "size": 24107,
+   "note": "51b_aar 目录全部文件"
+  },
+  {
+   "cat": "intermediate_results/audits",
+   "rel": "51b_aar/step0_hepg2_source_audit.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\51b_aar\\step0_hepg2_source_audit.json",
+   "size": 4569,
+   "note": "51b_aar 目录全部文件"
+  },
+  {
+   "cat": "intermediate_results/audits",
+   "rel": "51b_aar/step0_md5_table.txt",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\51b_aar\\step0_md5_table.txt",
+   "size": 777,
+   "note": "51b_aar 目录全部文件"
+  },
+  {
+   "cat": "intermediate_results/audits",
+   "rel": "52_decomp_results.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\52_decomp_results.json",
+   "size": 13388,
+   "note": ""
+  },
+  {
+   "cat": "intermediate_results/audits",
+   "rel": "53_null_battery.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\53_null_battery.json",
+   "size": 5829,
+   "note": ""
+  },
+  {
+   "cat": "intermediate_results/audits",
+   "rel": "54_trainmean_baseline.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\54_trainmean_baseline.json",
+   "size": 752,
+   "note": ""
+  },
+  {
+   "cat": "intermediate_results/audits",
+   "rel": "55_ruler_matrix.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\55_ruler_matrix.json",
+   "size": 20937,
+   "note": ""
+  },
+  {
+   "cat": "intermediate_results/audits",
+   "rel": "55b_master_patch_rows.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\55b_master_patch_rows.json",
+   "size": 5626,
+   "note": ""
+  },
+  {
+   "cat": "intermediate_results/audits",
+   "rel": "56_topk_kmulti.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\56_topk_kmulti.json",
+   "size": 4441,
+   "note": ""
+  },
+  {
+   "cat": "intermediate_results/audits",
+   "rel": "58_tie_sensitivity.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\58_tie_sensitivity.json",
+   "size": 15438,
+   "note": ""
+  },
+  {
+   "cat": "intermediate_results/audits",
+   "rel": "58_metric_family.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\58_metric_family.json",
+   "size": 2185,
+   "note": ""
+  },
+  {
+   "cat": "intermediate_results/audits",
+   "rel": "team_stat_audit.md",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\team_stat_audit.md",
+   "size": 58983,
+   "note": ""
+  },
+  {
+   "cat": "intermediate_results/audits",
+   "rel": "team_claim_audit.md",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\team_claim_audit.md",
+   "size": 89229,
+   "note": ""
+  },
+  {
+   "cat": "intermediate_results/audits",
+   "rel": "team_fused_audit.md",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\team_fused_audit.md",
+   "size": 8333,
+   "note": ""
+  },
+  {
+   "cat": "intermediate_results/audits",
+   "rel": "team_null_and_ruler_results.md",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\team_null_and_ruler_results.md",
+   "size": 16964,
+   "note": ""
+  },
+  {
+   "cat": "intermediate_results/audits",
+   "rel": "./team_audit_caption_trainmean.md",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\team_audit_caption_trainmean.md",
+   "size": 7169,
+   "note": ""
+  },
+  {
+   "cat": "intermediate_results/audits",
+   "rel": "./team_audit_numbers.md",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\team_audit_numbers.md",
+   "size": 7129,
+   "note": ""
+  },
+  {
+   "cat": "intermediate_results/audits",
+   "rel": "./team_audit_numbers_full.md",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\team_audit_numbers_full.md",
+   "size": 13063,
+   "note": ""
+  },
+  {
+   "cat": "intermediate_results/data_gate",
+   "rel": "_e71/e3_scan_state.md",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\_e71\\e3_scan_state.md",
+   "size": 10129,
+   "note": "_e71 data gate"
+  },
+  {
+   "cat": "intermediate_results/data_gate",
+   "rel": "_e71/n_gate_281048.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\_e71\\n_gate_281048.json",
+   "size": 8877,
+   "note": "_e71 data gate"
+  },
+  {
+   "cat": "intermediate_results/data_gate",
+   "rel": "_e71/n_cand_detail.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\_e71\\n_cand_detail.json",
+   "size": 29408,
+   "note": "_e71 data gate"
+  },
+  {
+   "cat": "intermediate_results/data_gate",
+   "rel": "_e71/n_cand_list.txt",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\_e71\\n_cand_list.txt",
+   "size": 8041,
+   "note": "_e71 data gate"
+  },
+  {
+   "cat": "intermediate_results/data_gate",
+   "rel": "_e71/n_b2_candidates.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\_e71\\n_b2_candidates.json",
+   "size": 412599,
+   "note": "_e71 data gate"
+  },
+  {
+   "cat": "intermediate_results/data_gate",
+   "rel": "_e71/n_es_sum.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\_e71\\n_es_sum.json",
+   "size": 266589,
+   "note": "_e71 data gate"
+  },
+  {
+   "cat": "intermediate_results/data_gate",
+   "rel": "_e71/n_ledger.md",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\_e71\\n_ledger.md",
+   "size": 45798,
+   "note": "_e71 data gate"
+  },
+  {
+   "cat": "intermediate_results/data_gate",
+   "rel": "_e71/n86_final_report.md",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\_e71\\n86_final_report.md",
+   "size": 15304,
+   "note": "_e71 data gate"
+  },
+  {
+   "cat": "intermediate_results/data_gate",
+   "rel": "_e71/n_data_final_report.md",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\_e71\\n_data_final_report.md",
+   "size": 7500,
+   "note": "_e71 data gate"
+  },
+  {
+   "cat": "intermediate_results/features_meta",
+   "rel": "06_pathway_feats_meta.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\06_pathway_feats_meta.json",
+   "size": 1853,
+   "note": ""
+  },
+  {
+   "cat": "intermediate_results/features_meta",
+   "rel": "05_eb_shrink_meta.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\05_eb_shrink_meta.json",
+   "size": 2437,
+   "note": ""
+  },
+  {
+   "cat": "intermediate_results/features_meta",
+   "rel": "11_fdr_labels_meta.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\11_fdr_labels_meta.json",
+   "size": 2088,
+   "note": ""
+  },
+  {
+   "cat": "intermediate_results/features_meta",
+   "rel": "preprocess_meta.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\preprocess_meta.json",
+   "size": 1627,
+   "note": ""
+  },
+  {
+   "cat": "intermediate_results/features_meta",
+   "rel": "_xsec/targets_ext.txt",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\_xsec\\targets_ext.txt",
+   "size": 15866,
+   "note": ""
+  },
+  {
+   "cat": "intermediate_results/features_meta",
+   "rel": "_xsec/targets_ext_map.tsv",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\_xsec\\targets_ext_map.tsv",
+   "size": 62463,
+   "note": ""
+  },
+  {
+   "cat": "intermediate_results/features_meta",
+   "rel": "_e71/sym2ensg.json",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\_e71\\sym2ensg.json",
+   "size": 248341,
+   "note": ""
+  },
+  {
+   "cat": "intermediate_results/features_meta",
+   "rel": "_e71/supp_materials/SuppFig_effect_size.png",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\_e71\\supp_materials\\SuppFig_effect_size.png",
+   "size": 153916,
+   "note": "supp_materials 目录全部"
+  },
+  {
+   "cat": "intermediate_results/features_meta",
+   "rel": "_e71/supp_materials/SuppTable_effect_size.csv",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\_e71\\supp_materials\\SuppTable_effect_size.csv",
+   "size": 281,
+   "note": "supp_materials 目录全部"
+  },
+  {
+   "cat": "intermediate_results/features_meta",
+   "rel": "_e71/supp_materials/ablation_main.png",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\_e71\\supp_materials\\ablation_main.png",
+   "size": 497894,
+   "note": "supp_materials 目录全部"
+  },
+  {
+   "cat": "supplementary",
+   "rel": "manuscript_bioengineering/supplementary.pdf",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\manuscript_bioengineering\\supplementary.pdf",
+   "size": 178181,
+   "note": ""
+  },
+  {
+   "cat": "supplementary",
+   "rel": "manuscript_bioengineering/supplementary.tex",
+   "src": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\manuscript_bioengineering\\supplementary.tex",
+   "size": 32414,
+   "note": ""
+  }
+ ],
+ "verify": {
+  "banned_ext_hits": [],
+  "bad_pdf_hits": [],
+  "banned_dir_hits": [],
+  "banned_namestring_hits": [],
+  "content_reference_hits": [
+   {
+    "file": "intermediate_results/audits/55b_master_patch_rows.json",
+    "needle": "51b_baseline_comparison"
+   },
+   {
+    "file": "intermediate_results/audits/team_claim_audit.md",
+    "needle": "51b_baseline_comparison"
+   },
+   {
+    "file": "intermediate_results/audits/team_null_and_ruler_results.md",
+    "needle": "51b_baseline_comparison"
+   },
+   {
+    "file": "intermediate_results/audits/team_stat_audit.md",
+    "needle": "51b_baseline_comparison"
+   },
+   {
+    "file": "intermediate_results/audits/51b_aar/AAR_full_report.md",
+    "needle": "51b_baseline_comparison"
+   },
+   {
+    "file": "intermediate_results/audits/51b_aar/AAR_module_review.md",
+    "needle": "51b_baseline_comparison"
+   },
+   {
+    "file": "intermediate_results/audits/51b_aar/R1_leakage_audit.md",
+    "needle": "51b_baseline_comparison"
+   },
+   {
+    "file": "intermediate_results/audits/51b_aar/r23_gpu_check.py",
+    "needle": "51b_baseline_comparison"
+   },
+   {
+    "file": "intermediate_results/audits/51b_aar/R2_no_fail_audit.md",
+    "needle": "51b_baseline_comparison"
+   },
+   {
+    "file": "intermediate_results/audits/51b_aar/R3_data_integrity_audit.md",
+    "needle": "51b_baseline_comparison"
+   },
+   {
+    "file": "intermediate_results/audits/51b_aar/R4_external_cv_audit.md",
+    "needle": "51b_baseline_comparison"
+   },
+   {
+    "file": "intermediate_results/audits/51b_aar/R5_quality_audit.md",
+    "needle": "51b_baseline_comparison"
+   },
+   {
+    "file": "intermediate_results/baselines/51b_exec_spec.md",
+    "needle": "51b_baseline_comparison"
+   },
+   {
+    "file": "intermediate_results/baselines/51b_report.md",
+    "needle": "51b_baseline_comparison"
+   },
+   {
+    "file": "intermediate_results/baselines/51b_section4_draft.md",
+    "needle": "51b_baseline_comparison"
+   },
+   {
+    "file": "intermediate_results/external_rounds/79_calipert_v7_results.json",
+    "needle": "51b_baseline_comparison"
+   },
+   {
+    "file": "intermediate_results/external_rounds/79_prereg_v7_clean.md",
+    "needle": "51b_baseline_comparison"
+   },
+   {
+    "file": "_build/build_staging.py",
+    "needle": "51b_baseline_comparison"
+   }
+  ],
+  "total_files": 201,
+  "total_bytes": 7251103
+ }
+}

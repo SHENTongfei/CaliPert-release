@@ -1,0 +1,65 @@
+{
+  "tool": "classical_rf",
+  "mode": "51b_unified_rescore",
+  "protocol": "44b RAW 官方尺子（51b_unified.official_metrics，黄金测试 PASS）",
+  "k562_5fold": {
+    "per_fold": {
+      "0": {
+        "flat": 0.3047,
+        "sig500": 0.5137,
+        "topk": 0.2298
+      },
+      "1": {
+        "flat": 0.3119,
+        "sig500": 0.5242,
+        "topk": 0.231
+      },
+      "2": {
+        "flat": 0.2787,
+        "sig500": 0.491,
+        "topk": 0.2083
+      },
+      "3": {
+        "flat": 0.2789,
+        "sig500": 0.4922,
+        "topk": 0.215
+      },
+      "4": {
+        "flat": 0.2439,
+        "sig500": 0.4422,
+        "topk": 0.1884
+      }
+    },
+    "mean": {
+      "flat": 0.2836,
+      "sig500": 0.4927,
+      "topk": 0.2145
+    }
+  },
+  "anchors_cited": {
+    "flat": 0.3772,
+    "sig500": 0.6266,
+    "topk": 0.2832,
+    "det": 0.852
+  },
+  "external": {
+    "frangieh_zs": {
+      "flat": 0.0126,
+      "optional_external": true,
+      "n_common_genes": 8331
+    },
+    "rpe1_zs": {
+      "flat": -0.012,
+      "optional_external": true
+    },
+    "note": "旧 35c/44c z 对齐协议数字（内部数字已弃用，替换为 51b RAW 官方尺子）"
+  },
+  "meta": {
+    "recipe": "RandomForest 32 树多输出 sqrt（v4 口径；500 树会话不可行偏差留痕）",
+    "device": "CPU（例外 #1）",
+    "wall_s": 5982.1
+  },
+  "cpu_exception": "sklearn RandomForest 无 GPU 后端（cuML 仅 WSL）→ 32 树多输出 CPU 留痕例外",
+  "subset_flag": null,
+  "generated": "2026-11-25 06:14:51"
+}

@@ -1,0 +1,46 @@
+{
+  "seed": 11,
+  "n_boot": 2000,
+  "device": "cuda",
+  "generated": "2026-11-25 12:29:48",
+  "ci_note": "fold bootstrap B=2000 on 5 per-fold det AUC (2.5/97.5 percentile of resampled means)",
+  "ridge_det_reg": {
+    "per_fold_auc": [
+      0.7537,
+      0.7584,
+      0.7526,
+      0.7607,
+      0.7371
+    ],
+    "mean_auc": 0.7525,
+    "ci95": [
+      0.7444,
+      0.7586
+    ]
+  },
+  "knn_det_vote": {
+    "per_fold_auc": [
+      0.6247,
+      0.6591,
+      0.6247,
+      0.6368,
+      0.6133
+    ],
+    "mean_auc": 0.6317,
+    "ci95": [
+      0.6201,
+      0.6455
+    ]
+  },
+  "ours_det_head": {
+    "auc": 0.852,
+    "ci95": null,
+    "note": "44b 官方锚点（cell 级 det 头）；主表无 per-fold AUC 明细 → 只画点（锚点值）"
+  },
+  "spotcheck_vs_detaxis": {
+    "ridge_match": true,
+    "knn_match": true
+  },
+  "delta_ours_minus_ridge_det": 0.0995,
+  "delta_ours_minus_knn_det": 0.2203
+}

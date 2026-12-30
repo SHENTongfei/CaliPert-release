@@ -1,0 +1,65 @@
+{
+  "source": {
+    "c5": "D:/CaliPert/data/msigdb/c5.go.v2024.1.Hs.symbols.gmt",
+    "hallmark": "D:/CaliPert/data/msigdb/h.all.v2024.1.Hs.symbols.gmt",
+    "url": "data.broadinstitute.org/gsea-msigdb release 2024.1.Hs (direct, primary source OK)"
+  },
+  "universe": {
+    "n_genes": 8563,
+    "mapped_to_symbol": 8563,
+    "unmapped": 0,
+    "dup_symbols_collapsed": 2,
+    "ensg_source": "replogle bulk h5ad var['gene_name'] (canonical, same source/order as 01)"
+  },
+  "pathways": {
+    "total_loaded": 10504,
+    "kept": 4602,
+    "size_filter": [
+      10,
+      500
+    ],
+    "from_c5": 4553,
+    "from_hallmark": 49
+  },
+  "hits": {
+    "definition": "top-300 by |dY|/ctrl_std per row (effect-size rank; fixed set size)",
+    "v1_degenerate_lesson": "significance threshold unusable: |dY|*sqrt(n)/ctrl_std>4 still covers 74% of entries (median n=116, dY-dominated) -> ORA sets ~all genes, binomial z ceiling-compressed (v1 max-z/row q50 0.921); v1 output deleted, replaced by this top-k version",
+    "n_hits_quantiles": [
+      300.0,
+      300.0,
+      300.0
+    ],
+    "rows_zero_hits": 0
+  },
+  "score": "binomial over-representation z; positive=enriched; rows with 0 hits set to 0",
+  "score_quantiles": {
+    "q01": -1.6714,
+    "q50": -0.2331,
+    "q99": 3.9208
+  },
+  "max_z_per_row_quantiles": [
+    4.479,
+    7.152,
+    27.248
+  ],
+  "gpu": {
+    "device": "NVIDIA GeForce RTX 5080 Laptop GPU",
+    "samples": [
+      {
+        "tag": "before",
+        "raw": "4 %, 3050 MiB"
+      },
+      {
+        "tag": "after_compute",
+        "raw": "4 %, 3929 MiB"
+      }
+    ],
+    "batcher_trajectory": {
+      "initial": 1024,
+      "max": 2273,
+      "final": 2273
+    }
+  },
+  "alignment": "rows aligned 1:1 with train_tensors (gene_of saved verbatim)",
+  "wall_s": 41.2
+}

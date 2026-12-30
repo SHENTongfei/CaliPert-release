@@ -1,0 +1,317 @@
+{
+ "per_fold": {
+  "0": {
+   "CaliCore": {
+    "flat": 0.4047,
+    "sig500": 0.6486,
+    "topk": 0.2968
+   },
+   "CaliKernel": {
+    "flat": 0.4085,
+    "sig500": 0.6524,
+    "topk": 0.2995
+   },
+   "CaliRidge": {
+    "flat": 0.3611,
+    "sig500": 0.609,
+    "topk": 0.2877
+   },
+   "CaliMemory": {
+    "flat": 0.3737,
+    "sig500": 0.615,
+    "topk": 0.279
+   },
+   "CaliForest": {
+    "flat": 0.3047,
+    "sig500": 0.511,
+    "topk": 0.2298
+   },
+   "CaliLinear": {
+    "flat": 0.1734,
+    "sig500": 0.3815,
+    "topk": 0.1718
+   },
+   "CaliElastic": {
+    "flat": 0.2235,
+    "sig500": 0.4592,
+    "topk": 0.2
+   },
+   "CaliBoost": {
+    "flat": 0.2075,
+    "sig500": 0.3443,
+    "topk": 0.1551
+   },
+   "M0_7branch": {
+    "flat": 0.362,
+    "sig500": 0.6196,
+    "topk": 0.2822
+   },
+   "M0_8branch": {
+    "flat": 0.3637,
+    "sig500": 0.619,
+    "topk": 0.2819
+   }
+  },
+  "1": {
+   "CaliCore": {
+    "flat": 0.4111,
+    "sig500": 0.6684,
+    "topk": 0.3094
+   },
+   "CaliKernel": {
+    "flat": 0.4158,
+    "sig500": 0.677,
+    "topk": 0.3096
+   },
+   "CaliRidge": {
+    "flat": 0.367,
+    "sig500": 0.632,
+    "topk": 0.2977
+   },
+   "CaliMemory": {
+    "flat": 0.3913,
+    "sig500": 0.6493,
+    "topk": 0.2937
+   },
+   "CaliForest": {
+    "flat": 0.3119,
+    "sig500": 0.5245,
+    "topk": 0.231
+   },
+   "CaliLinear": {
+    "flat": 0.1705,
+    "sig500": 0.3839,
+    "topk": 0.1714
+   },
+   "CaliElastic": {
+    "flat": 0.2276,
+    "sig500": 0.4663,
+    "topk": 0.2013
+   },
+   "CaliBoost": {
+    "flat": 0.2102,
+    "sig500": 0.3495,
+    "topk": 0.1545
+   },
+   "M0_7branch": {
+    "flat": 0.3703,
+    "sig500": 0.6447,
+    "topk": 0.2914
+   },
+   "M0_8branch": {
+    "flat": 0.3717,
+    "sig500": 0.643,
+    "topk": 0.2907
+   }
+  },
+  "2": {
+   "CaliCore": {
+    "flat": 0.3761,
+    "sig500": 0.6331,
+    "topk": 0.2804
+   },
+   "CaliKernel": {
+    "flat": 0.378,
+    "sig500": 0.6325,
+    "topk": 0.2786
+   },
+   "CaliRidge": {
+    "flat": 0.3312,
+    "sig500": 0.5884,
+    "topk": 0.2678
+   },
+   "CaliMemory": {
+    "flat": 0.3467,
+    "sig500": 0.5946,
+    "topk": 0.2585
+   },
+   "CaliForest": {
+    "flat": 0.2787,
+    "sig500": 0.4915,
+    "topk": 0.2083
+   },
+   "CaliLinear": {
+    "flat": 0.1487,
+    "sig500": 0.3425,
+    "topk": 0.1545
+   },
+   "CaliElastic": {
+    "flat": 0.2196,
+    "sig500": 0.4475,
+    "topk": 0.1889
+   },
+   "CaliBoost": {
+    "flat": 0.2031,
+    "sig500": 0.3447,
+    "topk": 0.1525
+   },
+   "M0_7branch": {
+    "flat": 0.3329,
+    "sig500": 0.6005,
+    "topk": 0.2613
+   },
+   "M0_8branch": {
+    "flat": 0.3351,
+    "sig500": 0.6004,
+    "topk": 0.2612
+   }
+  },
+  "3": {
+   "CaliCore": {
+    "flat": 0.3735,
+    "sig500": 0.6235,
+    "topk": 0.2838
+   },
+   "CaliKernel": {
+    "flat": 0.3799,
+    "sig500": 0.6349,
+    "topk": 0.2852
+   },
+   "CaliRidge": {
+    "flat": 0.332,
+    "sig500": 0.5883,
+    "topk": 0.2744
+   },
+   "CaliMemory": {
+    "flat": 0.3407,
+    "sig500": 0.586,
+    "topk": 0.262
+   },
+   "CaliForest": {
+    "flat": 0.2789,
+    "sig500": 0.4905,
+    "topk": 0.215
+   },
+   "CaliLinear": {
+    "flat": 0.1551,
+    "sig500": 0.3539,
+    "topk": 0.1613
+   },
+   "CaliElastic": {
+    "flat": 0.2179,
+    "sig500": 0.4316,
+    "topk": 0.1887
+   },
+   "CaliBoost": {
+    "flat": 0.2021,
+    "sig500": 0.3367,
+    "topk": 0.1539
+   },
+   "M0_7branch": {
+    "flat": 0.3338,
+    "sig500": 0.5979,
+    "topk": 0.2677
+   },
+   "M0_8branch": {
+    "flat": 0.3359,
+    "sig500": 0.597,
+    "topk": 0.2677
+   }
+  },
+  "4": {
+   "CaliCore": {
+    "flat": 0.3206,
+    "sig500": 0.5582,
+    "topk": 0.2456
+   },
+   "CaliKernel": {
+    "flat": 0.3265,
+    "sig500": 0.5688,
+    "topk": 0.2491
+   },
+   "CaliRidge": {
+    "flat": 0.2773,
+    "sig500": 0.5128,
+    "topk": 0.2392
+   },
+   "CaliMemory": {
+    "flat": 0.296,
+    "sig500": 0.5326,
+    "topk": 0.229
+   },
+   "CaliForest": {
+    "flat": 0.2439,
+    "sig500": 0.4422,
+    "topk": 0.1884
+   },
+   "CaliLinear": {
+    "flat": 0.1275,
+    "sig500": 0.2985,
+    "topk": 0.146
+   },
+   "CaliElastic": {
+    "flat": 0.1776,
+    "sig500": 0.3875,
+    "topk": 0.165
+   },
+   "CaliBoost": {
+    "flat": 0.1605,
+    "sig500": 0.2706,
+    "topk": 0.1344
+   },
+   "M0_7branch": {
+    "flat": 0.2848,
+    "sig500": 0.5322,
+    "topk": 0.235
+   },
+   "M0_8branch": {
+    "flat": 0.2862,
+    "sig500": 0.5307,
+    "topk": 0.2347
+   }
+  }
+ },
+ "mean": {
+  "CaliCore": {
+   "flat": 0.3772,
+   "sig500": 0.6264,
+   "topk": 0.2832
+  },
+  "CaliKernel": {
+   "flat": 0.3817,
+   "sig500": 0.6331,
+   "topk": 0.2844
+  },
+  "CaliRidge": {
+   "flat": 0.3337,
+   "sig500": 0.5861,
+   "topk": 0.2734
+  },
+  "CaliMemory": {
+   "flat": 0.3497,
+   "sig500": 0.5955,
+   "topk": 0.2644
+  },
+  "CaliForest": {
+   "flat": 0.2836,
+   "sig500": 0.4919,
+   "topk": 0.2145
+  },
+  "CaliLinear": {
+   "flat": 0.155,
+   "sig500": 0.3521,
+   "topk": 0.161
+  },
+  "CaliElastic": {
+   "flat": 0.2132,
+   "sig500": 0.4384,
+   "topk": 0.1888
+  },
+  "CaliBoost": {
+   "flat": 0.1967,
+   "sig500": 0.3292,
+   "topk": 0.1501
+  },
+  "M0_7branch": {
+   "flat": 0.3368,
+   "sig500": 0.599,
+   "topk": 0.2675
+  },
+  "M0_8branch": {
+   "flat": 0.3385,
+   "sig500": 0.598,
+   "topk": 0.2672
+  }
+ },
+ "wall_s": 10
+}

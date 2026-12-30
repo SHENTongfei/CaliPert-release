@@ -1,0 +1,64 @@
+{
+  "tool": "classical_gcn",
+  "mode": "51b_unified_rescore",
+  "protocol": "44b RAW 官方尺子（51b_unified.official_metrics，黄金测试 PASS）",
+  "k562_5fold": {
+    "per_fold": {
+      "0": {
+        "flat": 0.2131,
+        "sig500": 0.3531,
+        "topk": 0.161
+      },
+      "1": {
+        "flat": 0.2137,
+        "sig500": 0.3469,
+        "topk": 0.164
+      },
+      "2": {
+        "flat": 0.2,
+        "sig500": 0.344,
+        "topk": 0.1583
+      },
+      "3": {
+        "flat": 0.1985,
+        "sig500": 0.3345,
+        "topk": 0.1584
+      },
+      "4": {
+        "flat": 0.1707,
+        "sig500": 0.2881,
+        "topk": 0.1361
+      }
+    },
+    "mean": {
+      "flat": 0.1992,
+      "sig500": 0.3333,
+      "topk": 0.1556
+    }
+  },
+  "anchors_cited": {
+    "flat": 0.3772,
+    "sig500": 0.6266,
+    "topk": 0.2832,
+    "det": 0.852
+  },
+  "external": {
+    "frangieh_zs": {
+      "flat": null,
+      "note": "n/a（not computed, flag）"
+    },
+    "rpe1_zs": {
+      "flat": null,
+      "note": "n/a（not computed, flag）"
+    },
+    "note": "旧 35c/44c z 对齐协议数字（内部数字已弃用，替换为 51b RAW 官方尺子）"
+  },
+  "meta": {
+    "recipe": "GCN STRING 靶基因图（v4 三 bug 修复版逐字复刻）30ep",
+    "device": "cuda",
+    "wall_s": 23.7
+  },
+  "cpu_exception": null,
+  "subset_flag": null,
+  "generated": "2026-11-25 05:19:28"
+}

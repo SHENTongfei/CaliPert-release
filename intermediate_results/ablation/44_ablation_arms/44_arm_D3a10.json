@@ -1,0 +1,24 @@
+{
+ "arm": "D3a10",
+ "group": "D",
+ "config_diff": "标签幂变换 α=1.0（full=0.75）",
+ "role": "F2 幂变换倒 U 复现（右臂）：α 上探 1.0；预期 flat 低于 full。",
+ "expect": "flat 低于 full（倒U）",
+ "expect_type": "below_full",
+ "metric_ref": null,
+ "metrics": {
+  "flat": 0.405,
+  "sig500": 0.6492,
+  "topk": 0.2975,
+  "det": 0.5423,
+  "flat_cens": 0.2785,
+  "flat_uncens": 0.4321
+ },
+ "seed": 11,
+ "batch": 1024,
+ "alpha": 1.0,
+ "epochs_run": 10,
+ "n_in": 4879,
+ "wall_s": 8.8,
+ "protocol": "in-domain fold0 (19/43 exact caliber)"
+}

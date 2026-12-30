@@ -1,0 +1,1665 @@
+{
+ "meta": "B9-B13",
+ "B9_clue_residual_attribution": [
+  {
+   "gene": "H2AFZ",
+   "resid": 0.1818,
+   "main_program": 5,
+   "program_load": 2.1472
+  },
+  {
+   "gene": "TUBA1B",
+   "resid": 0.1901,
+   "main_program": 5,
+   "program_load": 2.4078
+  },
+  {
+   "gene": "MKI67",
+   "resid": 0.1539,
+   "main_program": 0,
+   "program_load": 1.8211
+  },
+  {
+   "gene": "STMN1",
+   "resid": 0.1651,
+   "main_program": 5,
+   "program_load": 1.7344
+  },
+  {
+   "gene": "CENPF",
+   "resid": 0.1494,
+   "main_program": 0,
+   "program_load": 1.7158
+  },
+  {
+   "gene": "TUBB4B",
+   "resid": 0.1429,
+   "main_program": 5,
+   "program_load": 1.538
+  },
+  {
+   "gene": "HMGN2",
+   "resid": 0.1387,
+   "main_program": 0,
+   "program_load": 1.4327
+  },
+  {
+   "gene": "HIST1H4C",
+   "resid": 0.1417,
+   "main_program": 0,
+   "program_load": 1.3405
+  },
+  {
+   "gene": "PCLAF",
+   "resid": 0.131,
+   "main_program": 5,
+   "program_load": 1.6153
+  },
+  {
+   "gene": "PTMA",
+   "resid": 0.1298,
+   "main_program": 0,
+   "program_load": 1.3549
+  },
+  {
+   "gene": "PTTG1",
+   "resid": 0.1265,
+   "main_program": 5,
+   "program_load": 1.3348
+  },
+  {
+   "gene": "NEAT1",
+   "resid": 0.178,
+   "main_program": 0,
+   "program_load": 1.4549
+  },
+  {
+   "gene": "RPL22L1",
+   "resid": 0.1759,
+   "main_program": 5,
+   "program_load": 2.2263
+  },
+  {
+   "gene": "TUBA1C",
+   "resid": 0.1315,
+   "main_program": 5,
+   "program_load": 1.6328
+  },
+  {
+   "gene": "UBE2S",
+   "resid": 0.129,
+   "main_program": 0,
+   "program_load": 1.1735
+  },
+  {
+   "gene": "HMGB1",
+   "resid": 0.1391,
+   "main_program": 0,
+   "program_load": 1.5805
+  },
+  {
+   "gene": "RANBP1",
+   "resid": 0.1067,
+   "main_program": 0,
+   "program_load": 1.1745
+  },
+  {
+   "gene": "TPX2",
+   "resid": 0.1107,
+   "main_program": 0,
+   "program_load": 1.1649
+  },
+  {
+   "gene": "CDKN3",
+   "resid": 0.1057,
+   "main_program": 5,
+   "program_load": 1.0308
+  },
+  {
+   "gene": "DEK",
+   "resid": 0.1087,
+   "main_program": 0,
+   "program_load": 1.3624
+  },
+  {
+   "gene": "TUBB",
+   "resid": 0.1207,
+   "main_program": 5,
+   "program_load": 1.5273
+  },
+  {
+   "gene": "SMC4",
+   "resid": 0.1037,
+   "main_program": 0,
+   "program_load": 1.1946
+  },
+  {
+   "gene": "RRM2",
+   "resid": 0.0996,
+   "main_program": 0,
+   "program_load": 1.0468
+  },
+  {
+   "gene": "PRC1",
+   "resid": 0.0969,
+   "main_program": 0,
+   "program_load": 1.0966
+  },
+  {
+   "gene": "HMGB2",
+   "resid": 0.1117,
+   "main_program": 0,
+   "program_load": 1.3045
+  },
+  {
+   "gene": "GAS5",
+   "resid": 0.1564,
+   "main_program": 4,
+   "program_load": 2.1176
+  },
+  {
+   "gene": "MALAT1",
+   "resid": 0.1316,
+   "main_program": 0,
+   "program_load": 1.1131
+  },
+  {
+   "gene": "NASP",
+   "resid": 0.0945,
+   "main_program": 0,
+   "program_load": 1.1346
+  },
+  {
+   "gene": "FTH1",
+   "resid": 0.1308,
+   "main_program": 5,
+   "program_load": 1.4171
+  },
+  {
+   "gene": "TOP2A",
+   "resid": 0.1059,
+   "main_program": 0,
+   "program_load": 1.0527
+  },
+  {
+   "gene": "TMPO",
+   "resid": 0.0916,
+   "main_program": 0,
+   "program_load": 1.066
+  },
+  {
+   "gene": "ASPM",
+   "resid": 0.1022,
+   "main_program": 0,
+   "program_load": 1.0747
+  },
+  {
+   "gene": "TYMS",
+   "resid": 0.1042,
+   "main_program": 0,
+   "program_load": 1.0712
+  },
+  {
+   "gene": "KPNA2",
+   "resid": 0.0957,
+   "main_program": 0,
+   "program_load": 0.989
+  },
+  {
+   "gene": "HNRNPA2B1",
+   "resid": 0.1032,
+   "main_program": 0,
+   "program_load": 1.2282
+  },
+  {
+   "gene": "HNRNPD",
+   "resid": 0.1011,
+   "main_program": 0,
+   "program_load": 1.1805
+  },
+  {
+   "gene": "SRSF7",
+   "resid": 0.0979,
+   "main_program": 0,
+   "program_load": 0.9785
+  },
+  {
+   "gene": "DNAJC9",
+   "resid": 0.0911,
+   "main_program": 0,
+   "program_load": 1.0024
+  },
+  {
+   "gene": "RPS27L",
+   "resid": 0.1132,
+   "main_program": 5,
+   "program_load": 1.5333
+  },
+  {
+   "gene": "CEP55",
+   "resid": 0.0904,
+   "main_program": 0,
+   "program_load": 0.9508
+  },
+  {
+   "gene": "FTL",
+   "resid": 0.149,
+   "main_program": 3,
+   "program_load": 0.8854
+  },
+  {
+   "gene": "ANLN",
+   "resid": 0.0915,
+   "main_program": 0,
+   "program_load": 0.914
+  },
+  {
+   "gene": "NCL",
+   "resid": 0.1006,
+   "main_program": 0,
+   "program_load": 1.2086
+  },
+  {
+   "gene": "SRSF2",
+   "resid": 0.0958,
+   "main_program": 5,
+   "program_load": 0.8697
+  },
+  {
+   "gene": "KIF20B",
+   "resid": 0.0962,
+   "main_program": 0,
+   "program_load": 1.0354
+  },
+  {
+   "gene": "SRSF3",
+   "resid": 0.0985,
+   "main_program": 0,
+   "program_load": 0.99
+  },
+  {
+   "gene": "HNRNPAB",
+   "resid": 0.0967,
+   "main_program": 0,
+   "program_load": 0.8825
+  },
+  {
+   "gene": "DTYMK",
+   "resid": 0.093,
+   "main_program": 0,
+   "program_load": 0.8824
+  },
+  {
+   "gene": "DUT",
+   "resid": 0.0933,
+   "main_program": 0,
+   "program_load": 0.9045
+  },
+  {
+   "gene": "HIST1H1E",
+   "resid": 0.1002,
+   "main_program": 0,
+   "program_load": 0.9605
+  }
+ ],
+ "B10_transfer_failure_targets": {
+  "n_test": 1008,
+  "mean_zero_shot_rho": -0.1071,
+  "mean_adapted_rho": 0.3392,
+  "n_fail_then_repaired": 575,
+  "repaired_targets_top30": [
+   {
+    "gene": "TERF2",
+    "zero_shot_rho": -0.515,
+    "adapted_rho": 0.6285
+   },
+   {
+    "gene": "ATR",
+    "zero_shot_rho": -0.5057,
+    "adapted_rho": 0.6325
+   },
+   {
+    "gene": "MMP17",
+    "zero_shot_rho": -0.4977,
+    "adapted_rho": 0.468
+   },
+   {
+    "gene": "SF3B5",
+    "zero_shot_rho": -0.4924,
+    "adapted_rho": 0.6176
+   },
+   {
+    "gene": "UBL5",
+    "zero_shot_rho": -0.4866,
+    "adapted_rho": 0.6652
+   },
+   {
+    "gene": "NUDCD3",
+    "zero_shot_rho": -0.4674,
+    "adapted_rho": 0.6206
+   },
+   {
+    "gene": "TIMM23B",
+    "zero_shot_rho": -0.4666,
+    "adapted_rho": 0.71
+   },
+   {
+    "gene": "HSCB",
+    "zero_shot_rho": -0.4596,
+    "adapted_rho": 0.6129
+   },
+   {
+    "gene": "FBRSL1",
+    "zero_shot_rho": -0.4593,
+    "adapted_rho": 0.4751
+   },
+   {
+    "gene": "PLK4",
+    "zero_shot_rho": -0.4586,
+    "adapted_rho": 0.7187
+   },
+   {
+    "gene": "SIRT7",
+    "zero_shot_rho": -0.4579,
+    "adapted_rho": 0.5901
+   },
+   {
+    "gene": "RTRAF",
+    "zero_shot_rho": -0.4496,
+    "adapted_rho": 0.5531
+   },
+   {
+    "gene": "CDCA5",
+    "zero_shot_rho": -0.4487,
+    "adapted_rho": 0.6321
+   },
+   {
+    "gene": "PRPF31",
+    "zero_shot_rho": -0.4448,
+    "adapted_rho": 0.6233
+   },
+   {
+    "gene": "TTK",
+    "zero_shot_rho": -0.4422,
+    "adapted_rho": 0.7266
+   },
+   {
+    "gene": "ZDHHC7",
+    "zero_shot_rho": -0.4405,
+    "adapted_rho": 0.5748
+   },
+   {
+    "gene": "BORA",
+    "zero_shot_rho": -0.4392,
+    "adapted_rho": 0.706
+   },
+   {
+    "gene": "RCCD1",
+    "zero_shot_rho": -0.436,
+    "adapted_rho": 0.4997
+   },
+   {
+    "gene": "ZNHIT2",
+    "zero_shot_rho": -0.4337,
+    "adapted_rho": 0.6598
+   },
+   {
+    "gene": "GTF3C1",
+    "zero_shot_rho": -0.4275,
+    "adapted_rho": 0.5505
+   },
+   {
+    "gene": "TNRC6A",
+    "zero_shot_rho": -0.427,
+    "adapted_rho": 0.51
+   },
+   {
+    "gene": "PRPF8",
+    "zero_shot_rho": -0.4249,
+    "adapted_rho": 0.6424
+   },
+   {
+    "gene": "SNAPC1",
+    "zero_shot_rho": -0.4239,
+    "adapted_rho": 0.6155
+   },
+   {
+    "gene": "DLD",
+    "zero_shot_rho": -0.4217,
+    "adapted_rho": 0.5507
+   },
+   {
+    "gene": "GFOD2",
+    "zero_shot_rho": -0.4204,
+    "adapted_rho": 0.5314
+   },
+   {
+    "gene": "ELL",
+    "zero_shot_rho": -0.4193,
+    "adapted_rho": 0.7164
+   },
+   {
+    "gene": "SNAPC5",
+    "zero_shot_rho": -0.4167,
+    "adapted_rho": 0.575
+   },
+   {
+    "gene": "GTF3C4",
+    "zero_shot_rho": -0.4094,
+    "adapted_rho": 0.6483
+   },
+   {
+    "gene": "CDT1",
+    "zero_shot_rho": -0.4091,
+    "adapted_rho": 0.7778
+   },
+   {
+    "gene": "INTS3",
+    "zero_shot_rho": -0.4065,
+    "adapted_rho": 0.6311
+   }
+  ]
+ },
+ "B11_adaptweight_x_accuracy_quadrant": {
+  "median_weight": 0.7489,
+  "median_sig500": 0.4782,
+  "high_imp_high_acc": [
+   {
+    "pw_idx": 4452,
+    "group_sig500": 0.6623,
+    "adapt_weight": 0.7594
+   },
+   {
+    "pw_idx": 1355,
+    "group_sig500": 0.5961,
+    "adapt_weight": 1.21
+   },
+   {
+    "pw_idx": 3570,
+    "group_sig500": 0.5923,
+    "adapt_weight": 1.1197
+   },
+   {
+    "pw_idx": 2273,
+    "group_sig500": 0.5862,
+    "adapt_weight": 0.899
+   },
+   {
+    "pw_idx": 4509,
+    "group_sig500": 0.5644,
+    "adapt_weight": 1.1797
+   },
+   {
+    "pw_idx": 2664,
+    "group_sig500": 0.5607,
+    "adapt_weight": 1.5332
+   },
+   {
+    "pw_idx": 4535,
+    "group_sig500": 0.5558,
+    "adapt_weight": 1.946
+   },
+   {
+    "pw_idx": 4506,
+    "group_sig500": 0.5519,
+    "adapt_weight": 1.1457
+   },
+   {
+    "pw_idx": 2217,
+    "group_sig500": 0.5317,
+    "adapt_weight": 1.1136
+   },
+   {
+    "pw_idx": 289,
+    "group_sig500": 0.5311,
+    "adapt_weight": 1.1649
+   },
+   {
+    "pw_idx": 2740,
+    "group_sig500": 0.5291,
+    "adapt_weight": 1.0927
+   },
+   {
+    "pw_idx": 4298,
+    "group_sig500": 0.5287,
+    "adapt_weight": 1.0389
+   },
+   {
+    "pw_idx": 4065,
+    "group_sig500": 0.5253,
+    "adapt_weight": 0.7615
+   },
+   {
+    "pw_idx": 1600,
+    "group_sig500": 0.5212,
+    "adapt_weight": 1.0523
+   },
+   {
+    "pw_idx": 3743,
+    "group_sig500": 0.5182,
+    "adapt_weight": 1.7175
+   },
+   {
+    "pw_idx": 3412,
+    "group_sig500": 0.5117,
+    "adapt_weight": 2.2729
+   },
+   {
+    "pw_idx": 1102,
+    "group_sig500": 0.495,
+    "adapt_weight": 0.7865
+   },
+   {
+    "pw_idx": 3702,
+    "group_sig500": 0.4932,
+    "adapt_weight": 2.3411
+   },
+   {
+    "pw_idx": 615,
+    "group_sig500": 0.4928,
+    "adapt_weight": 1.3605
+   },
+   {
+    "pw_idx": 3561,
+    "group_sig500": 0.4919,
+    "adapt_weight": 1.3103
+   },
+   {
+    "pw_idx": 2188,
+    "group_sig500": 0.4916,
+    "adapt_weight": 0.7568
+   },
+   {
+    "pw_idx": 1818,
+    "group_sig500": 0.483,
+    "adapt_weight": 0.7732
+   },
+   {
+    "pw_idx": 2832,
+    "group_sig500": 0.4793,
+    "adapt_weight": 0.8115
+   }
+  ],
+  "high_imp_low_acc": [
+   {
+    "pw_idx": 548,
+    "group_sig500": 0.4632,
+    "adapt_weight": 1.1032
+   },
+   {
+    "pw_idx": 565,
+    "group_sig500": 0.4612,
+    "adapt_weight": 0.8273
+   },
+   {
+    "pw_idx": 3201,
+    "group_sig500": 0.4604,
+    "adapt_weight": 0.8384
+   },
+   {
+    "pw_idx": 1648,
+    "group_sig500": 0.4461,
+    "adapt_weight": 0.8417
+   },
+   {
+    "pw_idx": 611,
+    "group_sig500": 0.4436,
+    "adapt_weight": 1.1395
+   },
+   {
+    "pw_idx": 2353,
+    "group_sig500": 0.4304,
+    "adapt_weight": 0.7913
+   },
+   {
+    "pw_idx": 1565,
+    "group_sig500": 0.4163,
+    "adapt_weight": 0.8648
+   },
+   {
+    "pw_idx": 1219,
+    "group_sig500": 0.4106,
+    "adapt_weight": 1.1102
+   },
+   {
+    "pw_idx": 559,
+    "group_sig500": 0.3795,
+    "adapt_weight": 0.9511
+   }
+  ],
+  "low_imp_high_acc": [
+   {
+    "pw_idx": 124,
+    "group_sig500": 0.7522,
+    "adapt_weight": 0.4752
+   },
+   {
+    "pw_idx": 3169,
+    "group_sig500": 0.668,
+    "adapt_weight": 0.4822
+   },
+   {
+    "pw_idx": 1201,
+    "group_sig500": 0.5495,
+    "adapt_weight": 0.7184
+   },
+   {
+    "pw_idx": 4532,
+    "group_sig500": 0.5197,
+    "adapt_weight": 0.5288
+   },
+   {
+    "pw_idx": 4179,
+    "group_sig500": 0.5061,
+    "adapt_weight": 0.6759
+   },
+   {
+    "pw_idx": 588,
+    "group_sig500": 0.4956,
+    "adapt_weight": 0.6794
+   },
+   {
+    "pw_idx": 2484,
+    "group_sig500": 0.4882,
+    "adapt_weight": 0.741
+   },
+   {
+    "pw_idx": 2028,
+    "group_sig500": 0.481,
+    "adapt_weight": 0.478
+   },
+   {
+    "pw_idx": 3809,
+    "group_sig500": 0.4799,
+    "adapt_weight": 0.4711
+   }
+  ],
+  "low_imp_low_acc": [
+   {
+    "pw_idx": 3664,
+    "group_sig500": 0.4771,
+    "adapt_weight": 0.6622
+   },
+   {
+    "pw_idx": 4304,
+    "group_sig500": 0.4718,
+    "adapt_weight": 0.5899
+   },
+   {
+    "pw_idx": 4276,
+    "group_sig500": 0.4708,
+    "adapt_weight": 0.4402
+   },
+   {
+    "pw_idx": 2742,
+    "group_sig500": 0.4705,
+    "adapt_weight": 0.5701
+   },
+   {
+    "pw_idx": 583,
+    "group_sig500": 0.4669,
+    "adapt_weight": 0.5284
+   },
+   {
+    "pw_idx": 3028,
+    "group_sig500": 0.4614,
+    "adapt_weight": 0.5891
+   },
+   {
+    "pw_idx": 2525,
+    "group_sig500": 0.4548,
+    "adapt_weight": 0.6104
+   },
+   {
+    "pw_idx": 1056,
+    "group_sig500": 0.4547,
+    "adapt_weight": 0.4512
+   },
+   {
+    "pw_idx": 2728,
+    "group_sig500": 0.4503,
+    "adapt_weight": 0.5213
+   },
+   {
+    "pw_idx": 3069,
+    "group_sig500": 0.4479,
+    "adapt_weight": 0.6612
+   },
+   {
+    "pw_idx": 2464,
+    "group_sig500": 0.4466,
+    "adapt_weight": 0.7328
+   },
+   {
+    "pw_idx": 915,
+    "group_sig500": 0.4424,
+    "adapt_weight": 0.4636
+   },
+   {
+    "pw_idx": 3971,
+    "group_sig500": 0.4315,
+    "adapt_weight": 0.4089
+   },
+   {
+    "pw_idx": 3857,
+    "group_sig500": 0.4279,
+    "adapt_weight": 0.45
+   },
+   {
+    "pw_idx": 3566,
+    "group_sig500": 0.4213,
+    "adapt_weight": 0.6976
+   },
+   {
+    "pw_idx": 4479,
+    "group_sig500": 0.4161,
+    "adapt_weight": 0.7088
+   },
+   {
+    "pw_idx": 2371,
+    "group_sig500": 0.4126,
+    "adapt_weight": 0.7171
+   },
+   {
+    "pw_idx": 2241,
+    "group_sig500": 0.4124,
+    "adapt_weight": 0.587
+   },
+   {
+    "pw_idx": 2123,
+    "group_sig500": 0.4033,
+    "adapt_weight": 0.519
+   },
+   {
+    "pw_idx": 2550,
+    "group_sig500": 0.4029,
+    "adapt_weight": 0.5017
+   },
+   {
+    "pw_idx": 533,
+    "group_sig500": 0.3933,
+    "adapt_weight": 0.5371
+   },
+   {
+    "pw_idx": 3306,
+    "group_sig500": 0.3769,
+    "adapt_weight": 0.4405
+   },
+   {
+    "pw_idx": 3900,
+    "group_sig500": 0.3699,
+    "adapt_weight": 0.6007
+   }
+  ]
+ },
+ "B12_nmf_x_blindspot": [
+  {
+   "pw_idx": 3664,
+   "program_loads": [
+    0.0736,
+    0.2019,
+    0.0847,
+    0.0621,
+    0.0737,
+    0.1325,
+    0.0209,
+    0.0568
+   ]
+  },
+  {
+   "pw_idx": 4304,
+   "program_loads": [
+    0.0778,
+    0.1617,
+    0.0743,
+    0.0439,
+    0.0644,
+    0.1103,
+    0.0527,
+    0.0372
+   ]
+  },
+  {
+   "pw_idx": 4276,
+   "program_loads": [
+    0.0863,
+    0.182,
+    0.0824,
+    0.0493,
+    0.057,
+    0.0903,
+    0.0145,
+    0.0442
+   ]
+  },
+  {
+   "pw_idx": 2742,
+   "program_loads": [
+    0.1085,
+    0.2042,
+    0.1211,
+    0.0815,
+    0.0904,
+    0.1137,
+    0.0174,
+    0.0633
+   ]
+  },
+  {
+   "pw_idx": 583,
+   "program_loads": [
+    0.0876,
+    0.1911,
+    0.1131,
+    0.0724,
+    0.0922,
+    0.1302,
+    0.0185,
+    0.0748
+   ]
+  },
+  {
+   "pw_idx": 548,
+   "program_loads": [
+    0.0831,
+    0.2157,
+    0.1072,
+    0.071,
+    0.072,
+    0.1093,
+    0.0267,
+    0.0664
+   ]
+  },
+  {
+   "pw_idx": 3028,
+   "program_loads": [
+    0.0773,
+    0.2102,
+    0.1201,
+    0.0815,
+    0.0923,
+    0.1275,
+    0.0218,
+    0.081
+   ]
+  },
+  {
+   "pw_idx": 565,
+   "program_loads": [
+    0.0807,
+    0.2047,
+    0.0933,
+    0.0731,
+    0.064,
+    0.1006,
+    0.0172,
+    0.0774
+   ]
+  },
+  {
+   "pw_idx": 3201,
+   "program_loads": [
+    0.0883,
+    0.1566,
+    0.1231,
+    0.0785,
+    0.1059,
+    0.0828,
+    0.0171,
+    0.0855
+   ]
+  },
+  {
+   "pw_idx": 2525,
+   "program_loads": [
+    0.078,
+    0.1803,
+    0.0907,
+    0.0635,
+    0.0731,
+    0.095,
+    0.0174,
+    0.0523
+   ]
+  },
+  {
+   "pw_idx": 1056,
+   "program_loads": [
+    0.0745,
+    0.2053,
+    0.0977,
+    0.0489,
+    0.0674,
+    0.1122,
+    0.0185,
+    0.0852
+   ]
+  },
+  {
+   "pw_idx": 2728,
+   "program_loads": [
+    0.0842,
+    0.2193,
+    0.0987,
+    0.0759,
+    0.0911,
+    0.1,
+    0.0245,
+    0.0664
+   ]
+  },
+  {
+   "pw_idx": 3069,
+   "program_loads": [
+    0.0894,
+    0.1613,
+    0.0591,
+    0.04,
+    0.0688,
+    0.0706,
+    0.0119,
+    0.0397
+   ]
+  },
+  {
+   "pw_idx": 2464,
+   "program_loads": [
+    0.0902,
+    0.1905,
+    0.0852,
+    0.046,
+    0.0561,
+    0.0708,
+    0.0158,
+    0.0496
+   ]
+  },
+  {
+   "pw_idx": 1648,
+   "program_loads": [
+    0.0701,
+    0.1669,
+    0.0748,
+    0.0596,
+    0.0682,
+    0.0795,
+    0.0149,
+    0.0545
+   ]
+  },
+  {
+   "pw_idx": 611,
+   "program_loads": [
+    0.0748,
+    0.2211,
+    0.1079,
+    0.0625,
+    0.0607,
+    0.0714,
+    0.0198,
+    0.0555
+   ]
+  },
+  {
+   "pw_idx": 915,
+   "program_loads": [
+    0.0916,
+    0.1907,
+    0.1274,
+    0.0616,
+    0.0851,
+    0.0993,
+    0.0182,
+    0.0737
+   ]
+  },
+  {
+   "pw_idx": 3971,
+   "program_loads": [
+    0.0634,
+    0.152,
+    0.0474,
+    0.038,
+    0.0563,
+    0.0939,
+    0.0137,
+    0.0418
+   ]
+  },
+  {
+   "pw_idx": 2353,
+   "program_loads": [
+    0.0556,
+    0.1748,
+    0.0974,
+    0.0723,
+    0.0845,
+    0.0938,
+    0.0452,
+    0.0796
+   ]
+  },
+  {
+   "pw_idx": 3857,
+   "program_loads": [
+    0.0501,
+    0.1553,
+    0.1065,
+    0.053,
+    0.0724,
+    0.1018,
+    0.018,
+    0.0646
+   ]
+  },
+  {
+   "pw_idx": 3566,
+   "program_loads": [
+    0.0765,
+    0.22,
+    0.0748,
+    0.0667,
+    0.0615,
+    0.102,
+    0.0168,
+    0.0589
+   ]
+  },
+  {
+   "pw_idx": 1565,
+   "program_loads": [
+    0.0567,
+    0.1701,
+    0.0544,
+    0.0407,
+    0.0457,
+    0.0799,
+    0.0109,
+    0.0411
+   ]
+  },
+  {
+   "pw_idx": 4479,
+   "program_loads": [
+    0.0535,
+    0.176,
+    0.0714,
+    0.0346,
+    0.0671,
+    0.0675,
+    0.0139,
+    0.0408
+   ]
+  },
+  {
+   "pw_idx": 2371,
+   "program_loads": [
+    0.0547,
+    0.182,
+    0.0845,
+    0.0438,
+    0.0649,
+    0.0614,
+    0.0128,
+    0.051
+   ]
+  },
+  {
+   "pw_idx": 2241,
+   "program_loads": [
+    0.0665,
+    0.1896,
+    0.0676,
+    0.1005,
+    0.044,
+    0.115,
+    0.0168,
+    0.0705
+   ]
+  },
+  {
+   "pw_idx": 1219,
+   "program_loads": [
+    0.0552,
+    0.1371,
+    0.0826,
+    0.0481,
+    0.0724,
+    0.0896,
+    0.0169,
+    0.043
+   ]
+  },
+  {
+   "pw_idx": 2123,
+   "program_loads": [
+    0.0707,
+    0.1922,
+    0.0722,
+    0.0656,
+    0.0628,
+    0.0968,
+    0.0148,
+    0.0727
+   ]
+  },
+  {
+   "pw_idx": 2550,
+   "program_loads": [
+    0.1016,
+    0.1772,
+    0.0764,
+    0.0682,
+    0.0756,
+    0.0733,
+    0.018,
+    0.0604
+   ]
+  },
+  {
+   "pw_idx": 533,
+   "program_loads": [
+    0.0629,
+    0.1629,
+    0.0464,
+    0.0282,
+    0.043,
+    0.0786,
+    0.0118,
+    0.0287
+   ]
+  },
+  {
+   "pw_idx": 559,
+   "program_loads": [
+    0.0789,
+    0.1864,
+    0.0596,
+    0.0345,
+    0.0465,
+    0.1028,
+    0.0195,
+    0.0353
+   ]
+  },
+  {
+   "pw_idx": 3306,
+   "program_loads": [
+    0.0778,
+    0.1549,
+    0.0779,
+    0.0709,
+    0.0712,
+    0.1036,
+    0.0145,
+    0.0595
+   ]
+  },
+  {
+   "pw_idx": 3900,
+   "program_loads": [
+    0.0564,
+    0.1574,
+    0.0378,
+    0.0349,
+    0.0341,
+    0.0834,
+    0.0069,
+    0.0562
+   ]
+  }
+ ],
+ "B13_clue_tech_variables": [
+  {
+   "gene": "H2AFZ",
+   "det_freq_K562": 2012,
+   "eff_TR": 0.6166,
+   "eff_RPE1": 0.5197,
+   "eff_Jurkat": 0.0094,
+   "resid": 0.1818,
+   "annot": 0
+  },
+  {
+   "gene": "TUBA1B",
+   "det_freq_K562": 1948,
+   "eff_TR": 0.5989,
+   "eff_RPE1": 0.5064,
+   "eff_Jurkat": 0.006,
+   "resid": 0.1901,
+   "annot": 16
+  },
+  {
+   "gene": "MKI67",
+   "det_freq_K562": 2159,
+   "eff_TR": 0.5725,
+   "eff_RPE1": 0.4943,
+   "eff_Jurkat": 0.0161,
+   "resid": 0.1539,
+   "annot": 12
+  },
+  {
+   "gene": "STMN1",
+   "det_freq_K562": 1943,
+   "eff_TR": 0.5386,
+   "eff_RPE1": 0.4567,
+   "eff_Jurkat": 0.0006,
+   "resid": 0.1651,
+   "annot": 79
+  },
+  {
+   "gene": "CENPF",
+   "det_freq_K562": 2120,
+   "eff_TR": 0.5229,
+   "eff_RPE1": 0.4469,
+   "eff_Jurkat": 0.0002,
+   "resid": 0.1494,
+   "annot": 84
+  },
+  {
+   "gene": "TUBB4B",
+   "det_freq_K562": 2012,
+   "eff_TR": 0.4846,
+   "eff_RPE1": 0.4242,
+   "eff_Jurkat": 0.0,
+   "resid": 0.1429,
+   "annot": 37
+  },
+  {
+   "gene": "HMGN2",
+   "det_freq_K562": 1958,
+   "eff_TR": 0.4639,
+   "eff_RPE1": 0.392,
+   "eff_Jurkat": 0.0172,
+   "resid": 0.1387,
+   "annot": 10
+  },
+  {
+   "gene": "HIST1H4C",
+   "det_freq_K562": 2091,
+   "eff_TR": 0.4065,
+   "eff_RPE1": 0.3551,
+   "eff_Jurkat": 0.0,
+   "resid": 0.1417,
+   "annot": 0
+  },
+  {
+   "gene": "PCLAF",
+   "det_freq_K562": 1918,
+   "eff_TR": 0.4199,
+   "eff_RPE1": 0.3555,
+   "eff_Jurkat": 0.0,
+   "resid": 0.131,
+   "annot": 12
+  },
+  {
+   "gene": "PTMA",
+   "det_freq_K562": 1829,
+   "eff_TR": 0.4071,
+   "eff_RPE1": 0.3396,
+   "eff_Jurkat": 0.0,
+   "resid": 0.1298,
+   "annot": 4
+  },
+  {
+   "gene": "PTTG1",
+   "det_freq_K562": 1910,
+   "eff_TR": 0.4107,
+   "eff_RPE1": 0.3459,
+   "eff_Jurkat": 0.005,
+   "resid": 0.1265,
+   "annot": 24
+  },
+  {
+   "gene": "NEAT1",
+   "det_freq_K562": 1820,
+   "eff_TR": 0.3886,
+   "eff_RPE1": 0.3285,
+   "eff_Jurkat": 0.0,
+   "resid": 0.178,
+   "annot": 42
+  },
+  {
+   "gene": "RPL22L1",
+   "det_freq_K562": 1566,
+   "eff_TR": 0.3682,
+   "eff_RPE1": 0.3054,
+   "eff_Jurkat": 0.0,
+   "resid": 0.1759,
+   "annot": 4
+  },
+  {
+   "gene": "TUBA1C",
+   "det_freq_K562": 1849,
+   "eff_TR": 0.3719,
+   "eff_RPE1": 0.3188,
+   "eff_Jurkat": 1.2283,
+   "resid": 0.1315,
+   "annot": 11
+  },
+  {
+   "gene": "UBE2S",
+   "det_freq_K562": 1981,
+   "eff_TR": 0.3808,
+   "eff_RPE1": 0.3312,
+   "eff_Jurkat": 0.0836,
+   "resid": 0.129,
+   "annot": 36
+  },
+  {
+   "gene": "HMGB1",
+   "det_freq_K562": 1897,
+   "eff_TR": 0.4814,
+   "eff_RPE1": 0.4056,
+   "eff_Jurkat": 0.0001,
+   "resid": 0.1391,
+   "annot": 284
+  },
+  {
+   "gene": "RANBP1",
+   "det_freq_K562": 1868,
+   "eff_TR": 0.3641,
+   "eff_RPE1": 0.3131,
+   "eff_Jurkat": 0.0332,
+   "resid": 0.1067,
+   "annot": 21
+  },
+  {
+   "gene": "TPX2",
+   "det_freq_K562": 1986,
+   "eff_TR": 0.381,
+   "eff_RPE1": 0.3269,
+   "eff_Jurkat": 0.0161,
+   "resid": 0.1107,
+   "annot": 65
+  },
+  {
+   "gene": "CDKN3",
+   "det_freq_K562": 1941,
+   "eff_TR": 0.3536,
+   "eff_RPE1": 0.3044,
+   "eff_Jurkat": 0.0104,
+   "resid": 0.1057,
+   "annot": 21
+  },
+  {
+   "gene": "DEK",
+   "det_freq_K562": 1879,
+   "eff_TR": 0.3525,
+   "eff_RPE1": 0.3002,
+   "eff_Jurkat": 0.0015,
+   "resid": 0.1087,
+   "annot": 24
+  },
+  {
+   "gene": "TUBB",
+   "det_freq_K562": 1771,
+   "eff_TR": 0.3545,
+   "eff_RPE1": 0.3061,
+   "eff_Jurkat": 0.01,
+   "resid": 0.1207,
+   "annot": 52
+  },
+  {
+   "gene": "SMC4",
+   "det_freq_K562": 1904,
+   "eff_TR": 0.3559,
+   "eff_RPE1": 0.3033,
+   "eff_Jurkat": 0.0003,
+   "resid": 0.1037,
+   "annot": 41
+  },
+  {
+   "gene": "RRM2",
+   "det_freq_K562": 1941,
+   "eff_TR": 0.349,
+   "eff_RPE1": 0.3027,
+   "eff_Jurkat": 0.0,
+   "resid": 0.0996,
+   "annot": 35
+  },
+  {
+   "gene": "PRC1",
+   "det_freq_K562": 1938,
+   "eff_TR": 0.3512,
+   "eff_RPE1": 0.3028,
+   "eff_Jurkat": 0.0073,
+   "resid": 0.0969,
+   "annot": 40
+  },
+  {
+   "gene": "HMGB2",
+   "det_freq_K562": 2013,
+   "eff_TR": 0.3784,
+   "eff_RPE1": 0.3271,
+   "eff_Jurkat": 0.001,
+   "resid": 0.1117,
+   "annot": 114
+  },
+  {
+   "gene": "GAS5",
+   "det_freq_K562": 1395,
+   "eff_TR": 0.2847,
+   "eff_RPE1": 0.2747,
+   "eff_Jurkat": 0.0,
+   "resid": 0.1564,
+   "annot": 0
+  },
+  {
+   "gene": "MALAT1",
+   "det_freq_K562": 1675,
+   "eff_TR": 0.3183,
+   "eff_RPE1": 0.2622,
+   "eff_Jurkat": 0.0,
+   "resid": 0.1316,
+   "annot": 18
+  },
+  {
+   "gene": "NASP",
+   "det_freq_K562": 1909,
+   "eff_TR": 0.3307,
+   "eff_RPE1": 0.2883,
+   "eff_Jurkat": 0.007,
+   "resid": 0.0945,
+   "annot": 22
+  },
+  {
+   "gene": "FTH1",
+   "det_freq_K562": 1623,
+   "eff_TR": 0.312,
+   "eff_RPE1": 0.2778,
+   "eff_Jurkat": 0.0002,
+   "resid": 0.1308,
+   "annot": 28
+  },
+  {
+   "gene": "TOP2A",
+   "det_freq_K562": 1987,
+   "eff_TR": 0.347,
+   "eff_RPE1": 0.2997,
+   "eff_Jurkat": 0.0,
+   "resid": 0.1059,
+   "annot": 70
+  },
+  {
+   "gene": "TMPO",
+   "det_freq_K562": 1910,
+   "eff_TR": 0.3215,
+   "eff_RPE1": 0.2788,
+   "eff_Jurkat": 0.0013,
+   "resid": 0.0916,
+   "annot": 6
+  },
+  {
+   "gene": "ASPM",
+   "det_freq_K562": 1984,
+   "eff_TR": 0.3521,
+   "eff_RPE1": 0.3053,
+   "eff_Jurkat": 0.0,
+   "resid": 0.1022,
+   "annot": 82
+  },
+  {
+   "gene": "TYMS",
+   "det_freq_K562": 1907,
+   "eff_TR": 0.3493,
+   "eff_RPE1": 0.3029,
+   "eff_Jurkat": 0.0,
+   "resid": 0.1042,
+   "annot": 87
+  },
+  {
+   "gene": "KPNA2",
+   "det_freq_K562": 1900,
+   "eff_TR": 0.3211,
+   "eff_RPE1": 0.2812,
+   "eff_Jurkat": 0.0011,
+   "resid": 0.0957,
+   "annot": 33
+  },
+  {
+   "gene": "HNRNPA2B1",
+   "det_freq_K562": 1699,
+   "eff_TR": 0.3324,
+   "eff_RPE1": 0.2768,
+   "eff_Jurkat": 0.0002,
+   "resid": 0.1032,
+   "annot": 61
+  },
+  {
+   "gene": "HNRNPD",
+   "det_freq_K562": 1845,
+   "eff_TR": 0.3388,
+   "eff_RPE1": 0.2863,
+   "eff_Jurkat": 0.0012,
+   "resid": 0.1011,
+   "annot": 85
+  },
+  {
+   "gene": "SRSF7",
+   "det_freq_K562": 1813,
+   "eff_TR": 0.307,
+   "eff_RPE1": 0.2631,
+   "eff_Jurkat": 0.0004,
+   "resid": 0.0979,
+   "annot": 21
+  },
+  {
+   "gene": "DNAJC9",
+   "det_freq_K562": 1856,
+   "eff_TR": 0.3011,
+   "eff_RPE1": 0.2606,
+   "eff_Jurkat": 0.0001,
+   "resid": 0.0911,
+   "annot": 9
+  },
+  {
+   "gene": "RPS27L",
+   "det_freq_K562": 1699,
+   "eff_TR": 0.3175,
+   "eff_RPE1": 0.2699,
+   "eff_Jurkat": 0.0139,
+   "resid": 0.1132,
+   "annot": 64
+  },
+  {
+   "gene": "CEP55",
+   "det_freq_K562": 1873,
+   "eff_TR": 0.3083,
+   "eff_RPE1": 0.267,
+   "eff_Jurkat": 0.0,
+   "resid": 0.0904,
+   "annot": 30
+  },
+  {
+   "gene": "FTL",
+   "det_freq_K562": 1493,
+   "eff_TR": 0.261,
+   "eff_RPE1": 0.2372,
+   "eff_Jurkat": 0.0038,
+   "resid": 0.149,
+   "annot": 22
+  },
+  {
+   "gene": "ANLN",
+   "det_freq_K562": 1856,
+   "eff_TR": 0.3025,
+   "eff_RPE1": 0.2605,
+   "eff_Jurkat": 0.0002,
+   "resid": 0.0915,
+   "annot": 41
+  },
+  {
+   "gene": "NCL",
+   "det_freq_K562": 1749,
+   "eff_TR": 0.304,
+   "eff_RPE1": 0.2625,
+   "eff_Jurkat": 0.0,
+   "resid": 0.1006,
+   "annot": 59
+  },
+  {
+   "gene": "SRSF2",
+   "det_freq_K562": 1746,
+   "eff_TR": 0.2897,
+   "eff_RPE1": 0.2478,
+   "eff_Jurkat": 0.0,
+   "resid": 0.0958,
+   "annot": 25
+  },
+  {
+   "gene": "KIF20B",
+   "det_freq_K562": 1925,
+   "eff_TR": 0.3207,
+   "eff_RPE1": 0.2772,
+   "eff_Jurkat": 0.0015,
+   "resid": 0.0962,
+   "annot": 94
+  },
+  {
+   "gene": "SRSF3",
+   "det_freq_K562": 1678,
+   "eff_TR": 0.2888,
+   "eff_RPE1": 0.2404,
+   "eff_Jurkat": 0.001,
+   "resid": 0.0985,
+   "annot": 25
+  },
+  {
+   "gene": "HNRNPAB",
+   "det_freq_K562": 1798,
+   "eff_TR": 0.2809,
+   "eff_RPE1": 0.2456,
+   "eff_Jurkat": 0.0,
+   "resid": 0.0967,
+   "annot": 22
+  },
+  {
+   "gene": "DTYMK",
+   "det_freq_K562": 1758,
+   "eff_TR": 0.2908,
+   "eff_RPE1": 0.2502,
+   "eff_Jurkat": 0.0114,
+   "resid": 0.093,
+   "annot": 38
+  },
+  {
+   "gene": "DUT",
+   "det_freq_K562": 1737,
+   "eff_TR": 0.2866,
+   "eff_RPE1": 0.2472,
+   "eff_Jurkat": 0.0,
+   "resid": 0.0933,
+   "annot": 31
+  },
+  {
+   "gene": "HIST1H1E",
+   "det_freq_K562": 1816,
+   "eff_TR": 0.2654,
+   "eff_RPE1": 0.2322,
+   "eff_Jurkat": 1.0951,
+   "resid": 0.1002,
+   "annot": 0
+  }
+ ]
+}

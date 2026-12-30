@@ -1,0 +1,12 @@
+filename | md5sum
+split_scperturbench_v1.tar.gz00 | ac130f6cdb689c198d654bd897174701 
+split_scperturbench_v1.tar.gz01 | 638b3f2192ff6c0ec6b11db42d716f13 
+split_scperturbench_v1.tar.gz02 | 6354a758e5ae74320d6d2e6cd0ce7827 
+split_scperturbench_v1.tar.gz03 | b0631f6292a15817f2751bfc6c5daa79 
+split_scperturbench_v1.tar.gz04 | b95353049422315a19fcdf360f7986f7 
+split_scperturbench_v1.tar.gz05 | 2879f4f72c73ee7e57bb9552d4d7c072 
+split_scperturbench_v1.tar.gz06 | bd4feb9f87e55457fa3ec353edbe4a76 
+split_scperturbench_v1.tar.gz07 | dd89013725a5c58df308236f92b3195f 
+split_scperturbench_v1.tar.gz08 | fd3b75830160171515cb7f02039ecf49 
+split_scperturbench_v1.tar.gz09 | 571c78d873e29afcd37cb45b2bf54b38 
+scperturbench_v1.tar.gz | f206458a47e8d6e90e430cdcd1a9b9a1

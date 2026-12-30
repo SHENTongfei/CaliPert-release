@@ -1,0 +1,24 @@
+{
+ "arm": "A1",
+ "group": "A",
+ "config_diff": "X 去掉 PW512 白化通路段（塔+缺指+net_feats 保留）",
+ "role": "验证通路先验（v5.2 主牌）贡献：去掉白化通路特征重训，其余不动；通路语义先验若有效则 flat 应显著掉。",
+ "expect": "flat 显著掉",
+ "expect_type": "drop",
+ "metric_ref": "flat",
+ "metrics": {
+  "flat": 0.3179,
+  "sig500": 0.5151,
+  "topk": 0.2357,
+  "det": 0.7208,
+  "flat_cens": 0.2257,
+  "flat_uncens": 0.3382
+ },
+ "seed": 11,
+ "batch": 1024,
+ "alpha": 0.75,
+ "epochs_run": 10,
+ "n_in": 4367,
+ "wall_s": 38.4,
+ "protocol": "in-domain fold0 (19/43 exact caliber)"
+}

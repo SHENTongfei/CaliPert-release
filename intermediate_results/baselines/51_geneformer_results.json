@@ -1,0 +1,98 @@
+{
+  "tool": "geneformer",
+  "mode": "self_trained_5fold",
+  "repo_url": "https://github.com/yehosef19/geneformer",
+  "commit_sha": "34241c46c3fa9fcda0827d92944d432a8f8b5be8572cea7c7f8a32f9ae667eb8",
+  "protocol": "51 baseline suite: official 5-fold (44b), external 35c/44c protocol",
+  "input_features": "Geneformer(yehosef19/geneformer) 基因嵌入 768 维（本地 LUT gene_embedding_lut_v2.npz geneformer_768，不重复下 HF）；逐基因 ridge(alpha=10) 线性探针（向量化求解，CPU-only 例外：768 维 小尺度 s 级，台账留痕）；5 折 train(f≠f)/test(f)",
+  "anchors": {
+    "k562_5fold_mean": {
+      "flat": 0.3772,
+      "sig500": 0.6266,
+      "topk": 0.2832,
+      "det": 0.852
+    },
+    "k562_per_fold_flat": [
+      0.4047,
+      0.4111,
+      0.3761,
+      0.3735,
+      0.3206
+    ],
+    "frangieh_ra_cal_lora_ho": 0.7046,
+    "frangieh_gamma0_sota_all152": 0.7342,
+    "rpe1_e1_fewshot_flat_te": 0.7536,
+    "norman_dual_merged_flat": 0.2032
+  },
+  "k562_5fold": {
+    "per_fold": {
+      "0": {
+        "flat": 0.2253,
+        "sig500": 0.239,
+        "topk": 0.0957
+      },
+      "1": {
+        "flat": 0.2062,
+        "sig500": 0.2141,
+        "topk": 0.0924
+      },
+      "2": {
+        "flat": 0.1956,
+        "sig500": 0.1794,
+        "topk": 0.0896
+      },
+      "3": {
+        "flat": 0.1859,
+        "sig500": 0.1672,
+        "topk": 0.0906
+      },
+      "4": {
+        "flat": 0.1961,
+        "sig500": 0.1709,
+        "topk": 0.0886
+      }
+    },
+    "mean": {
+      "flat": 0.2018,
+      "sig500": 0.1941,
+      "topk": 0.0914
+    },
+    "wall_s_per_fold": {
+      "0": 8.1,
+      "1": 7.7,
+      "2": 7.7,
+      "3": 7.3,
+      "4": 7.0
+    }
+  },
+  "frangieh_zs": {
+    "flat": 0.0163,
+    "n_targets": 242,
+    "lut_hit": 236,
+    "n_common_genes": 8331,
+    "optional_external": true
+  },
+  "rpe1_zs": {
+    "flat": -0.0737,
+    "n_te_rows": 1198,
+    "lut_hit": 1198,
+    "n_genes": 8563,
+    "split": "36b group-split SEED=11",
+    "optional_external": true
+  },
+  "beats_anchors": {
+    "k562": "win",
+    "frangieh": "win",
+    "rpe1": "win"
+  },
+  "log_path": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\51_runs\\geneformer.log",
+  "license": "MIT (geneformer)",
+  "provenance": {
+    "tool": "Geneformer 嵌入 + 线性探针（GPRT 槽位补位；GPRT 官方 repo 未检索到→台账 fail）",
+    "leader_slot": "GPRT（Geneformer 系，用本地 LUT geneformer_768）",
+    "weights": "local LUT gene_embedding_lut_v2.npz (geneformer_768)",
+    "download_date": "2026-11-23",
+    "note": "commit_sha 为本地 LUT 代理哈希（无 git 对象），如实标注"
+  },
+  "wall_s": 116.5
+}

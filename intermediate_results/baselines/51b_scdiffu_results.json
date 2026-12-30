@@ -1,0 +1,67 @@
+{
+  "tool": "scdiffu",
+  "group": "A_named_software",
+  "protocol": "44b RAW 官方尺子（51b_unified，黄金 PASS）；外部=35c/44c z 协议",
+  "k562_5fold": {
+    "per_fold": {
+      "0": {
+        "flat": 0.1085,
+        "sig500": 0.2394,
+        "topk": 0.0931
+      },
+      "1": {
+        "flat": 0.1166,
+        "sig500": 0.2391,
+        "topk": 0.0923
+      },
+      "2": {
+        "flat": 0.1117,
+        "sig500": 0.2411,
+        "topk": 0.0923
+      },
+      "3": {
+        "flat": 0.1132,
+        "sig500": 0.2235,
+        "topk": 0.0918
+      },
+      "4": {
+        "flat": 0.0836,
+        "sig500": 0.1665,
+        "topk": 0.0825
+      }
+    },
+    "mean": {
+      "flat": 0.1067,
+      "sig500": 0.2219,
+      "topk": 0.0904
+    }
+  },
+  "anchors_cited": {
+    "flat": 0.3772,
+    "sig500": 0.6266,
+    "topk": 0.2832,
+    "det": 0.852
+  },
+  "external": {
+    "frangieh_zs": {
+      "flat": 0.0078,
+      "n_targets": 242,
+      "n_common_genes": 8331,
+      "optional_external": true
+    },
+    "rpe1_zs": {
+      "flat": 0.0084,
+      "n_te_rows": 1198,
+      "n_genes": 8563,
+      "split": "36b group-split SEED=11 (40% genes + ood rows)",
+      "optional_external": true
+    },
+    "note": "外部 z 协议（35c/44c）数字沿用旧驱动产物；内部数字已换 51b RAW 官方尺子"
+  },
+  "meta": {
+    "recipe": "scDiffu(EperLuo) AE20k+BB12k+DDIM25 缓存 ckpt 重前向（51_scdiffu 语义）",
+    "device": "cuda",
+    "path": "reused_v4_partials_ae.pt/bb.pt"
+  },
+  "generated": "2026-11-25 05:21:39"
+}

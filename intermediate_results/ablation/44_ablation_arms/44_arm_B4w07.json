@@ -1,0 +1,24 @@
+{
+ "arm": "B4w07",
+ "group": "B",
+ "config_diff": "基座混合 w=0.7（0.7·kNN+0.3·ridge；full=0.5）",
+ "role": "混合权重稳健性（上档）：配比偏检索。",
+ "expect": "稳健 |Δflat|≤0.02",
+ "expect_type": "robust",
+ "metric_ref": null,
+ "metrics": {
+  "flat": 0.3954,
+  "sig500": 0.6392,
+  "topk": 0.2902,
+  "det": 0.8109,
+  "flat_cens": 0.2726,
+  "flat_uncens": 0.4218
+ },
+ "seed": 11,
+ "batch": 1024,
+ "alpha": 0.75,
+ "epochs_run": 15,
+ "n_in": 4879,
+ "wall_s": 6.6,
+ "protocol": "in-domain fold0 (19/43 exact caliber)"
+}

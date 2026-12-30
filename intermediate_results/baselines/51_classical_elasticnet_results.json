@@ -1,0 +1,81 @@
+{
+  "tool": "classical_elasticnet",
+  "mode": "self_trained_5fold",
+  "repo_url": "https://github.com/scikit-learn/scikit-learn",
+  "commit_sha": "3d1502a26d5599f2d0a16b3b885b187dde2496416845368d78cbe700fef63145",
+  "protocol": "51 baseline suite: official 5-fold (44b), external 35c/44c protocol",
+  "input_features": "harness load_k562 X(2273,4879) 五域LUT+PW512+net10；sklearn ElasticNet(alpha=0.1, l1_ratio=0.5) multioutput（CPU-only 例外；逐输出独立=输出列分块等价；sklearn 1.9 移除 n_jobs 参数→单线程 CD，留痕）",
+  "anchors": {
+    "k562_5fold_mean": {
+      "flat": 0.3772,
+      "sig500": 0.6266,
+      "topk": 0.2832,
+      "det": 0.852
+    },
+    "k562_per_fold_flat": [
+      0.4047,
+      0.4111,
+      0.3761,
+      0.3735,
+      0.3206
+    ],
+    "frangieh_ra_cal_lora_ho": 0.7046,
+    "frangieh_gamma0_sota_all152": 0.7342,
+    "rpe1_e1_fewshot_flat_te": 0.7536,
+    "norman_dual_merged_flat": 0.2032
+  },
+  "k562_5fold": {
+    "per_fold": {
+      "0": {
+        "flat": 0.1537,
+        "sig500": 0.2034,
+        "topk": 0.0735
+      },
+      "1": {
+        "flat": 0.1474,
+        "sig500": 0.203,
+        "topk": 0.073
+      },
+      "2": {
+        "flat": 0.1365,
+        "sig500": 0.1327,
+        "topk": 0.065
+      },
+      "3": {
+        "flat": 0.126,
+        "sig500": 0.1127,
+        "topk": 0.0684
+      },
+      "4": {
+        "flat": 0.1385,
+        "sig500": 0.1163,
+        "topk": 0.0633
+      }
+    },
+    "mean": {
+      "flat": 0.1404,
+      "sig500": 0.1536,
+      "topk": 0.0686
+    }
+  },
+  "frangieh_zs": {
+    "flat": -0.0078,
+    "optional_external": true,
+    "n_common_genes": 8331
+  },
+  "rpe1_zs": {
+    "flat": 0.0172,
+    "optional_external": true
+  },
+  "beats_anchors": {
+    "k562": "win",
+    "frangieh": "win",
+    "rpe1": "win"
+  },
+  "log_path": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\51_runs\\v4_classical.log",
+  "provenance": {
+    "lib_versions": "{\"sklearn\": \"?\", \"xgboost\": \"3.2.0\", \"lightgbm\": \"4.7.0\", \"torch\": \"2.11.0+cu128\"}",
+    "gpu_policy": "sklearn CPU-only 例外（无 GPU 后端，逐条台账留痕）"
+  },
+  "wall_s": 0
+}

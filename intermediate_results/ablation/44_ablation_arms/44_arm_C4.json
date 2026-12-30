@@ -1,0 +1,24 @@
+{
+ "arm": "C4",
+ "group": "C",
+ "config_diff": "k_proj 恒等映射（Kp=h）",
+ "role": "key 投影必要性：cross-attn 的 K 侧可学习投影 → 恒等；检验路由空间是否需要独立变换。",
+ "expect": "flat 掉",
+ "expect_type": "drop",
+ "metric_ref": "flat",
+ "metrics": {
+  "flat": 0.4049,
+  "sig500": 0.6493,
+  "topk": 0.2971,
+  "det": 0.874,
+  "flat_cens": 0.2779,
+  "flat_uncens": 0.432
+ },
+ "seed": 11,
+ "batch": 1024,
+ "alpha": 0.75,
+ "epochs_run": 38,
+ "n_in": 4879,
+ "wall_s": 14.6,
+ "protocol": "in-domain fold0 (19/43 exact caliber)"
+}

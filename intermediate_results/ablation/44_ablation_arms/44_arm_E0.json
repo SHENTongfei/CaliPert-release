@@ -1,0 +1,17 @@
+{
+ "arm": "E0",
+ "group": "E",
+ "config_diff": "（组内基线，非消融）RA_cal all-152 冻结基座：T*=8.0 γ*=0.3",
+ "role": "E 组基线：29 C_zero_RA_calibrated 同口径复现（预期 ~0.7134）。任务书锚 RA_cal 0.7046 = 29 的 50%heldout LoRA 叠加格口径；all-152 冻结基座 RA_cal（29 C_zero_RA_calibrated，T*=8.0 γ*=0.3）实测 0.7134 —— E 组以同口径 E0 为组内基线并如实注明",
+ "expect": "复现 ~0.7134",
+ "expect_type": "e0",
+ "metrics": {
+  "flat": 0.7134,
+  "sig500": 0.6814,
+  "topk": 0.5962
+ },
+ "delta": null,
+ "delta_vs": null,
+ "protocol": "27/29 RA pipeline, all-152 transductive, frozen K562 5-fold base (29 C_zero_RA_calibrated caliber)",
+ "wall_s": 226.6
+}

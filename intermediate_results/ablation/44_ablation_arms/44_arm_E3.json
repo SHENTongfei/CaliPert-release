@@ -1,0 +1,21 @@
+{
+ "arm": "E3",
+ "group": "E",
+ "config_diff": "检索超参不校准（默认 T4/γ0.5）",
+ "role": "目标域检索超参校准贡献：不扫描直接用 27 状态 quo；预期 Δ≈-0.026 复现（29 all-152：cal 0.7134 vs def 0.6878）。",
+ "expect": "Δ≈-0.026",
+ "expect_type": "delta",
+ "metrics": {
+  "flat": 0.6878,
+  "sig500": 0.6403,
+  "topk": 0.5763
+ },
+ "delta": {
+  "flat": -0.0256,
+  "sig500": -0.0411,
+  "topk": -0.0199
+ },
+ "delta_vs": "E0",
+ "protocol": "27/29 RA pipeline, all-152 transductive, frozen K562 5-fold base (29 C_zero_RA_calibrated caliber)",
+ "wall_s": 226.6
+}

@@ -1,0 +1,36 @@
+{
+ "per_fold": [
+  {
+   "fold": 0,
+   "n_fit": 831,
+   "n_score": 277,
+   "core_flat_z": 0.1014,
+   "kern_flat_z": 0.3749
+  },
+  {
+   "fold": 1,
+   "n_fit": 831,
+   "n_score": 277,
+   "core_flat_z": 0.0675,
+   "kern_flat_z": 0.4316
+  },
+  {
+   "fold": 2,
+   "n_fit": 831,
+   "n_score": 277,
+   "core_flat_z": 0.0532,
+   "kern_flat_z": 0.5297
+  },
+  {
+   "fold": 3,
+   "n_fit": 831,
+   "n_score": 277,
+   "core_flat_z": 0.0824,
+   "kern_flat_z": 0.3486
+  }
+ ],
+ "s_core": 0.076125,
+ "s_kern": 0.4212,
+ "protocol": "4 independent LoRA fits (831 fit / 277 score) + KRR closed form",
+ "wall_s": 65
+}

@@ -1,0 +1,81 @@
+{
+  "tool": "classical_rf",
+  "mode": "self_trained_5fold",
+  "repo_url": "https://github.com/scikit-learn/scikit-learn",
+  "commit_sha": "3d1502a26d5599f2d0a16b3b885b187dde2496416845368d78cbe700fef63145",
+  "protocol": "51 baseline suite: official 5-fold (44b), external 35c/44c protocol",
+  "input_features": "harness load_k562 X(2273,4879) 五域LUT+PW512+net10；sklearn RandomForest multioutput n_estimators=32 max_features=sqrt（CPU-only 例外；dict 标 500 树，8563 基因×500 树全特征会话内不可行→32 树+sqrt 特征抽样+单折一次 multi-output fit（8563×32 树并行 n_jobs=16）=偏差留痕；307s/单基因32树实测→原 8563 循环 ~26h 不可行）",
+  "anchors": {
+    "k562_5fold_mean": {
+      "flat": 0.3772,
+      "sig500": 0.6266,
+      "topk": 0.2832,
+      "det": 0.852
+    },
+    "k562_per_fold_flat": [
+      0.4047,
+      0.4111,
+      0.3761,
+      0.3735,
+      0.3206
+    ],
+    "frangieh_ra_cal_lora_ho": 0.7046,
+    "frangieh_gamma0_sota_all152": 0.7342,
+    "rpe1_e1_fewshot_flat_te": 0.7536,
+    "norman_dual_merged_flat": 0.2032
+  },
+  "k562_5fold": {
+    "per_fold": {
+      "0": {
+        "flat": 0.2418,
+        "sig500": 0.2612,
+        "topk": 0.1156
+      },
+      "1": {
+        "flat": 0.2425,
+        "sig500": 0.264,
+        "topk": 0.1093
+      },
+      "2": {
+        "flat": 0.2125,
+        "sig500": 0.1955,
+        "topk": 0.1057
+      },
+      "3": {
+        "flat": 0.2037,
+        "sig500": 0.1789,
+        "topk": 0.1061
+      },
+      "4": {
+        "flat": 0.2023,
+        "sig500": 0.167,
+        "topk": 0.1046
+      }
+    },
+    "mean": {
+      "flat": 0.2206,
+      "sig500": 0.2133,
+      "topk": 0.1083
+    }
+  },
+  "frangieh_zs": {
+    "flat": 0.0126,
+    "optional_external": true,
+    "n_common_genes": 8331
+  },
+  "rpe1_zs": {
+    "flat": -0.012,
+    "optional_external": true
+  },
+  "beats_anchors": {
+    "k562": "win",
+    "frangieh": "win",
+    "rpe1": "win"
+  },
+  "log_path": "C:\\Users\\TS\\WorkBuddy\\2026-11-19-calipert\\51_runs\\v4_classical.log",
+  "provenance": {
+    "lib_versions": "{\"sklearn\": \"?\", \"xgboost\": \"3.2.0\", \"lightgbm\": \"4.7.0\", \"torch\": \"2.11.0+cu128\"}",
+    "gpu_policy": "sklearn CPU-only 例外（无 GPU 后端，逐条台账留痕）"
+  },
+  "wall_s": 2750.2
+}

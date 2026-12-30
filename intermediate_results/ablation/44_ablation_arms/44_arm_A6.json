@@ -1,0 +1,24 @@
+{
+ "arm": "A6",
+ "group": "A",
+ "config_diff": "PW 用原始 4602 OVR（仅 L2 归一，不 SVD 白化压维）",
+ "role": "复现 v5.1 教训（白化的必要性）：原始 OVR 噪声污染共享主干——4602 维未白化通路直接进 X 重训；预期 det 崩到 ~0.5。",
+ "expect": "det 崩 ~0.5（flat 亦掉）",
+ "expect_type": "collapse",
+ "metric_ref": "det",
+ "metrics": {
+  "flat": 0.363,
+  "sig500": 0.5824,
+  "topk": 0.2613,
+  "det": 0.8791,
+  "flat_cens": 0.2507,
+  "flat_uncens": 0.3873
+ },
+ "seed": 11,
+ "batch": 1024,
+ "alpha": 0.75,
+ "epochs_run": 35,
+ "n_in": 8969,
+ "wall_s": 19.6,
+ "protocol": "in-domain fold0 (19/43 exact caliber)"
+}

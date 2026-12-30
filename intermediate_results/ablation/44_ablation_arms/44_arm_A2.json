@@ -1,0 +1,24 @@
+{
+ "arm": "A2",
+ "group": "A",
+ "config_diff": "X 去掉 net_feats 10 维协变量",
+ "role": "细胞质量协变量（net_feats 10 维，per-fold 防泄漏）的贡献。",
+ "expect": "flat 掉（幅度中等）",
+ "expect_type": "drop",
+ "metric_ref": "flat",
+ "metrics": {
+  "flat": 0.4112,
+  "sig500": 0.6583,
+  "topk": 0.3013,
+  "det": 0.8199,
+  "flat_cens": 0.2815,
+  "flat_uncens": 0.4388
+ },
+ "seed": 11,
+ "batch": 1024,
+ "alpha": 0.75,
+ "epochs_run": 16,
+ "n_in": 4869,
+ "wall_s": 11.9,
+ "protocol": "in-domain fold0 (19/43 exact caliber)"
+}
